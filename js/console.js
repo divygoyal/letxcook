@@ -3,17 +3,18 @@
   const $ = (id) => document.getElementById(id), SHOP = window.SHOP, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- shop links ---------- */
-  const sale = SHOP.sale || {}, ends = sale.ends && sale.after ? new Date(sale.ends + 'T00:00:00') : null, over = ends && Date.now() >= ends;
-  if (over) SHOP.price = sale.after;
-  if (!sale.text || over) $('sale').hidden = true;
-  else if (ends) {
-    const last = new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' });
-    $('saleText').textContent = `${SHOP.price} until ${last}, then ${sale.after}`; $('then').textContent = `Until ${last}, then ${sale.after}`; $('then').hidden = false;
-  } else $('saleText').textContent = `the whole bundle for ${SHOP.price}`;
-  if (sale.text) $('saleName').textContent = sale.text;
-  document.querySelectorAll('[data-price]').forEach((e) => (e.textContent = SHOP.price));
+  const sale = SHOP.sale || {}, ends = sale.ends ? new Date(sale.ends + 'T00:00:00') : null, on = !!sale.code && !(ends && Date.now() >= ends), price = on ? sale.price : SHOP.price;
+  $('sale').hidden = $('then').hidden = !on;
+  if (on) {
+    const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) : '';
+    $('saleText').textContent = `${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
+    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}` : ''}. Full price ${SHOP.price}. The code is added for you at checkout.`;
+    $('saleCode').onclick = async () => { try { await navigator.clipboard.writeText(sale.code); $('saleDone').textContent = 'Copied'; } catch { $('saleDone').textContent = 'Select it and copy'; } setTimeout(() => ($('saleDone').textContent = ''), 2000); };
+  }
+  document.querySelectorAll('[data-price]').forEach((e) => (e.textContent = price));
   document.querySelectorAll('[data-buy]').forEach((a) => {
-    if (SHOP.gumroad) a.href = SHOP.gumroad + (SHOP.gumroad.includes('?') ? '&' : '?') + 'wanted=true';
+    /* Gumroad takes a code from the end of the product link: /l/name/CODE */
+    if (SHOP.gumroad) { const u = new URL(SHOP.gumroad); if (on) u.pathname = u.pathname.replace(/\/$/, '') + '/' + sale.code; u.searchParams.set('wanted', 'true'); a.href = u.href; }
     else a.onclick = (e) => { e.preventDefault(); $('soon').showModal(); };
   });
 

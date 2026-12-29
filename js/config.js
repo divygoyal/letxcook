@@ -3,13 +3,13 @@ window.SHOP = {
   /* Your Gumroad product link, for example 'https://yourname.gumroad.com/l/abcde'.
      While this is empty, the buy buttons say that checkout is not connected. */
   gumroad: '',
-  price: '$9.99',
+  /* The full price on Gumroad. */
+  price: '$99.90',
 
-  /* The bar at the top. text: '' hides it.
-     ends + after: fill in both only if the price really goes up. For example ends: '2027-01-08' and after: '$100'
-     shows "$9.99 until 7 January, then $100". On that date the bar goes away and the page shows the new price by itself.
-     Change the price on Gumroad on the same day. */
-  sale: { text: 'New Year launch offer', ends: '', after: '' },
+  /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): 90%, with the same end date.
+     ends: the first day the code no longer works, for example '2027-01-16'. From that day the page shows the full price
+     by itself. While it is empty, the page names no date. code: '' turns the sale off. */
+  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '' },
 
   /* false shows the names of the AI apps without their logos. */
   logos: true,
