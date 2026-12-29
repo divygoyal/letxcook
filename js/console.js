@@ -8,9 +8,10 @@
   if (on) {
     const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) : '';
     $('saleText').textContent = `${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
-    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}` : ''}. Full price ${SHOP.price}. The code is added for you at checkout.`;
+    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}` : ''}. The code is added for you at checkout.`;
     $('saleCode').onclick = async () => { try { await navigator.clipboard.writeText(sale.code); $('saleDone').textContent = 'Copied'; } catch { $('saleDone').textContent = 'Select it and copy'; } setTimeout(() => ($('saleDone').textContent = ''), 2000); };
   }
+  document.querySelectorAll('[data-full]').forEach((e) => { e.hidden = !on; e.textContent = SHOP.price; });
   document.querySelectorAll('[data-price]').forEach((e) => (e.textContent = price));
   document.querySelectorAll('[data-buy]').forEach((a) => {
     /* Gumroad takes a code from the end of the product link: /l/name/CODE */

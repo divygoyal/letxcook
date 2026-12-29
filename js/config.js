@@ -6,10 +6,11 @@ window.SHOP = {
   /* The full price on Gumroad. */
   price: '$100',
 
-  /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): 90%, with the same end date.
+  /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): a fixed $90.01 off,
+     so $100 becomes exactly $9.99, with the same end date.
      ends: the first day the code no longer works, for example '2027-01-16'. From that day the page shows the full price
      by itself. While it is empty, the page names no date. code: '' turns the sale off. */
-  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$10', ends: '' },
+  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '' },
 
   /* false shows the names of the AI apps without their logos. */
   logos: true,

@@ -15,6 +15,7 @@ code{font:500 .9em ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
 .btn:hover{background:#fff}.btn.slim{min-height:40px;padding:0 16px;font-size:15px;border-radius:8px}
 
 .sale{position:relative;z-index:4;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px .55em;padding:5px 16px;background:#1D50DB;color:#fff;font-size:15px;line-height:1.4;text-align:center}.sale[hidden]{display:none}.sale b{font-weight:800}.sale button{position:relative;padding:3px 10px;border:1px dashed rgba(255,255,255,.75);border-radius:5px;background:none;color:#fff;font-weight:800;cursor:pointer}.sale button::before{content:"";position:absolute;inset:-7px 0}.sale button:hover{background:#fff;color:#1741BD}.sale :focus-visible{outline-color:#fff}
+s{text-decoration-thickness:.09em}s[hidden]{display:none}.btn s{font-weight:600;opacity:.62}.price s{margin-right:.12em;font-size:.62em;font-weight:600;letter-spacing:-.02em;color:var(--dim)}
 .then{margin-top:8px;color:#DDD1C3;font-size:15px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px var(--gut)}
 .mark{font-weight:700;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
