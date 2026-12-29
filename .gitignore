@@ -1,0 +1,7 @@
+.idea/
+.vercel/
+.DS_Store
+# private: shop text and the paid files never go in this public repo
+gumroad-listing.md
+*.zip
+*.pdf
