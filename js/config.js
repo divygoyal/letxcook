@@ -4,12 +4,12 @@ window.SHOP = {
      While this is empty, the buy buttons say that checkout is not connected. */
   gumroad: '',
   /* The full price on Gumroad. */
-  price: '$99.90',
+  price: '$100',
 
   /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): 90%, with the same end date.
      ends: the first day the code no longer works, for example '2027-01-16'. From that day the page shows the full price
      by itself. While it is empty, the page names no date. code: '' turns the sale off. */
-  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '' },
+  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$10', ends: '' },
 
   /* false shows the names of the AI apps without their logos. */
   logos: true,
