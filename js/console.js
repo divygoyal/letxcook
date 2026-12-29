@@ -3,12 +3,12 @@
   const $ = (id) => document.getElementById(id), SHOP = window.SHOP, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ---------- shop links ---------- */
-  const sale = SHOP.sale || {}, ends = sale.ends ? new Date(sale.ends + 'T00:00:00') : null, on = !!sale.code && !(ends && Date.now() >= ends), price = on ? sale.price : SHOP.price;
+  const sale = SHOP.sale || {}, ends = sale.ends ? new Date(sale.ends + 'T00:00:00+05:30') : null, on = !!sale.code && !(ends && Date.now() >= ends), price = on ? sale.price : SHOP.price;
   $('sale').hidden = $('then').hidden = !on;
   if (on) {
-    const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' }) : '';
+    const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' }) : '';
     $('saleText').textContent = `${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
-    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}` : ''}. The code is added for you at checkout.`;
+    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}, midnight India time` : ''}. The code is added for you at checkout.`;
     $('saleCode').onclick = async () => { try { await navigator.clipboard.writeText(sale.code); $('saleDone').textContent = 'Copied'; } catch { $('saleDone').textContent = 'Select it and copy'; } setTimeout(() => ($('saleDone').textContent = ''), 2000); };
   }
   document.querySelectorAll('[data-full]').forEach((e) => { e.hidden = !on; e.textContent = SHOP.price; });

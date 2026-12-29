@@ -2,15 +2,16 @@
 window.SHOP = {
   /* Your Gumroad product link, for example 'https://yourname.gumroad.com/l/abcde'.
      While this is empty, the buy buttons say that checkout is not connected. */
-  gumroad: '',
+  gumroad: 'https://bondweb.gumroad.com/l/shpuoc',
   /* The full price on Gumroad. */
   price: '$100',
 
   /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): a fixed $90.01 off,
      so $100 becomes exactly $9.99, with the same end date.
-     ends: the first day the code no longer works, for example '2027-01-16'. From that day the page shows the full price
+     ends: the first day the code no longer works, for example '2027-01-16'. It ends at midnight India time, like the code
+     on Gumroad. From then the page shows the full price
      by itself. While it is empty, the page names no date. code: '' turns the sale off. */
-  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '' },
+  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '2027-01-16' },
 
   /* false shows the names of the AI apps without their logos. */
   logos: true,
