@@ -27,7 +27,7 @@ window.SHOP = {
 
   /* The table in the buy box. A row with an empty value stays hidden, so fill these in once the skills are final. */
   facts: [
-    ['Includes', ['Game Studio skill', 'Film Studio skill', 'Game Studio Playbook (PDF)', 'Film Studio Guide (PDF)', 'Night Cart starter film']],
+    ['Includes', ['Game Studio skill', 'Film Studio skill', 'Game Studio Playbook (PDF)', 'Film Studio Guide (PDF)', 'The Making of a Fight (PDF and prompts)', 'Night Cart starter film']],
     ['Works with', 'Claude, ChatGPT, Gemini, Cursor and GitHub Copilot'],
     ['Bought separately', ''],
     ['Tested on', ''],

@@ -35,9 +35,8 @@
   });
   copies('copyPrompt', () => text); copies('copyFree', () => list);
 
-  const v = $('freeVid'); let mine = false;
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) new IntersectionObserver(([e]) => {
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const v of [$('freeVid'), $('fightVid')]) { let mine = false; new IntersectionObserver(([e]) => {
     if (e.isIntersecting) { if (!mine || v.dataset.auto) v.play().catch(() => {}); mine = true; delete v.dataset.auto; }
     else if (!v.paused) { v.dataset.auto = 1; v.pause(); }
-  }, { threshold: 0.3 }).observe(v);
+  }, { threshold: 0.3 }).observe(v); }
 })();
