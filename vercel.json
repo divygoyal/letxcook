@@ -1,5 +1,8 @@
 {
+  "redirects": [
+    { "source": "/play/reef", "destination": "/play/reef/", "permanent": false }
+  ],
   "rewrites": [
-    { "source": "/play/reef/:path*", "destination": "https://godzillagame.vercel.app/:path*" }
+    { "source": "/play/reef/(.*)", "destination": "https://godzillagame.vercel.app/$1" }
   ]
 }
