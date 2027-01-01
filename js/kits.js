@@ -7,7 +7,7 @@
     if (n === now) return; now = n; const k = kits[n];
     [...$('kitTabs').children].forEach((b, i) => { b.setAttribute('aria-selected', i === n); b.tabIndex = i === n ? 0 : -1; });
     v.pause(); v.poster = `media/kits/${k.id}.jpg`; v.src = `media/kits/${k.id}.mp4`; v.setAttribute('aria-label', k.alt); if ((go || seen) && !still) v.play().catch(() => {});
-    $('kitName').textContent = k.name; $('kitLine').textContent = k.line; $('kitShow').style.setProperty('--kit', k.colour); $('kitShow').setAttribute('aria-labelledby', 'tab-' + k.id);
+    $('kitName').textContent = k.name; $('kitLine').textContent = k.line; $('kitPlay').hidden = !k.play; if (k.play) { $('kitGo').href = k.play; $('kitGo').setAttribute('aria-label', `Play ${k.name.replace(' kit', '')} now, opens in a new tab`); } $('kitShow').style.setProperty('--kit', k.colour); $('kitShow').setAttribute('aria-labelledby', 'tab-' + k.id);
     $('kitHas').replaceChildren(...k.has.map(([what, more]) => el('li', '', '', el('b', '', what), el('span', '', more))));
     $('kitPages').replaceChildren(...k.pages.map(([file, alt]) => { const i = el('img'); i.src = `media/kits/${file}`; i.alt = alt; i.width = 540; i.height = 710; i.loading = 'lazy'; return i; }));
   };

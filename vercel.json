@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/play/reef/:path*", "destination": "https://godzillagame.vercel.app/:path*" }
+  ]
+}
