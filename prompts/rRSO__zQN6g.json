@@ -1,0 +1,67 @@
+{
+ "id": "rRSO__zQN6g",
+ "title": "I Tested Opus 5.6 vs Astra 6.3 on Insane 3D & Sci-Fi VFX Challenges",
+ "seconds": 709,
+ "prompts": [
+  {
+   "t": 45,
+   "g": "The nine movies",
+   "n": "The horse in the watermelon",
+   "x": "Make an interactive 3D page with Three.js, one HTML file. There is a horse inside a watermelon. Cut the melon thin enough, and the horse runs.\n\nThe idea: every slice is one picture of a galloping horse, drawn by the red flesh, the white rind and the dark seeds. When I flip through the slices, they become a film, like the first photos of a running horse from 1878. The old question is: are all four feet ever in the air at the same time? I should find the answer in the melon.\n\nThree cuts, with one slider: 10 slices, where I only see a few poses. 100 slices, where it starts to move. 500 slices, where I see all four feet in the air, and the page stops there for a moment.\n\nThe melon must make me hungry: wet red flesh with tiny crystals, a soft edge to the rind, seeds with a shine, juice on the knife and on the wooden table. Warm side light.\n\nThe end: the horse leaves the melon and runs off over a field, still made of red flesh and seeds.\n\nUse the true order of the legs in a gallop. Check it against the historic photos."
+  },
+  {
+   "t": 113,
+   "g": "The nine movies",
+   "n": "A Porsche commercial that ends in a wall",
+   "x": "Make a 45 second car film in 3D. Build a Porsche 911 GT3 RS from scratch in code, no downloaded model. Film it like a real commercial, then crash it into a concrete wall at 200 km/h.\n\nThe car: true proportions from the official measurements. The big rear wing, the openings in the hood, the wheels with the centre lock, the badge, the seams between the panels, tyres with worn edges. Model the inside too, because we'll see it later.\n\nThe ad, 25 seconds: slow light that runs along the body, a close-up of a wheel that starts to turn, a fast road at dawn, one shot from above.\n\nThe crash, 20 seconds: real time first, then again in slow motion. Use a soft body with as many points as you can afford. The nose folds first, then the hood, the glass breaks into small pieces, the rear lifts up, and the car turns and comes down. Parts keep their speed. Dust, no fire. The driver's seat is empty.\n\nRender a test with a low number of points and show me the order in which things break. Only then do the final one."
+  },
+  {
+   "t": 176,
+   "g": "The nine movies",
+   "n": "One warrior and a giant machine",
+   "x": "Make a 20 second film in 3D. One warrior walks through the snow, up to a giant machine. In the last second, the giant opens its eye.\n\nSize is the story. The machine is as big as a 30-floor building. Show it with small things: birds around its shoulder, snow that falls off its arm and takes a long time to reach the ground, fog that hides its upper half. The warrior is never bigger than a tenth of the picture until the last shot.\n\nThe warrior: a torn cape in the wind, footprints that stay, breath in the cold air, tired steps.\n\nThe machine: old metal, covered with snow and ice, half sunk into the ground. It must read as a machine: joints, cables, plates, rust. It must not look round and friendly.\n\nLight: very low sun behind the giant, long shadows, snow that glows at the edges.\n\nCamera: three shots. Far away from behind, low next to his feet, and close on the giant's head. In the last second a slow mechanical sound, and the eye opens.\n\nShow me one still of each shot first. If the giant looks like a toy or a snowman, start the shape again."
+  },
+  {
+   "t": 221,
+   "g": "The nine movies",
+   "n": "The last train over the bridge",
+   "x": "Make a 15 second video that looks like somebody really stood there with a camera. Berlin, in the middle of the night, in heavy rain. The last yellow U1 train crosses the Oberbaum bridge.\n\nGet the place right: red brick towers, the arches of the walkway under the tracks, old lamps, the river below, wet stones. Look at photos first and write down ten details you will copy.\n\nThe train: the right yellow, warm light inside, and people in winter coats in the windows, some standing, some asleep. Water runs down the side and flies off at the back.\n\nThe rain: three layers, near, middle and far. It is only visible in front of lights. Drops hit the stones and jump. Puddles show the train upside down.\n\nThe camera: a phone or a small camera in one hand, standing under the arches. It follows the train a little late. One drop sits on the lens. Noise in the dark parts.\n\nNo text, no music, only rain, the train and the rails.\n\nDon't stop when it looks nice. Stop when a friend who gets this video wouldn't ask if it's real."
+  },
+  {
+   "t": 313,
+   "g": "The nine movies",
+   "n": "Panama Canal: one scene, two render engines",
+   "x": "Build a 20 second flight through the Panama Canal in 3D, and build it twice: once in Blender with Python, and once in a second render engine of my choice. Same scene, same camera, same light.\n\nThe scene: early morning, green hills, two locks with huge grey gates, a container ship that fits with one metre of space on each side, small electric engines on rails next to it, workers in orange. Water runs out of the gates and the ship slowly goes down.\n\nThe camera: one line without a cut. It starts high, flies over the containers, drops down next to the hull and ends at water level in front of the closing gate.\n\nTo make the comparison fair, keep one file with all numbers: positions, sizes, sun angle, camera path, colours. Both versions read that file.\n\nAt the end put both videos into one picture with a line in the middle that I can move. Under it write the render time, the size of the files and the three biggest differences you can see."
+  },
+  {
+   "t": 343,
+   "g": "The nine movies",
+   "n": "The dryer: a short horror film",
+   "x": "Make a 90 second horror film in 16:9, in 3D. No blood and no loud scare at the end. The fear comes from waiting.\n\nThe story: in an old house, the dryer in the basement gives back one shirt every Sunday that belongs to nobody. The landlord has one rule: never wear it. The husband puts it on. That night the dryer starts all by itself. She goes down alone and reaches for the door. Somebody is behind her. In the end her own husband doesn't know who she is, and she's the one in the dryer.\n\nBefore you build anything, write a shot list with 12 shots: what we see, what we hear, how long it is. At least one shot must be from inside the dryer, looking out at her.\n\nLight: one lamp per room. Let the corners go black. The dryer door is the only round, bright thing in the basement.\n\nSound: the slow turning of the drum, a button that hits the metal once per turn. When it stops, leave three seconds of silence.\n\nSmall things tell the story: a missing poster that we pass twice, wet footprints that only go down.\n\nShow me stills of all 12 shots before you animate."
+  },
+  {
+   "t": 436,
+   "g": "The nine movies",
+   "n": "The letter that is a whole world",
+   "x": "Make a 60 second film in 3D where everything is made of paper. One blank sheet lies on a desk. It folds itself into a whole world, and in the end back into a letter.\n\nA small traveller with a red scarf crosses that world to reach somebody far away. Mountains fold up in front of him. A river rolls out like a carpet. There is a forest, a town with its own train, and then it gets dark, and the only way across the sea is a paper boat. On the other side somebody left the light on. They meet at the door. Then the world folds up again, and we understand that it was a letter all the time.\n\nPaper rules: everything has folds, fibres and a thickness. Things appear by folding, never by growing or fading in. When it folds, we hear it. Light goes a little bit through thin paper. The red scarf is the only strong colour.\n\nA small dog runs along with him.\n\nThe camera is close, like a macro lens, with soft blur in front and behind. Keep one direction: he always walks from left to right until he arrives."
+  },
+  {
+   "t": 498,
+   "g": "The nine movies",
+   "n": "LAST SIGNAL: a probe and a black hole",
+   "x": "Make a 45 second space film in 3D. Title: LAST SIGNAL.\n\nThe story in five shots. 1: a survey ship, tired and scratched, floats in front of a black hole. 2: it drops a small probe and turns away. 3: the probe is alone, its lamp blinks slowly. 4: it gets closer, the light around it bends, the lamp goes out. 5: black for two seconds. Then, out of the dark, one blink. It's still there.\n\nThe black hole: a glowing disc that turns, brighter on the side that comes towards us, and the light from behind bent into a ring over the top. Calculate the bending of the light in a shader, don't paint it.\n\nMake sure we always see what is happening. Put a rim light on the ship and on the probe, so their shape stays clear in front of black.\n\nSize: the probe is as small as a fridge, the ship as long as a street, the black hole fills the sky.\n\nSound: nothing from outside. Only a low hum, a slow beep from the probe, and then the last one.\n\nAfter the first version look at still pictures from every second, in order, and ask: would a stranger understand the story without text?"
+  },
+  {
+   "t": 543,
+   "g": "The nine movies",
+   "n": "BLACKOUT: a ship over New York",
+   "x": "Make a 50 second film in 3D. Title: BLACKOUT. New York, at night, after rain.\n\nShot 1: a yellow cab stops at a red light. Shot 2: close on a puddle next to it. In the reflection there's something in the sky that shouldn't be there. Shot 3: the lights go out, block by block, towards us. Shot 4: the camera goes up between the houses, and a ship shaped like a crescent hangs over the roofs, as wide as ten streets. Shot 5: a line of light opens in it, and it fires at a tower. Shot 6: the whole top of the tower comes down.\n\nThe street must be real first: wet asphalt, steam, a badly parked bike, people who stop walking and look up at different moments.\n\nThe attack: first the light, then the glass, then half a second later the sound and the pressure wave. Floors fall onto each other, dust rolls through the street and swallows the cab. Nobody gets hurt in the picture.\n\nKeep the ship dark. We should feel its size from what it covers: stars, clouds, windows.\n\nCheck every cut: does the next shot start where my eyes already are?"
+  },
+  {
+   "t": 619,
+   "g": "The nine movies",
+   "n": "The samurai duel",
+   "x": "Make a 30 second samurai duel in 3D. Two fighters, one moon, one wet stone floor. You choose who wins.\n\nThe fighters must be easy to tell apart, even as shadows: one in blue with a wide hat, one in red with a tall helmet. Each one has his own small sign on the armour. Heavy cloth, worn leather, real weight in every step.\n\nThe fight has five beats. They stand and wait, only the cloth moves. The first attack, blocked, sparks. A jump over a low cut. A sword breaks. The last strike, and both stand still for two seconds before one falls. No blood.\n\nMovement: every strike starts in the feet and the hip. Nobody floats. When metal hits metal, both bodies feel it.\n\nThe place: a temple yard at night after rain. The moon is huge and low, the floor is a mirror, a few leaves fall. In the last shot the camera is down at the wet stone, and we see the end in the reflection.\n\nSound: rain that stops at the first strike, breath, cloth, steel.\n\nBlock the whole fight with two grey bodies first and show me. Don't touch the light before the grey version is exciting."
+  }
+ ]
+}

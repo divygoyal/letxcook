@@ -1,0 +1,79 @@
+{
+ "id": "GOgdkmYQ2dE",
+ "title": "Grok 5 vs GPT 6.3 Astra: Who wins ?",
+ "seconds": 533,
+ "prompts": [
+  {
+   "t": 20,
+   "g": "Round 1: Racing",
+   "n": "A racing game you can really win",
+   "x": "Build a photorealistic racing game that runs in the browser. Use Three.js for the picture and Rapier for the cars.\n\nThe race: 20 cars on one looping track of about 4 km, three laps. I start last. A list on the left shows the order and moves every time somebody passes. The track goes from a beach with a full grandstand, into a jungle road, through a small wet village at night, and back to the beach for the finish.\n\nThe driving: real weight transfer, tyre grip that drops on wet ground, drifting with the handbrake, and a small slipstream behind other cars. At 230 km/h it has to feel fast: a wider view, motion blur at the edges, a lower camera and wind in the sound.\n\nThe others: every driver has his own line and his own mistakes. They block, brake late and sometimes spin. No trick that pulls everybody to my position.\n\nOrder of work: first grey boxes on a grey track, until passing one car is fun. Then the cars, the light, the places and the sound. Drive three full races yourself, take a screenshot every ten seconds, write down the ten things that look most fake and fix them, worst first."
+  },
+  {
+   "t": 50,
+   "g": "Round 1: Racing",
+   "n": "The open road, from inside the car",
+   "x": "Build a driving experience in the browser, seen from the driver's seat of an old supercar. Three.js, one car, one long road.\n\nInside: worn leather gloves on the wheel, stitches on the dashboard, needles that move with the speed and the revs, small scratches on the glass. When it rains, every drop hits the windscreen, runs with the wind, and the wipers really clear it.\n\nThe drive: a coast road at sunset, then a tunnel at almost 240 km/h. In the tunnel the walls start to come apart piece by piece and float. When I come out, the sunset folds itself up like paper and turns into a city at night. At the end the road stops and I land on the roof of a moving train.\n\nRules: the camera never leaves the car until the jump. No loading breaks, no cuts. The hands follow the steering exactly. Keep 60 frames per second on a normal laptop, and lower the detail far away before you lower it on the dashboard.\n\nShow me the grey version of the whole ride first. Then make the inside of the car perfect before you touch the world."
+  },
+  {
+   "t": 85,
+   "g": "Round 1: Racing",
+   "n": "One rainy night, full of neon",
+   "x": "Build a small night drive in the browser with Three.js. One orange sports car, one city, one rainy night. The whole game must stay under 10 MB, so make every texture in code.\n\nThe star is the road. It is black and wet, and it works like a mirror: signs, windows and my own brake lights are reflected in it, stretched by the water and broken by small waves when I drive through. Puddles splash, and the spray hangs in the light of the lamps.\n\nThe city: two kilometres of streets with neon signs in blue, pink and green, steam from the ground, rain in front of every light. Tall houses are simple boxes far away and get doors, pipes and shop windows close to the road.\n\nThe car drifts easily and forgives mistakes. Chase camera, low and close, with a little delay. Add a tiny speed number, nothing else on the screen.\n\nCheck the trees and the people last. If they look like toys, make them darker, move them further away or leave them out."
+  },
+  {
+   "t": 112,
+   "g": "Round 2: Shooters",
+   "n": "A war game that feels expensive",
+   "x": "Build a first-person shooter that runs in the browser. Three.js for the picture, Rapier for the physics.\n\nThe start: I jump out of a helicopter over a destroyed desert town and land with a parachute. Hard midday sun, broken walls, dust in the air, cloth moving in the wind, and a crashed helicopter in the middle of the market.\n\nThe gun: one rifle, done properly. Recoil climbs and comes back, the reload uses both hands, the magazine drops on the ground, and the shells fly out in real size (about 4.5 cm long, not bigger). Aiming takes a moment and the scope is real glass.\n\nThe enemies: eight to twelve soldiers in small groups. They take cover, call each other, throw smoke and go around me. They react after a quarter of a second, and they miss like people do.\n\nThe picture: dust where a bullet hits, chips that fly off the wall, light through holes, smoke that gets thinner. No blood.\n\nPlay three full rounds on your own, film them, and repair the ten moments that look cheapest."
+  },
+  {
+   "t": 134,
+   "g": "Round 2: Shooters",
+   "n": "Robots in a wet hall",
+   "x": "Build a third-person shooter in the browser where I fight robots in a flooded factory hall.\n\nThe place: a dark hall with a thin layer of water on a shiny floor. Every lamp, spark and shot is reflected in it. Steps make rings in the water.\n\nThe hero: one man in a worn jacket, seen over the shoulder. The jacket must be cloth with folds and dull spots, not plastic. He leans out of cover, slides, and reloads while walking.\n\nHis trick: with one key he sends out a glowing copy of himself that runs to the place I point at. The robots shoot at the copy for four seconds, so I can go around them.\n\nThe robots: three kinds, one that walks, one that climbs the walls, one big one with a shield. They come apart where I hit them, and sparks fall into the water.\n\nThe end: when the last one falls, he walks to a broken window and waves at a lighthouse far away. No text, just the sound of the sea."
+  },
+  {
+   "t": 156,
+   "g": "Round 2: Shooters",
+   "n": "Plant the device",
+   "x": "Build a team shooter round for the browser: five against five, in a small Italian town in the sun.\n\nThe town: a square with a fountain, three narrow streets, an arch, a cafe, stairs to a roof. Warm plaster, old tiles, washing lines that move. There must be three ways to each of the two places where the device can be planted.\n\nThe round: my team has two minutes to carry one device to a place and plant it. Planting takes four seconds and everybody can hear it. Then we defend it for 40 seconds. Computer players fill both teams. They hold corners, trade, and come back when they hear planting.\n\nThe gun: one rifle painted in blue and white like old china. I can turn it in my hands and look at it when nothing happens.\n\nThe grenade: pull the pin, throw, bounce, wait. The fire needs a bright core, black smoke and pieces that fly out. It must not look like an orange balloon.\n\nScreen: the time, the two scores, the ammo. Nothing else."
+  },
+  {
+   "t": 187,
+   "g": "Round 3: San Francisco",
+   "n": "San Francisco in 3D",
+   "x": "Bring San Francisco to life in 3D, in the browser, from real public data: building heights, street lines and the shape of the hills. Use Three.js.\n\nStart with four places that everybody knows and make them perfect before you build the rest: the steep street with all the turns, a cable car line, the big red bridge in the fog, and one crossing downtown at night, right after the rain.\n\nThe rules for looking real: hills first, because the city is the hills. Every street gets kerbs, lane marks, wires, trash cans, parked cars and dirt. Windows are not black: most show curtains, lamps or a reflection. Fog rolls in from the sea and stays low.\n\nFill it with life: people on the sidewalks with different coats and speeds, traffic that stops at red lights, a cable car full of passengers.\n\nCompare every place with photos from the same spot. Write down what is different and fix the biggest difference first."
+  },
+  {
+   "t": 226,
+   "g": "Round 3: San Francisco",
+   "n": "A place that doesn't exist anymore",
+   "x": "Rebuild the Sutro Baths in San Francisco as a short film in 3D. It was a giant swimming hall under a glass roof next to the ocean, and it burned down in 1966.\n\nResearch first: find the old building plans, the measurements, photos and postcards. Make a list with every fact and where it comes from. If you have to guess something, write it down as a guess.\n\nThen build it: the iron arches, the huge glass roof, the long pools, the slides, the wooden seats and the signs of that time.\n\nThe light is the star. Late morning sun through a dirty glass roof, blue light from the sea side, moving light patterns from the water on the ceiling. A little steam over the warm pool.\n\nPeople: swimmers in wool bathing suits. Arms and shoulders must keep their shape when they swim. If they don't, keep them in the middle distance.\n\nFilm: 40 seconds, five slow shots, the last one from outside with the waves. End with today's ruin from the same angle."
+  },
+  {
+   "t": 307,
+   "g": "What Grok 5 has been building",
+   "n": "Three small studies: dragon, street kitchen, watch",
+   "x": "Make three short 3D studies in Three.js, one page with three tabs. Each one is ten seconds long, loops, and has one thing that must be perfect.\n\n1. A dragon over a volcano. Perfect thing: the wings. Skin between the bones that fills with air, folds, and shakes at the edge. Lava light from below, ash in the air.\n\n2. A street kitchen at night. Perfect thing: the flame. The cook throws the pan, the oil catches fire, and for half a second the flame lights up the whole place, the faces and the steam.\n\n3. The inside of a mechanical watch. Perfect thing: the time. The tiny balance wheel swings back and forth, the escape wheel moves one tooth at each swing, and the second hand follows. All gears turn at their true speed.\n\nShow me grey versions of all three first. Then work on the one perfect thing in each until it looks filmed."
+  },
+  {
+   "t": 317,
+   "g": "What Grok 5 has been building",
+   "n": "The office that looks like a phone video",
+   "x": "Recreate one normal office room in 3D so well that people can't tell it from a phone video. I'll give you a ten-second phone clip and six photos of the room.\n\nWork like this: measure the room from the photos first, then place the big things, then the small mess. Real rooms have mess: cables, a half-full glass, dust on the screen, a chair that isn't straight.\n\nThe phone is part of the look. Copy it: a slightly wrong white balance, noise in the dark corners, a small jump when it refocuses, brightness that changes when the window comes into view, a hand that isn't steady.\n\nRender the same path as the phone clip. Put both videos side by side, stop at ten moments, and write down every difference in light, colour and edges. Fix the biggest one, render again, and repeat until you can't name a difference."
+  },
+  {
+   "t": 328,
+   "g": "Round 4: The storm",
+   "n": "A lighthouse in a violent storm",
+   "x": "Create a lighthouse in a violent storm, in 3D, as a 30 second film that loops. Three.js or Blender, your choice, and tell me why.\n\nThe water decides everything. Waves of 15 to 20 metres come in with real weight. One of them hits the rock, climbs the tower, covers half of it, hangs there for a moment and falls back as white water. It must break into big sheets first, then ropes, then drops, then fog. Never show the same splash twice.\n\nThe place: an old stone tower on a black wet rock, a small door high above the sea, rust under the railing, one warm window. Use a real lighthouse in the open sea as your model and keep its proportions.\n\nThe light: late evening, low clouds that move fast, rain in streaks. The lamp turns and cuts a beam through the rain. One lightning in the whole film, behind the tower.\n\nTwo cameras: one from a boat that goes up and down, one from a helicopter that shakes.\n\nKeep improving until it looks filmed, not rendered. After each version write down the three things that give it away."
+  },
+  {
+   "t": 388,
+   "g": "Round 5: New York",
+   "n": "All of Manhattan, from the sky to the subway",
+   "x": "Recreate Manhattan with Three.js, running in the browser, from real open city data. True streets, true building heights, every landmark where it belongs: more than 45,000 buildings.\n\nHow I move: I start high above the island and fly down without a loading screen. On the street I can walk, ride a bike, drive a cab or row a boat in Central Park. I can go inside one big museum and down into one subway station.\n\nDetail: simple boxes far away, real fronts with windows, fire stairs and shop signs when I'm near. The places people will check first must be perfect: Times Square, the Flatiron Building, the Brooklyn Bridge, and the arch at Washington Square with its carved words.\n\nLife: people in winter coats with different faces and speeds, cabs that honk, steam from the street, pigeons. An empty Times Square is a bug.\n\nTime: a slider from morning to night. Cracked asphalt and low sun by day, moving signs at night.\n\nStream the city in tiles and hold 60 frames per second. Then walk through each of those places, compare with photos, and fix what looks fake."
+  }
+ ]
+}

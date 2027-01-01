@@ -1,0 +1,103 @@
+{
+ "id": "jKTzDXTLVBs",
+ "title": "13 Crazy Things GPT 6.3 Astra Can Do Now",
+ "seconds": 522,
+ "prompts": [
+  {
+   "t": 30,
+   "g": "From 13 to 8",
+   "n": "A piano made only of physics",
+   "x": "Build a piano that has no recordings inside. Every sound is calculated. It runs in the browser, with a keyboard on the screen, and it can also play a MIDI file that I load.\n\nHow a note is made: a felt hammer hits the string, harder or softer. Each key has one, two or three strings that are a tiny bit out of tune with each other. The strings shake the wooden board, and the board makes the air move. When I lift the key, a damper stops the string.\n\nDon't use samples or a ready piano library.\n\nWork from the inside out. First one single note in the middle, until it sounds like a piano and not like a guitar. Then one low and one high note. Then all 88 keys.\n\nCheck it with numbers and with ears. Show me the sound picture of your note next to a real piano note. Then render the same short piece three times: soft, normal, loud. Loud must sound brighter, not only louder.\n\nTell me which part still sounds fake."
+  },
+  {
+   "t": 75,
+   "g": "From 13 to 8",
+   "n": "What are these cats saying?",
+   "x": "I'll give you a few short videos of my cats. Make one funny video from them, with subtitles that say what each cat might be thinking.\n\nFirst watch and listen. For every clip write down: when the mouth opens and closes, how long the meow is and how it goes up or down, what the ears, the tail and the body do, and what happens around the cat.\n\nThen write the lines. Each line fits the length of the meow and the mood of the body. Keep it short, at most five words per line. Give every cat its own character: one is rude, one is scared, one thinks he's the boss.\n\nThe picture: the clip is big on the left. On the right a small panel shows the mouth from close, with a thin line around it, and the sound as a wave with a moving marker. The subtitle appears exactly when the mouth opens.\n\nPut a small text in the corner that says the words are imagined.\n\nShow me the list of lines first, with the time of each one. When I say yes, cut the video. Then check that no subtitle comes too early."
+  },
+  {
+   "t": 97,
+   "g": "From 13 to 8",
+   "n": "Downhill through an old town",
+   "x": "Build a downhill mountain bike race through an old town, playable in the browser. Three.js, seen from the eyes of the rider, with both hands on the handlebar.\n\nThe track: about two minutes from the top of the hill to the square at the bottom. Narrow streets, stone stairs, sharp corners between old yellow and red houses, wooden ramps, a jump over a wall, a dark passage, then the last straight road with fences, flags and a cheering crowd.\n\nThe ride: the bike has weight. The fork goes down when I brake and land. Both wheels can slide. After a fall I'm back on the track in two seconds.\n\nIt should look like an action camera: wide view, motion blur at the edges, strong sun and hard shadows, brightness that changes when I ride into the dark.\n\nSound: tyres on stone, chain, wind, people who get louder when I pass.\n\nBuild the track from grey boxes first and ride it until it's fun. Then make the first 20 seconds look finished and show me. Only after that do the rest. Keep 60 frames per second."
+  },
+  {
+   "t": 127,
+   "g": "From 13 to 8",
+   "n": "A robot from seven thousand parts",
+   "x": "Build a robot in Blender with Python, out of about 7,000 separate parts. Then film how he puts himself together, and how he does a backflip. Everything in code, no downloaded models.\n\nThe robot: as tall as a man, slim and strong. Inside are metal bones, pistons, gears, cables and two camera eyes. Outside is dark armour in smooth plates.\n\nFilm one, 20 seconds: all parts lie in neat rows on a grey floor. Then they lift off and fly to their places, from the feet up to the head. Bones first, then the pistons, the cables, the eyes, and the armour last. No part goes through another one.\n\nFilm two, 7 seconds: he stands in a dark studio, bends his knees, swings his arms, jumps, turns once backwards and lands. The knees take the weight, and he needs one small step to stand still.\n\nKeep a list with the name, the place and the start time of every part.\n\nFirst show me the jump with a simple figure. The height and the time in the air must be right for real gravity. Then build the robot."
+  },
+  {
+   "t": 154,
+   "g": "From 13 to 8",
+   "n": "Typing on a bare table",
+   "x": "I'll give you a video of my own two hands. I type on a wooden table without a keyboard, as if there was one. Find out what I wrote.\n\nWork like this. First find all ten finger tips in every frame and follow them. Then find the taps: a finger goes down, stops for a moment and comes up again. Make a list with the time, the finger and the place of each tap.\n\nThen lay a normal English keyboard under my hands.\n\nI hit wrong keys often. So for each tap write down the three most likely letters with a percentage. Then look for the sentence that fits best to all taps together. Don't invent words that have no taps.\n\nGive me three things: the sentence, a table that shows every tap with the key I hit and the letter I meant, and a copy of the video with a thin see-through keyboard on the table. Right keys light up white, wrong keys red.\n\nTell me how sure you are about each word."
+  },
+  {
+   "t": 176,
+   "g": "From 13 to 8",
+   "n": "Ancient Rome, open to walk",
+   "x": "Build an open world game in ancient Rome that runs in the browser. Three.js, seen over the shoulder of my hero. He's a poor young man in a white tunic with a small leather bag.\n\nThe city, one area after the other: a big square with temples and statues, a harbour on the river with ships and sacks, a narrow market street with cloth roofs, a bath house with green marble and light from a round window. I walk from one to the next without a loading screen. I can ride a horse too.\n\nLife: at least 80 people near me, in different clothes. They carry jars, sell fruit, sit in the shade and step aside when I run.\n\nThe first mission takes ten minutes: a merchant at the harbour lost a letter. I ask people, follow a thief over the roofs and decide who gets the letter.\n\nThe look: warm southern sun, dust in the air, painted walls with cracks, worn stones. Rome was full of colour, so don't make everything white.\n\nStart with one street and make it alive. Walk through it for five minutes and write down what feels empty or wrong. Then build the next area."
+  },
+  {
+   "t": 221,
+   "g": "From 7 to 4",
+   "n": "Hear a guitar by watching the fingers",
+   "x": "I'll give you a video of a guitar player. The sound is removed. Write down the notes he plays, only from what you see, and then play them for me.\n\nFirst find the guitar: the six strings, the frets and the angle of the neck in every frame. Count the frets from the top and use the dots on the neck to check yourself.\n\nThen look at both hands. The left hand tells you which string and which fret. The right hand tells you when a string is played.\n\nLook for the small things too: a finger that pulls the string to the side is a bend. A finger that moves along the string is a slide. A finger that shakes is a vibrato.\n\nGive me a guitar tab with the time of each note, a MIDI file, and a sound file with a simple guitar sound. Then put the tab under the video, with a line that runs along.\n\nMark each note as sure, likely or guess.\n\nI have the real sound. I'll send it after you're done, and then you count your mistakes."
+  },
+  {
+   "t": 248,
+   "g": "From 7 to 4",
+   "n": "The die in the cup",
+   "x": "I'll give you a video with sound. Somebody shakes one die in a closed cup and puts it down. Find out how much you can really know about the number on top, and be honest about it.\n\nStep one, look. Which number is on top before the cup closes? How big are the cup and the die?\n\nStep two, listen. Mark every hit in the sound, with its time and how loud it is.\n\nStep three, simulate. Build the cup and the die in 3D with a physics engine. Move the cup as in the video. Change the unknown values, like friction and bounce, until the hits fall at the same times as in the sound.\n\nStep four, test yourself. Run it 1,000 times, and each time change the start by a tiny bit, less than you can measure. Count how often each number is on top.\n\nShow me the result as six bars. If they're all about the same height, then nobody can know the number from this video, and you should say so clearly.\n\nNever give me one number without its chance."
+  },
+  {
+   "t": 306,
+   "g": "From 7 to 4",
+   "n": "A human body editor in the browser",
+   "x": "Build an editor for a human figure that runs in the browser. Three.js, sliders on the left, the figure on the right. It's for artists and game makers.\n\nThe figure: a grown person in a simple grey sports suit, standing relaxed. I can change height, weight, muscles, age and the shape of the face. When I move one slider, skin and clothes follow.\n\nThree parts must be very good. Hands: every finger bends at the right joints, and the skin gets folds. Eyes: a wet surface, a deep iris with fine lines, pupils that react to light. Mouth: single teeth, gums, a tongue, lips that close properly.\n\nLayers: one button each for skin, muscles, tendons and bones. When I bend the foot, I see which muscle pulls.\n\nHair: I can comb it and cut it. Cloth: I choose a shirt, and it moves when the figure walks.\n\nExport as a GLB file with bones, so I can use it in a game.\n\nStart with one hand only. Make it bend, close and hold a cup. When it looks like a photo, go on to the head. Keep a list of all parts that come from other projects, with their licence."
+  },
+  {
+   "t": 343,
+   "g": "From 3 to 1",
+   "n": "Twenty seconds of freedom",
+   "x": "Make a 20 second animation that loops without a visible cut. You're free to choose what it shows. I should watch it three times in a row because it feels so good.\n\nMy advice: choose one object and let it change. For example a beetle made of green enamel and gold, like old jewellery. It opens its wings, under the wings are more wings, they spread out like a flower with an orange stone in the middle, and then everything folds back together.\n\nWhat makes it feel good: parts that fit exactly, soft starts and soft stops, a small pause before the big moment, one click when something closes. Everything moves in rhythm.\n\nWrite your own small renderer for it and use the graphics card. Light should bounce at least twice, metal must show real reflections, and edges must be clean.\n\nFirst write down three ideas in two sentences each, and choose one. Then make a version with grey shapes and look only at the timing. Render the last picture and the first picture next to each other.\n\nGive me a square video, 60 frames per second."
+  },
+  {
+   "t": 359,
+   "g": "From 3 to 1",
+   "n": "A city lit by a thousand mirrors",
+   "x": "Make a 40 second film in 3D. Deep inside an old volcano there's a city. The sun never gets down there. So people put a thousand mirrors on the rim, and every morning they turn them and send the light down.\n\nThe story: it's dark and blue, a few windows are lit. Far above, the sun touches the first mirror. One beam hits a tower. Then the next one, then hundreds. Light runs over roofs, bridges, a big dome and a green lake, until the whole city is gold. Then we see one huge mirror that moves a little too far. We follow its light through a window. There sleeps an orange cat, and the light stays on her.\n\nWrite your own ray tracer for it in C++ or Rust, on the graphics card. The light must really go from the sun to the mirror and to the city. Don't fake the beams.\n\nSize: thousands of houses, different roofs, smoke, birds as tiny dots.\n\nThe cat needs love: fur, slow breath, one paw that moves.\n\nMusic: quiet strings, more instruments with every mirror, one soft note for the cat.\n\nRender eight small stills first and check the story."
+  },
+  {
+   "t": 389,
+   "g": "From 3 to 1",
+   "n": "A copy of my own key",
+   "x": "I want to print a spare copy of my own key out of plastic. The key lies in front of me. I'll give you two photos of it, one from each side, on paper with a ruler next to it. I'll also give you the length, the width and the thickness, measured with a caliper.\n\nMake the model in Blender with Python. Put all sizes into a list at the top of the script, in millimetres, so I can change one number.\n\nWork like this: correct the angle of the photos with the help of the ruler. Draw the outline and measure the depth of every cut and the distance from the shoulder to each cut. Then look at the long grooves on both sides and build them too.\n\nDon't trust one photo. Compare both and tell me if they don't agree by more than 0.1 millimetres.\n\nGive me an STL file, a picture with all sizes on it, and settings for the printer: layer height, direction on the plate, material.\n\nPlastic gets a bit thicker in print. So make three versions: exact, 0.1 thinner and 0.2 thinner. Remind me to test it softly with the door open."
+  },
+  {
+   "t": 413,
+   "g": "From 3 to 1",
+   "n": "Which page am I reading?",
+   "x": "I'll give you a video of my face while I read one page of a book. You see my eyes and the cover, but never the page. I'll also give you the text of the book as a PDF. Find out which page it was.\n\nStep one: follow my eyes. Find the pupils in every frame and take out the movement of my head. Then make a line that shows where I look, from left to right and from top to bottom.\n\nStep two: turn it into lines of text. A slow way to the right and then a fast jump back is one line. Count the lines.\n\nStep three: do the same with the book. For every page make a list of its lines: how many, how long, where paragraphs begin.\n\nStep four: compare my eyes with every page and sort the pages, best first.\n\nPlay fair. Don't use how thick the book is on the left side, and tell me if you saw any other hint. Show me the five best pages with points, and how big the distance is between number one and number two. If it's small, say that you don't know."
+  },
+  {
+   "t": 433,
+   "g": "From 3 to 1",
+   "n": "A chair that stands inside the phone",
+   "x": "Build a web page for my phone that makes a 3D chair look as if it really stands behind the glass. When I move my head, I see it from another side, like through a window.\n\nHow it works: the front camera finds my eyes and measures where my head is, left, right, up, down and how far away. The page then draws the chair exactly from that point, with the screen as the window frame.\n\nThe chair: a modern office chair with a net back, arms, a metal foot and five wheels. I can load my own GLB file instead. It stands on a dark floor with a soft shadow, and a few lines on the walls make the depth clear.\n\nMake it calm. The chair must not shake when I hold still, and it must not lag behind when I move.\n\nButtons: start the camera, set the middle, change the chair. The video never leaves the phone, and you say so on the page.\n\nIf I don't allow the camera, I can move the view with my finger. Test it with a simple box first. Lines on the box must look straight from every side."
+  },
+  {
+   "t": 441,
+   "g": "From 3 to 1",
+   "n": "Read my lips",
+   "x": "Build a web app that turns silent speech into text. I look into the camera, move my lips without any sound, and my words appear as subtitles.\n\nInside: find my face, cut out the mouth, make it the same size and brightness in every frame, and give short pieces of it to an open model for lip reading. Look for a free model that can run on my own computer, tell me which one you chose, its licence and how big it is.\n\nThe page: my picture is big, the subtitle sits under my mouth, and a list on the side collects all sentences. While I speak, the words are grey because they can still change. When I stop for one second, they get white and stay.\n\nBe honest in the design. P, B and M look the same on the lips. So mark words that are not sure, and show two other options when I touch them.\n\nAdd a short practice: the app shows me ten easy sentences, I say them without sound, and it counts how many words were right.\n\nEverything stays on my computer. Test it with one recorded video before the live camera."
+  },
+  {
+   "t": 452,
+   "g": "From 3 to 1",
+   "n": "Where is each person looking?",
+   "x": "I'll give you a video of two people who talk to each other. I filmed it myself, and both of them know about this. Show me where each person looks at every moment, and how they sit in the room.\n\nFor every frame find both heads and work out their direction: left or right, up or down, tilted. Then find the eyes and correct the direction with them, because people often look somewhere else than their nose points.\n\nDraw it into the video. A thin beam starts between the eyes and ends where the look ends. It's blue when it goes past the other person and orange when it hits the face.\n\nIn one corner put a small map from above, with both people as dots, their distance in metres and their view as a cone.\n\nAfter the video give me a chart: how much of the time did each one look at the other, and who looked away first?\n\nSmooth the lines, but don't hide fast looks. If the picture is too blurry, make the beam grey and write unsure. Test ten random frames by eye and tell me how many were wrong."
+  }
+ ]
+}

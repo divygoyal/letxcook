@@ -1,0 +1,103 @@
+{
+ "id": "joTA81rkdDg",
+ "title": "GPT 6.3 Astra vs Gemini 4 Neon: 14 Tests, Who Wins?",
+ "seconds": 623,
+ "prompts": [
+  {
+   "t": 31,
+   "g": "Round 1: Giant 3D worlds",
+   "n": "A seaplane hit by lightning",
+   "x": "Make a 30 second film in 3D from inside the cockpit of a small seaplane, for the browser with Three.js. We're on the way to Miami at sunset. Lightning hits us, and we come down in the sea.\n\nThe cockpit must feel real: round instruments with needles, scratched metal, worn labels, a photo stuck in a corner, rain that runs over the glass. Every needle shows what the plane really does. When we fall, the height falls.\n\nFive parts. Calm: the skyline in orange haze, engine hum. Darker: first drops, the water below loses its shine. The hit: one white flash, sparks on the nose, half of the lamps go red, the engine coughs. Down: the nose comes up, the waves get big. Water: a hard blow, white foam, then green light, bubbles behind cracked glass, and silence. Nobody gets hurt in the picture.\n\nThe camera is a head. It looks at the instrument that matters, and it shakes only when the plane shakes.\n\nStart with the cockpit and a plain blue sky. If I believe it in that light, bring the storm. Then stop at every second and check the needles."
+  },
+  {
+   "t": 58,
+   "g": "Round 1: Giant 3D worlds",
+   "n": "A space station at Jupiter",
+   "x": "Build an interactive 3D page with Three.js: a space station, two and a half kilometres long, that flies around Jupiter. One HTML file that also works offline. Invent your own station, not one from a film.\n\nIt has eight parts on one long axis: two big rings that turn, gold tanks, living rooms, a dock, wings for solar power, engines, and a command room with one red light like an eye. Each part has fine edges, plates, pipes and lit windows. The windows are tiny. That's how I feel the size.\n\nJupiter fills half of the sky, with moving bands and the red spot. Its light falls on the side of the station that looks at it.\n\nFour buttons: orbit, command room, near the sun, take apart. With the last one the eight parts slide away from each other, and each shows its name and its job. Between the views the camera flies, it never jumps.\n\nShow me the grey station from the side first, then one finished part, close. If that part looks like a toy block, make the edges finer before you build the other seven. Keep it at 60 frames per second."
+  },
+  {
+   "t": 86,
+   "g": "Round 1: Giant 3D worlds",
+   "n": "Eight small worlds from blocks",
+   "x": "Build eight small worlds from blocks, and the engine that shows them. No finished 3D library. Write it yourself in WebGL: blocks, light, shadow, fog, water. One HTML file, and the keys 1 to 8 change the world.\n\nThe worlds: a castle in an autumn forest, a harbour town on a hill, an island in the sky with an airship, a pirate bay, a temple between waterfalls, a village in giant trees, a narrow city street with neon signs in the rain, and a mountain village in the snow with a train.\n\nEach world is a stage of about 128 by 128 blocks. It has one hero that I see first, one light that fits, three things that move, and at most twelve colours. Windows glow. Water reflects.\n\nThe camera circles slowly, 12 seconds per world, and comes close once. It must still look good from near.\n\nFirst build the engine with one tree and one lamp, and measure how many blocks it can show at 60 frames per second. Then make all eight worlds rough, side by side. If two look alike, change one. Details come last."
+  },
+  {
+   "t": 137,
+   "g": "Round 1: Giant 3D worlds",
+   "n": "A rocket launch that looks filmed",
+   "x": "Make a 25 second rocket launch in 3D that people take for a real recording. Three.js, one HTML file. Invent the rocket, no logos.\n\nThe rocket is white with black marks and two boosters. There's frost on the cold tanks, and thin white gas blows off to the side. Next to it stands a steel tower with stairs, pipes and arms that swing back in the last second.\n\nThe order counts. Water sprays on the pad. Orange light under the engines. Then smoke shoots out to both sides, faster than a car. The rocket stands for a moment, then it rises, slowly. After the tower it leans over a little and gets faster.\n\nThe smoke decides if it looks real. It's thick, lit by the fire from inside, it rolls, and it stays there when the rocket is gone.\n\nFilm it like a team far away: long lens, a small shake, the camera a bit late, air that shimmers. The sound arrives two seconds after the light.\n\nStart with a grey rocket and only the smoke. Look up three real launches and write down what happens in each second. Compare your film with that list."
+  },
+  {
+   "t": 172,
+   "g": "Round 2: Real things",
+   "n": "An espresso, very close",
+   "x": "Make a 30 second film of one double espresso, so close that we forget everything else. Three.js, one HTML file. People should think it was filmed.\n\nFive pictures. One: the filter holder with its wooden handle, a white cup, warm lamps far behind. Two: the metal sieve from below, the first dark drops push through the holes. Three: the drops join into one thin stream that trembles. Four: from above, the cup fills, and the foam turns in brown and gold stripes. Five: the last drops, rings on the surface, steam.\n\nCoffee isn't brown water. At the start it's almost black and thick like honey, later it's lighter and thinner. The foam has tiny bubbles, bigger ones at the edge, and it moves with the stream.\n\nThe lens: only a few millimetres are sharp, and the sharp place moves to where something happens. Steam rises slowly and never in a straight line.\n\nBegin with the stream alone in front of black. Watch it at a quarter of the speed. When it behaves like a liquid, build the cup and the cafe around it. Then compare your stills with real close-up photos."
+  },
+  {
+   "t": 200,
+   "g": "Round 2: Real things",
+   "n": "My hand, rebuilt from a phone video",
+   "x": "I'll give you a phone video of my hand, about five seconds long. Rebuild exactly this hand in 3D and let it make the same movements. Three.js or Blender, tell me which and why. Build the shape yourself, don't load a finished hand.\n\nFirst go through the video picture by picture and write a list: how long is each finger next to the palm, how thick are the joints, where are veins, creases, nails, scars and hair, what does the sleeve look like? Everything on that list must be in the model.\n\nWhen I make a fist, the skin over the knuckles gets tight, folds appear in the palm, and the thumb lies over the fingers. Fingers never go through each other. Skin lets light in, so it's redder at the tips.\n\nPut three things on one page: my video, your hand, and your hand as a wire model, all at the same moment, with one slider for the time.\n\nStart with a rough grey hand that moves correctly. Then check ten moments and write down how far each fingertip is off. Repair the worst one first. I should recognise my own hand, not just any hand."
+  },
+  {
+   "t": 221,
+   "g": "Round 2: Real things",
+   "n": "The tower and the dancing fountains",
+   "x": "Make an 18 second film in Blender with Python: the Burj Khalifa in the evening, and the fountains in front of it.\n\nDon't film a postcard. Take me there. Shot one, 4 seconds: behind people at the railing, the water starts. Shot two, 4 seconds: from a small wooden boat on the lake, drops on the lens. Shot three, 5 seconds: low between the jets, then the camera shoots up with them along the tower. Shot four, 5 seconds: from high above, the lake glows in the middle of the city.\n\nThe fountain is a dance. Write a simple plan for it first: rows, waves, circles, one big shot at the end. Each jet breaks up at the top, and falls back as rain and mist, lit from below.\n\nThe tower is 828 metres high, with three wings that step back as they climb and thousands of small windows, some of them dark. The sky still has a bit of blue, so we see the outline.\n\nRender small and rough first, with grey towers and plain jets, and check the camera. Make the good pictures after my yes, and tell me how long one of them takes."
+  },
+  {
+   "t": 242,
+   "g": "Round 2: Real things",
+   "n": "A night ride through Reykjavik",
+   "x": "Make a 60 second bike ride through Reykjavik on a snowy winter night, seen by the rider. Three.js, one HTML file. I see the handlebars, my gloves and a small display with the speed.\n\nThe way is real: the shopping street with Christmas lights, the street with the rainbow on the ground, the big church, coloured houses, the water, the steel sculpture that looks like a ship, and the concert hall of glass, glowing in every colour. Look at a map and photos first, so left and right are correct.\n\nSnow falls and shines in the lamps. Car tracks lie on the road. My breath is visible. People with hats walk by, a cat sits on a wall.\n\nThe northern lights begin after 25 seconds. First there's only a green shine on the roofs. Then I come around a corner, and the whole sky moves.\n\nI slow down in curves, the bike leans, and the display shows the true speed. At the end I brake at the water, and the hall is mirrored in it.\n\nShow me the route with grey houses first. Then finish the three famous places before the rest, and compare them with photos."
+  },
+  {
+   "t": 300,
+   "g": "Round 3: Brains",
+   "n": "A small brain that learns Snake",
+   "x": "Write a small neural network in Python that teaches itself the game Snake. Use PyTorch on a normal processor, and write the learning part yourself.\n\nThe game: a board of 10 by 10 fields. The snake turns left, turns right or goes on. It gets a point for an apple and dies when it hits itself or the wall.\n\nThink about what the network can see before you think about its size. The next field alone isn't enough. Let it know how much free space lies in each direction, where the apple is, and where its own tail is. Explain your choice in five sentences.\n\nLet it practise for 500 games. Fix the random start number, so I can repeat it.\n\nThen the real test: 50 new games. Give me the average, the best and the worst, and compare them with a simple rule like \"always go to the apple\". If the network isn't better, say so and change what it sees.\n\nBuild one page that shows a game live: on the left the board, on the right the network with points that light up, below it the three possible moves and how sure it is."
+  },
+  {
+   "t": 345,
+   "g": "Round 3: Brains",
+   "n": "A haunted cathedral from blocks",
+   "x": "Build a giant cathedral for a block-building game, the home of an old vampire family. Give me one .schem file for my world, and a small 3D page where I can look at it first.\n\nSize: about 80 blocks wide, 140 long, 110 high. Outside: two towers at the front, a thin one in the middle, arches that hold the walls, and a large round window that glows red.\n\nInside, in one line: the gate, the long hall with benches, a red carpet, chandeliers, then the altar under a golden roof. Stairs behind it go down into a crypt with coffins and blue lanterns. Outside there's a graveyard with dead trees, roses and a crooked fence.\n\nMix at least four kinds of stone in every wall: clean at the top, cracked and with moss at the bottom. No wall is flat for more than five blocks. Tell small stories: one bench is turned around, one coffin is open.\n\nFirst show me the outline from the front and the side. Then one finished piece of wall. If both are good, build the rest. At the end walk through it and check that no room is empty or completely dark."
+  },
+  {
+   "t": 386,
+   "g": "Final round: Quick fire",
+   "n": "A frog on a bicycle",
+   "x": "Make a 30 second animated film in 3D with Three.js: a frog rides his bicycle through a small old town on a sunny morning. It should feel like the start of a big animation film.\n\nThe frog: large shiny eyes, a brown cap, a long red scarf, thin legs that really push the pedals. He's happy, and I see it in his whole body. The red apples in his basket jump on every bump.\n\nThe street: old stones, striped roofs over the shops, bread in a window, flower boxes, small flags, low golden sun.\n\nEight short shots. From the side. The wheel and the chain, close. His face. From above, pigeons fly up. An apple falls out, and he catches it with his tongue. From behind, the scarf flies. Somebody waves, he waves back and wobbles. At the end he rides into the sun. Change the size with each shot: far, near, very near.\n\nDo the frog first, standing still, with four faces: happy, surprised, proud, scared. If I like him in grey, build the town. Keep the town softer than the frog, so my eye stays with him. Check in slow motion that his feet never leave the pedals."
+  },
+  {
+   "t": 422,
+   "g": "Final round: Quick fire",
+   "n": "A lion that really runs",
+   "x": "Draw a lion at full speed on the savanna, seen from the side, as an endless loop. One HTML file, SVG or canvas, no pictures from the internet.\n\nThe run is everything. In a gallop there's a moment when all four feet are in the air under his body, and a moment when he's stretched out long. The back bends and opens like a spring. The head stays almost calm, the shoulders move under the skin, the tail balances. Study real slow-motion pictures, draw eight key poses first, and note which foot is on the ground in each.\n\nThe lion: heavy chest, thin waist, a mane that follows a little later, dust where his paws push off. His face is serious, not a cartoon. Behind him runs a lioness in her own rhythm.\n\nThe land has five layers: blurred grass in front, the lion, trees with flat tops, hills, a large low sun. Each layer has its own speed, and the ground moves exactly as fast as his feet.\n\nCheck it at a quarter of the speed. Do his paws slide on the ground? Repair that first. Then look for the jump where the loop starts again."
+  },
+  {
+   "t": 438,
+   "g": "Final round: Quick fire",
+   "n": "A rider on a zebra",
+   "x": "Make a 12 second loop of a woman who rides a zebra at full speed over the savanna. Seen from the side, flat drawing with depth, one HTML file, canvas or SVG.\n\nZebra and rider are one movement. When the back comes up, she goes up a moment later. Her knees take the shock, her hands follow the neck. Her hat stays on, but only just. A long red scarf flies behind her and shows the wind.\n\nThe stripes are the hard part. They belong to the body. They bend with the muscles, get narrow at the legs, run into the short mane, and never slide over the skin. Draw them on the standing zebra, tie them to the body, then let it move.\n\nThe place: high golden grass that rushes past in front, dust behind the hooves, single trees, pink mountains in the evening light, a few birds.\n\nSound: four quick beats, then a short pause, in time with the hooves.\n\nShow me the run first, only as a skeleton of lines. If it gallops and doesn't rock like a wooden horse, draw the rest. Then watch the loop ten times in a row and look for a jump."
+  },
+  {
+   "t": 455,
+   "g": "Final round: Quick fire",
+   "n": "An elevator into space",
+   "x": "Build an interactive page in 3D: an elevator that goes from a city in the ocean up into space. Three.js, one HTML file. I move with the mouse wheel, from the waves to the stars.\n\nFive stops. The city: a round harbour with towers and ships, and in the middle a cable as thick as a house. The clouds: a white ring around the cable, drops on the glass. The edge: the sky turns black, and the earth gets round. The long ride: other cabins pass, the sun is hard and white. The dock: a golden half circle in orbit, and a ship as long as a street that is still being built.\n\nA thin line at the side shows the height. Use true numbers: clouds below 10 kilometres, space from 100, the dock at about 36,000. Tell me how you shortened the middle part.\n\nThe cable must be straight and unbroken in every picture, because everybody will look at it. Keep the glow low, so the lines stay sharp.\n\nMake the whole ride with plain shapes first. Then build the dock, because it's the reward. At the end scroll very fast and very slowly, and repair what breaks."
+  },
+  {
+   "t": 500,
+   "g": "Not only 3D",
+   "n": "A security check of my own code",
+   "x": "Check the security of my own project. I own this code, and you have my permission. Read only: don't change a file, don't install anything, don't touch a running server.\n\nFirst make a map in simple words: where data comes in, where it's stored, who may do what, and which outside services are connected.\n\nThen go through these points one by one: login, rights (can user A see the data of user B?), everything a user can type or upload, passwords and keys in the code or in old versions, old packages with known holes, error messages that say too much, payments.\n\nFor each problem tell me where it is, with file and line, what could happen, in one sentence that my mother would understand, how bad it is from one to five, how sure you are, and how to fix it. Describe the repair, not an attack.\n\nDon't sell a guess as a finding. Put unsure things in a separate list.\n\nAt the end: the three things I should repair this week, what is already good, and which files you didn't read. If you can't do one part of this, say which part and do the rest."
+  },
+  {
+   "t": 538,
+   "g": "The finale",
+   "n": "A whole scene, rebuilt from its video",
+   "x": "I'll give you a video of about 45 seconds. It shows a flight over the sea, made in code. Rebuild the whole scene in 3D from this video alone. Three.js, one HTML file.\n\nWatch it three times with three questions. What is there? List all objects with place, size and colour. What moves? Write down the way of the plane and the camera, with the seconds. What does the light do from the first to the last picture?\n\nThe order must be the same: the start, the flight low over the water, the rings in the sky, the red gate that stands in the sea, the islands with small houses, the turn into the sunset.\n\nThen make it look better, but don't change what happens. Waves with a real shape, clouds that are mirrored in the water, a plane that stays clear in every moment, a warmer evening.\n\nBuild the flight with grey shapes first. Then play both videos side by side, started at the same second, and stop at 15 moments. Write down what is missing, what is in the wrong place, and which colour is off. Repair the list from the top, then do it a second time."
+  }
+ ]
+}

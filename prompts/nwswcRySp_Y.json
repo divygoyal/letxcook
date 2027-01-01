@@ -1,0 +1,103 @@
+{
+ "id": "nwswcRySp_Y",
+ "title": "DeepSeek V4.1 Flash vs Claude Opus 5.5 vs GPT-6.3 Astra: Who Wins?",
+ "seconds": 511,
+ "prompts": [
+  {
+   "t": 34,
+   "g": "Round 1: A ship, a city and real bugs",
+   "n": "A golden ship you can walk through",
+   "x": "Build a golden sailing ship on the open sea with Three.js, in one HTML file. I can look at it from outside and also walk through it.\n\nOutside: a big old ship with three masts, full sails that fill with wind, ropes that lead to real points, and a curled bow. The wood is dark and covered with golden carvings. The back of the ship is a small castle with rows of warm windows and big lanterns.\n\nInside: a captain's cabin with candles, a brass globe, a table with a map, books and a red carpet. The floor moves softly with the ship, and the light of the lanterns swings.\n\nThe sea: real waves that lift the ship, foam at the bow, and a path of sunlight on the water. No stripes and no flat clouds like cut paper.\n\nTime: one slider from day to sunset to night. At night the lanterns light the sails from below, and stars come out.\n\nGive me three buttons: fly around, go to the cabin, walk by myself.\n\nStart with a grey ship on moving water. Check it at day and at night, and fix the sea before you add more gold."
+  },
+  {
+   "t": 75,
+   "g": "Round 1: A ship, a city and real bugs",
+   "n": "New York on a floating island",
+   "x": "Build a small model of New York out of tiny cubes, on an island that floats in the sky. Three.js, one HTML file, and I can turn it with the mouse.\n\nThe time is just after sunset. The sky is deep blue with a pink line at the horizon, and thousands of windows are on.\n\nWhat must be there, in the right place: the Statue of Liberty on her own little island with a glowing torch, the tall glass tower at the south end, the old skyscraper with the pointed top, the bridge with the two stone towers and its cables, and the brick houses on the other side of the river. Use a map for the positions.\n\nLife: boats with white trails, yellow cabs on the streets, a train on the bridge, blinking lights on the roofs. At the edge the water falls down into the clouds.\n\nThe cubes are small. A tower needs at least 40 cubes of height to look like itself.\n\nShow me the shape of the whole island in grey first. I should know which city it is without any light or colour."
+  },
+  {
+   "t": 104,
+   "g": "Round 1: A ship, a city and real bugs",
+   "n": "Find the bugs nobody told you about",
+   "x": "Go through my whole code project, find the real bugs and repair them. I'll give you the folder. You may read everything, run the program and run the tests.\n\nWork in this order. First read the project until you can explain in ten lines what it does. Then make a list of the places where mistakes are likely: money, dates, access rights, empty values, two things that happen at once, errors that are swallowed. Then check every file, not only these places.\n\nFor each bug you think you found: prove it. Write a small test that fails because of it. If you can't make it fail, write it down as a maybe and don't touch the code.\n\nThe repair must be as small as possible. Don't rename things or rewrite parts that work. After each repair run all tests again.\n\nAt the end give me a table: the file and the line, what goes wrong, when a user would notice it, how you proved it, what you changed. Sort it, worst first. Below it put the list of maybes.\n\nKeep going until you've read every file once. Tell me honestly which parts you didn't check."
+  },
+  {
+   "t": 140,
+   "g": "Round 2: Made with code only",
+   "n": "A pelican on a motorbike through five thousand years",
+   "x": "Make a 20 second film in 3D, in 16:9, with sound. A white pelican with brass goggles rides an old black motorbike through four times of history. Use Blender with Python, and give me one finished MP4.\n\nThe four places, five seconds each: Egypt with pyramids and sandstone columns. A street in an old Chinese capital with wooden houses, red pillars and cloth signs. A harbour full of tall sailing ships. A rail yard with brick halls, where a steam train passes behind him.\n\nHide every change: something close to the camera covers the picture for a moment, like a column, a cloth or a crate. Behind it, the next time begins. He never stops and always rides in the same direction.\n\nHe should look like a real animal. Single feathers that move in the wind, a heavy beak, feet on the pegs. The bike has scratches. Dust only behind the back wheel.\n\nThe background gets as much work as the bird.\n\nRender one still from each place first and show me all four next to each other. If one looks empty, fix it before you animate."
+  },
+  {
+   "t": 171,
+   "g": "Round 2: Made with code only",
+   "n": "One match, very close",
+   "x": "Create one burning match, filmed from very close, with pure Three.js in one HTML file. The film is 15 seconds long and loops.\n\nWhat happens: the red head of the match scratches over the side of the box. Sparks jump. The head catches fire with a short, bright burst. Then the flame eats its way along the wood. The head turns black, cracks and bends. Near the end the flame gets small and goes out. A thin line of smoke rises and curls.\n\nThe flame is everything. It has a blue foot, a dark part around the wood, and a bright yellow body with a soft tip. It moves with the air, it isn't just a picture that shakes. Its light falls on the box, on the wood and on the smoke.\n\nShow the small things: fibres in the wood, the rough surface on the box, grains that break off, a red glow on the burned part that gets darker.\n\nThe box has a small label with your own drawing. The background is black.\n\nFirst get the time right: scratch, burst, calm flame, end. Then work on the flame until it doesn't look drawn."
+  },
+  {
+   "t": 199,
+   "g": "Round 2: Made with code only",
+   "n": "A cartoon pelican through time and space",
+   "x": "Make a fast and happy 3D cartoon with Three.js, one HTML file, 30 seconds. A white pelican on a turquoise bicycle rides through time and space on a road of light.\n\nThe pelican: big eyes, a huge orange beak, pilot goggles, a red scarf that flies behind him. He pedals hard.\n\nThe trip: he bursts out of a white flash and rides past dinosaurs, then past pyramids with palm trees and a sailing boat, then next to a red steam train under pink clouds. Then he jumps into open space, flies around a black hole with a bright ring, and lands in a neon city of the future. At the end he shoots into a flash of light, and that is the first picture again.\n\nEvery place has its own colour, so I know at once that we're somewhere new.\n\nHe must really travel. The ground runs, things pass close to the camera, and the camera changes its side. A bird that pedals in front of a moving wallpaper is not enough.\n\nFirst block the whole ride with boxes and check the speed. Then build the pelican, then one place after the other."
+  },
+  {
+   "t": 230,
+   "g": "Round 2: Made with code only",
+   "n": "A road bike, correct down to the chain",
+   "x": "Model a classic road bike in Blender with Python. No downloaded parts. It must look right to somebody who repairs bikes.\n\nThe bike: a dark green steel frame with thin tubes, cream coloured letters with a name you made up, orange tape on the curved handlebar, a brown leather saddle, tyres with light brown sides, polished metal parts.\n\nThe sizes: wheels of 700C, a frame for a person of 1.80 metres, and real angles for the frame. Write all numbers into one list at the top of the script.\n\nWhat people get wrong, so do it properly: every spoke goes from the hub to the rim and crosses others. The chain has single links and lies on the teeth. Brake cables end in the brakes. The fork bends forward in a smooth line.\n\nPictures: one from the side, one from the front at an angle, and close-ups of the gears, the handlebar and the saddle. Soft studio light, grey background.\n\nCheck your work in this order: side view against photos of real bikes, then each joint up close. Look for parts that float, cut through each other or have no screw. Write down what you find and repair it."
+  },
+  {
+   "t": 261,
+   "g": "Round 2: Made with code only",
+   "n": "The frog on a bicycle",
+   "x": "Make a 20 second cartoon in 3D. A friendly frog rides a bicycle down a sunny street in an old town. Three.js, one HTML file, and it loops.\n\nThe frog: bright green, a light belly, big golden eyes that blink, a small brown cap and a red scarf. He's the star, so he fills at least a third of the picture. He looks around and waves right into the camera once.\n\nThe bike: light blue with cream tyres. In front hangs a woven basket full of shiny red apples.\n\nThe street: grey cobblestones, houses in soft colours, striped roofs over the shops, pots with flowers, small flags between the houses, leaves in the wind.\n\nFive cameras: from the side, from above, from behind, close on the basket, and from the front for the wave.\n\nHis knees and feet must follow the pedals exactly, both hands stay on the handlebar, except for the wave. His body leans when he turns.\n\nBuild the ride with a simple grey frog first. Look at his feet in slow motion. If they slide off the pedals, fix this before you paint anything."
+  },
+  {
+   "t": 296,
+   "g": "Round 2: Made with code only",
+   "n": "A Greek Muse in marble and gold",
+   "x": "Make a 20 second film about a Greek Muse, everything made with code: the models, the movement, the effects and also the music. Three.js or Blender, give me a finished video in 16:9.\n\nThe story: one drop of liquid gold falls and hits a white surface. The splash rises and becomes a spinning crown. Behind it stands a temple above the clouds with a huge pale moon. There she is, a woman of white marble with fine golden cracks, a wreath of golden leaves in her hair and a golden lyre in her arms. She opens her eyes, touches one string, and a wave of light runs through the temple. At the end only the golden wreath is left on a white page.\n\nHer face decides if this works. Calm, even, with real eyelids, a soft mouth and a straight nose. Make a still of the face alone and work on it until it's beautiful from the front and from the side.\n\nThe fingers really touch the string when we hear it.\n\nMusic: one harp, soft voices, one deep note when the drop lands.\n\nShow me five stills first, one for each part of the story."
+  },
+  {
+   "t": 318,
+   "g": "Round 2: Made with code only",
+   "n": "The ink dragon",
+   "x": "Create a 20 second film in code where black ink turns into a dragon. It should look like an old Chinese ink painting that started to move. One HTML file, 16:9, no picture files and no AI video.\n\nThe look: warm white rice paper with fibres, black ink from deep black to pale grey, one red sun, and a little gold. Leave much of the paper empty.\n\nWhat happens: a single drop of ink falls into water and spreads out in curls. The curls become mountains in the mist. Something moves behind them. The dragon comes up between the peaks, flies through the clouds in long waves and disappears. Then his head comes straight at us, with open mouth and golden eyes. His body passes close to the camera, scale after scale. In the end he turns into one round brush stroke.\n\nThe dragon: a strong thick body, horns, a wild black mane, long thin whiskers, claws, and dark scales with golden edges. The head leads, and the body follows the same path with a small delay.\n\nFirst draw the flight path with a simple tube. Then the head, as a still. Then put everything together."
+  },
+  {
+   "t": 346,
+   "g": "More builds",
+   "n": "Where the river meets the sea",
+   "x": "Build a small piece of coast in 3D, like a model on a table. Three.js, one HTML file, I can turn it and zoom in. The topic is one thing only: a river that flows into the sea.\n\nThe ground: a cut block of land with sandy hills, palms, round bushes and dark rocks. At the cut side I can see the water from the side, with light in it.\n\nThe water has three parts, and each one behaves in its own way. The river is brown green and flows downhill, faster in the narrow places and around stones. The sea is blue, and waves roll to the beach, break and pull back. In the middle the two meet: colours mix, small waves go against the stream, and lines of foam move.\n\nThe river must cut into the sand. It has a bed and banks, and it really reaches the sea.\n\nAdd small life: two boats that go up and down, a few birds, people on the beach.\n\nMake only the ground and the flow first, with arrows that show the direction. When the way of the water is right, add colour, foam and light."
+  },
+  {
+   "t": 370,
+   "g": "More builds",
+   "n": "A pagoda garden in the clouds",
+   "x": "Build a Japanese garden on a floating island, all of it from small cubes. Three.js, one HTML file, with the mouse I can turn, move and zoom.\n\nThe garden: a red pagoda with five roofs and a golden top, a row of red gates over stone steps, a tea house with a straw roof, a curved bridge, a pond with fish, a waterfall that drops from a rock into the pond and then over the edge of the island. Pink cherry trees, red maples, bamboo, stone lamps.\n\nAround it: smaller islands on different heights, one of them tied to the big one with a rope bridge. Clouds move slowly below. White cranes fly past in a loose group.\n\nThree buttons: day, evening, night. At night the lamps and windows glow, and small lights fly over the pond.\n\nMovement everywhere, but quiet: petals fall, water runs, a little smoke comes from the tea house.\n\nPlan the paths first. A visitor must be able to walk from the gates to the pagoda. Then build it from big to small, and look at it from six sides to find empty corners."
+  },
+  {
+   "t": 380,
+   "g": "More builds",
+   "n": "The little shop in the rain",
+   "x": "Build a small Japanese corner shop at night in the rain, as a model on a square base. Three.js, one HTML file, and I can turn around it.\n\nThe shop is the only bright thing. White light falls out through the big windows onto the wet street. Inside I can see full shelves, a counter, a fridge with bottles, and a coffee machine. Invent your own name for the sign and your own labels.\n\nOutside: a bicycle, a drinks machine, bins, a traffic light that changes, a pole with many wires, a small dark house next door with two warm windows.\n\nThe rain: thin lines that I only see in front of light. Drops hit the street and make rings. Water runs from the edge of the roof. The street reflects the sign and the windows, softly and a little broken by the water.\n\nSmall movement: the door opens, the bell rings, a cat waits under the roof.\n\nFirst place everything in grey and find the best angle. Then the light. Look closely at the shelves. If they look like coloured boxes, give them shapes, prices and gaps."
+  },
+  {
+   "t": 390,
+   "g": "More builds",
+   "n": "From two photos to a room and a poster",
+   "x": "I'll give you two photos of a living room. Use my computer to turn them into a 3D room in Blender, and then into a poster in an image program like Photoshop.\n\nPart one, the room. Look at the photos and write a list of all furniture with size, colour and place. Build the room as a cut open box, seen from above at an angle: two walls, the floor, the window, the sofa, the table, the chair, the carpet, the lamp, the pictures. Put soft daylight through the window. Render it with an empty background, at least 3000 pixels wide.\n\nPart two, the poster. Upright format, a cream background, a few big shapes in blue, red and yellow, the room in the middle, and a short title in very thick letters. Keep every part on its own layer with a clear name, so I can change it later.\n\nSave your work after each big step. Before you delete or overwrite something, ask me.\n\nAt the end put the room next to my photos and name three things that are wrong. Then look at the poster at the size of a stamp. Can I still read it?"
+  },
+  {
+   "t": 412,
+   "g": "More builds",
+   "n": "A robot hand from one video",
+   "x": "I'll give you a short video of a robot hand that turns a puzzle cube. Rebuild the whole scene in 3D with Three.js, in one HTML file. The movement must be the same as in the video.\n\nStep one, measure. Take ten still pictures from the video. Find the position of the camera, the size of the cube, the joints of each finger and the colours on every side you can see.\n\nStep two, build. The arm is a thick round part with orange and purple paint, and inside it there are cables and metal. The hand is black, with separate joints, screws and soft finger tips. The cube has 27 small parts with round edges.\n\nStep three, move. The fingers push the cube, and the cube turns because of that. No finger goes through it, and the cube never floats.\n\nStep four, compare. Play the video and your version next to each other, at the same time, with a slider. Stop at ten moments and write down what is different. Fix the biggest mistake first and compare again.\n\nIf a part is hidden in the video, make a clean guess and tell me which one."
+  },
+  {
+   "t": 428,
+   "g": "More builds",
+   "n": "A theme park on an island",
+   "x": "Build a happy theme park on a small tropical island. Three.js, one HTML file. I can turn around it, zoom in, or jump to a ride with a button.\n\nThe rides: a long roller coaster with red rails, white supports and a train that really follows the track. It climbs slowly and drops fast. A big Ferris wheel whose cabins always hang straight down. A carousel, a few striped tents, food stands, a fountain in the middle, and a wooden pier with boats.\n\nThe island: a sandy beach all around, many palms, paths that connect every ride, and clear blue water that gets darker further out.\n\nVisitors: about 100 small simple people who walk on the paths, stand in line and look up at the coaster.\n\nButtons: view from above, ride the coaster in the front seat, sit in the wheel, sunset. At sunset the sky turns orange and pink, and the lights of the rides go on.\n\nMake the coaster track first. Ride it from the front seat and check that it has no hard corners and doesn't cut through a tree, a tent or itself. Then fill the island from the centre to the beach."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "7EpiasTFwXQ",
+ "title": "GPT 6.3 Astra vs Claude Fable 5.2: I Tested 50 Real world challenges so you don't have to",
+ "seconds": 702,
+ "prompts": [
+  {
+   "t": 27,
+   "g": "Round 1: Games",
+   "n": "An endless runner on the train tracks",
+   "x": "Build an endless runner in 3D for the browser. Three.js, one HTML file, everything made from small blocks.\n\nThe start takes six seconds: a kid in a hoodie sprays paint on a parked train. A guard and his small white dog come around the corner. The kid runs, and from there I play.\n\nThe run: three tracks. I change lanes with left and right, jump with up, slide with down. Trains stand still or come towards me, and I can run on their roofs. Gold coins lie in lines that show the safe way. Every 30 seconds there's one special thing: a jetpack with a rainbow trail, a magnet, or shoes that jump higher.\n\nThe city moves past: houses, a clock tower, bridges, trees. It gets a little faster every 20 seconds, but one way is always free.\n\nThe end: when I hit a train, the guard grabs me by the hood and the dog barks. Then the score and one big button.\n\nFirst use grey boxes until the jump feels right. Play ten runs yourself and write down where you crashed and if it was your own fault."
+  },
+  {
+   "t": 60,
+   "g": "Round 1: Games",
+   "n": "A kayak in wild water",
+   "x": "Build a kayak ride down a mountain river, seen from the paddler's seat. Three.js, one HTML file, about 90 seconds to the finish.\n\nI see the front of the boat, my hands and the paddle. Left and right arrow are one stroke each, so I have to find a rhythm. The boat has weight: it turns slowly, drifts with the current and leans into a wave.\n\nThe water is the hard part. It must not be one flat surface that moves up and down. It speeds up where the river gets narrow, piles up in front of rocks, breaks into white foam behind them, and gets calm and green in wide places. Spray hits the lens, runs down and dries.\n\nThe way: a quiet lake, a dark gorge with three big drops, then a sunny valley with pines. Mist over the drops, an echo between the walls.\n\nSmall display: speed and time. At the finish the time stays on the screen.\n\nMake the river alone first, without a boat. Film it from the side and from above. If it looks like plastic, work on the foam and the speed before anything else."
+  },
+  {
+   "t": 103,
+   "g": "Round 2: Worlds",
+   "n": "A floating island with windmills",
+   "x": "Build a floating island in 3D from small blocks, with a farm on it. Blender with Python or Three.js, your choice. Make every part yourself.\n\nThe island hangs in the evening sky, round, about 60 metres wide, with earth and roots under it. A stream crosses it and falls over the edge as a waterfall that turns into mist.\n\nOn top: three windmills that turn at different speeds, a red barn, a silo, a water wheel in the stream, a wheat field, rows of flowers, pink cherry trees, a fence with cows, pigs and sheep, and a small market stall with lanterns. Under the island a few crystals glow.\n\nLight: low sun, pink clouds, long shadows, warm windows.\n\nThe camera flies for 45 seconds: the whole island first, then close past the mills, over the fields, down to the animals, under the island, and back.\n\nStart with the shape of the island in one colour and check it from four sides. Then fill it from big to small. At the end look at ten stills. Where is a corner empty? Where is it too full? Move things until the eye finds a calm place in every picture."
+  },
+  {
+   "t": 138,
+   "g": "Round 2: Worlds",
+   "n": "A glass pool on a roof",
+   "x": "Make a 30 second film in 3D: a swimming pool with glass walls on the roof of a tower, full of pool toys. Three.js, one HTML file.\n\nIn the pool: a rubber duck as big as a car, a pink flamingo, a beach ball, a life ring, and a toy pirate ship that fires its small cannon once. They float, turn slowly, push each other and make waves.\n\nThe water has to convince me. It bends what is behind it. Sunlight draws moving lines on the bottom and on the toys. Drops stay on the outside of the glass.\n\nThree times of day in one film. Golden evening over the skyline. Then under the water, looking up at the toys from below. Then night, with rain on the surface, lights in the pool and small bulbs on a string above it.\n\nYou choose the cameras, but never two shots of the same size in a row. At least one shot from the edge shows how high we are.\n\nBuild the water with only the duck first. Show me stills at noon, evening and night. Add the other toys when the water looks wet."
+  },
+  {
+   "t": 169,
+   "g": "Round 2: Worlds",
+   "n": "A cathedral of ice",
+   "x": "A small ship sails through a cathedral made of ice, under the northern lights. Make this as a 25 second film in 3D. Three.js or Blender, all in code.\n\nThe place: arches of old ice, as high as a church, in a black sea. Ice is not white. It's clear at the edges and deep blue where it's thick, with cracks, bubbles and layers of snow inside. Light goes through it and comes out green.\n\nThe ship: an old icebreaker, short and strong, with warm light in every window and two people on the deck. It's tiny next to the arch. Its bow pushes thin plates of ice aside.\n\nThe moment, at second 11: a whale comes up next to the ship, breathes out a cloud, and goes down again. The two people turn their heads.\n\nLight: green and violet bands that move slowly, stars, and their reflection, broken by the waves.\n\nCamera: one slow line. From far away through the arch, close along the ship, then back and up.\n\nShow me one still of the arch first. If it looks like blue plastic, fix the light inside the ice before you build the ship."
+  },
+  {
+   "t": 231,
+   "g": "Round 3: Cinematic shots",
+   "n": "A red steam train and a castle",
+   "x": "Make a 16 second film in 3D with Three.js. A red steam train drives over a long stone bridge in the snow, and at the end we see the castle it's going to.\n\nThe bridge: high arches in a curve over a deep valley, old stones with snow on the edges. The train: an engine and six wagons, red and black, with brass parts and moving rods. The wheels turn exactly as fast as the train drives.\n\nThe smoke is half of the picture. It comes out in bursts, hangs in the cold air, catches the low sun, and throws a shadow on the snow.\n\nShot one, five seconds: from high above, the train is small. Shot two, five seconds: next to the wheels. Shot three, six seconds: the camera rises behind the train, the mist opens, and the castle stands on a rock over a lake, with lights in its windows.\n\nKeep the castle hidden until second 12. It should be a surprise.\n\nShow me all three shots in grey first. Later check one still per second: could it be a postcard? If the snow looks flat, add blue shadows, animal tracks and small trees."
+  },
+  {
+   "t": 282,
+   "g": "Round 3: Cinematic shots",
+   "n": "A seaplane under a giant waterfall",
+   "x": "Make a 25 second film in 3D: a small red and white seaplane flies past a huge waterfall and lands on a mountain lake. Three.js, early morning, golden light.\n\nSize first. The cliff is 400 metres high, grey granite with dark wet lines. Part of the water turns into mist before it reaches the lake. In the first shot the plane is only a dot in front of it.\n\nThe plane: one round engine at the front, two floats with struts, wires, rivets, small dents, a bit of oil behind the engine, letters on the side. In the close shot I want to count the rivets.\n\nFour shots. Wide, the plane comes out of the haze. Close, next to the plane, the waterfall moves behind it. The landing: the floats touch, two white lines in the water, spray in the sun. From above: the plane drives to a village with a small church.\n\nThe lake is a mirror until the plane breaks it. After that the waves run all the way to the shore.\n\nDo a grey version with the right sizes first. Then spend most of your time on the close shot, because people will stop there."
+  },
+  {
+   "t": 308,
+   "g": "Round 3: Cinematic shots",
+   "n": "A pirate ship at sunset",
+   "x": "Make a 45 second film in 3D of an old pirate ship on the open sea at sunset. It should look real, not like a game. Three.js or Blender, all made in code.\n\nThe ship: three masts, a heavy dark hull with worn gold at the back, lit windows, ropes that hang and pull in the right places, sails with patches.\n\nOne wind for everything. Choose a direction and write it down. Sails, flags, foam and clouds all follow it. One flag that blows the wrong way ruins the picture.\n\nThe sea: long waves with small ones on top, darker than you think. Foam only where waves break and along the hull. The bow goes down and comes up with real weight, and water runs off.\n\nThe camera goes once around the ship: from the front, low at the side, from behind with the sun in the sails, straight down from the top, and one shot at water level.\n\nStart with a grey ship on grey waves. At the end stop at ten stills and check only the wind. Then look where the hull meets the sea. Does the ship lie in the water, or on top of it?"
+  },
+  {
+   "t": 335,
+   "g": "Round 3: Cinematic shots",
+   "n": "A green city in pixel art",
+   "x": "Draw a green city of the future as moving pixel art. It's one picture that loops without a visible jump, 8 seconds long. Make it in code on a canvas, one HTML file, with a button that saves it as a GIF.\n\nDraw at 480 by 270 pixels and scale it up with hard edges. Choose at most 48 colours before you start. No blur, no half pixels.\n\nThe view: we stand on a balcony full of flowers. A girl with a hat leans on the railing, her scarf moves in the wind, a cat sleeps next to her. In front of us lies the city: towers with gardens on every floor, waterfalls between them, a train on a high bridge, sailing boats, wind wheels, an airship.\n\nThree layers of depth: dark and warm close to us, clear in the middle, pale and blue far away.\n\nEvery moving thing has its own loop of 2, 4 or 8 seconds, so everything fits at the end.\n\nStart with the big shapes in four colours. If the picture works like that, add details. Then look at it in full size and clean up single pixels that don't belong anywhere."
+  },
+  {
+   "t": 352,
+   "g": "Round 4: Physics",
+   "n": "A slice of lemon made of jelly",
+   "x": "Build a small interactive page with Three.js: a slice of lemon made of jelly. I can grab it, pull it, throw it and let it fall.\n\nIt's a real soft body, not a wobble effect. Inside is a net of points and springs that keeps its volume. If I press it flat, it gets wider. When it lands, it squashes, jumps up, and shakes for about two seconds until it's quiet.\n\nThe look: clear yellow jelly. I see the pulp, the thin white lines between the pieces and two seeds inside, and they move with the jelly. Light goes through it and throws a bright yellow spot on the table. The skin is shiny and wet.\n\nTwo sliders: how stiff it is, and how high it jumps. Set the start so that it already looks tasty when the page opens. After three seconds without a click, it hops once by itself.\n\nSound: a soft, wet \"plop\", louder when it falls from higher.\n\nFirst make it work with a plain grey piece. Test it hard: throw it against the edge, press it to nothing, drop it ten times. It must never break, turn inside out or fall through the table."
+  },
+  {
+   "t": 367,
+   "g": "Round 4: Physics",
+   "n": "200 gummy bears become one",
+   "x": "200 small gummy bears melt together, and the big bear they become wakes up. Make that a 20 second animation with Three.js.\n\n0 to 4: the bears fall into a pile. They bounce, roll and push each other. 4 to 8: they hop into five rows, sorted by colour. 8 to 12: the rows get soft, the heads sink, and everything flows into stripes of syrup. 12 to 15: the syrup climbs up and forms the big bear, with the five colours still in it. 15 to 20: he opens his eyes, blinks, looks around, waves, and winks at me. One small bear was late. He runs in and jumps onto the big one's head.\n\nGummy is not glass. It's soft, a bit cloudy, bright at the edges when light comes from behind, with round corners and tiny bubbles.\n\nGive him a real face: two dark eyes, a nose, a small smile. Without a face nobody feels anything.\n\nWhite background, one soft light.\n\nMake the last five seconds first, with a grey bear. If he isn't funny in grey, colour won't help. Then build the melting, and check that the amount of gummy stays the same from start to end."
+  },
+  {
+   "t": 391,
+   "g": "Round 4: Physics",
+   "n": "A penguin in an ice cave",
+   "x": "Make a 15 second film in Blender with Python. A penguin slides on his belly through a cave of ice, flies over a gap, and lands on a floating piece of ice in front of a city at night.\n\nIt's one shot. The camera stays low behind him, comes a little late in the curves, and shakes when he lands.\n\nThe penguin: real proportions, short thick feathers that get wet, feet that steer, wings that help in the curves. He looks as if he has done this a hundred times.\n\nThe cave: blue ice with frozen bubbles, icicles that pass close to the lens, light from a hole far ahead. His belly leaves a shiny track, and snow sprays to the side.\n\nOutside: green northern lights, black water, the lights of the city far away. We see the gap two seconds before he jumps, so that we get nervous.\n\nWork in this order: first the way and the camera with grey shapes, at full speed. Then the ice and the light. Feathers last. Render one small test video before the big one, look at every tenth picture, and save the Blender file."
+  },
+  {
+   "t": 414,
+   "g": "Round 5: Real work",
+   "n": "A welcome screen with liquid glass",
+   "x": "Design the first screen of a phone app and build it so that it really moves. One HTML file, 390 by 844 pixels. The app helps friends plan a trip. The screen has one job: make me want to press the button.\n\nThe idea: a big drop of liquid glass hangs in the middle. Stickers float around it: a camera, a pizza, a train ticket, a palm tree. When one of them goes behind the glass, it gets bent, bigger and a little coloured at the edge, like behind real thick glass. If I touch the drop, it gives way and pulls itself together again.\n\nAbove it the name in large letters. Below it one sentence whose last words change every three seconds, and one button, \"Let's go\". Nothing else. No menu, no second button.\n\nThe timing: the stickers come in one after the other in the first two seconds, then everything slows down. When I press the button, they all rush into the drop.\n\nShow me the calm version without glass first. Check the finished one in light and dark mode, with large text, and with animations switched off. It has to stay smooth on an old phone."
+  },
+  {
+   "t": 434,
+   "g": "Round 5: Real work",
+   "n": "A website for an AI tutor that draws",
+   "x": "Design and build the home page for an AI tutor that draws while it explains. One HTML file, no stock photos, everything drawn in code.\n\nDon't tell me about it. Let me try it. The top of the page is already a small lesson: why does Saturn have rings? A planet appears line by line, as if drawn by hand. I answer two quick questions by tapping, and the drawing changes with my answer. It takes 40 seconds and needs no account.\n\nBelow that, three parts. A physics lab: I choose the angle of a throw, and the ball flies. A maths lab: squares on a triangle that I can move. A tree that grows one branch for every topic I finish.\n\nThe look: warm paper, dark ink, one strong colour. A font with character. Lines that are a bit uneven, like from a pen.\n\nEvery part must work on a phone with one thumb. The text is short enough for a twelve-year-old.\n\nShow me a rough sketch of the page first. When it's ready, open it as three visitors: a student, a parent, a teacher. Write down what each one understands after five seconds, and fix what isn't clear."
+  },
+  {
+   "t": 496,
+   "g": "Round 5: Real work",
+   "n": "A Wi-Fi camera, from idea to circuit board",
+   "x": "Design the electronics for a small Wi-Fi camera that runs Linux. I want files that a factory could use. Work with KiCad or with a tool that makes boards from code, and tell me which.\n\nWhat it needs: a processor that runs Linux and can find people in the picture, 4 GB of memory, a plug for the camera, Wi-Fi, a microphone, power over USB-C, a button and a small light. The board is at most 70 by 60 millimetres.\n\nBefore you draw, list the parts with price, stock and data sheet. Show me a plan in blocks and the three biggest risks.\n\nThe memory is the hard part. Connect all of its data lines, keep each group at the same length, and follow the layout guide of the chip maker. Place the small capacitors right next to the power pins.\n\nThen run the checks for the circuit and for the board. The goal is zero errors. Explain every warning that you leave.\n\nGive me the plan, the board, the parts list, a 3D picture, and one honest page about what has to be tested on a real board before anyone orders a hundred."
+  },
+  {
+   "t": 593,
+   "g": "Final round: 30 minutes on the clock",
+   "n": "A battle of archers in 30 minutes",
+   "x": "You have 30 minutes. Make a 15 second film of two armies of archers in one HTML file with Three.js. At minute 30 you stop, finished or not.\n\nPlan the time and write it down. 5 minutes for the story and the cameras. 10 for a version with simple shapes that runs from start to end. 10 for light, fire and movement. 5 for checking. After every step there must be a film that works.\n\nThe story: mist over a field, a red army with banners, a blue one behind wooden stakes. An archer pulls his bow, very close. Hundreds of burning arrows go up together, seem to stop at the top, and come down. The dry grass starts to burn. Last shot from above: lines of fire across the field. Nobody gets hurt in the picture.\n\nTo save time, draw all soldiers as copies of five figures, each with its own height, step and delay. Put detail only into the one archer we see close. Let the mist hide the rest.\n\nAt the end give me the film, a list of what you left out, and the one thing you'd do with ten more minutes."
+  }
+ ]
+}

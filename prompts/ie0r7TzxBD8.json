@@ -1,0 +1,91 @@
+{
+ "id": "ie0r7TzxBD8",
+ "title": "Claude Opus 5.6 Builds the Same Game in 1 Minute vs 1 Hour vs 10 Hours",
+ "seconds": 870,
+ "prompts": [
+  {
+   "t": 24,
+   "g": "Round 1: One minute",
+   "n": "A battle royale in one minute",
+   "x": "You have one minute. Build a small battle royale in one HTML file that opens in the browser. Plain JavaScript and a canvas, seen from above. No 3D and no downloads.\n\nThe whole game: one island with a few houses, trees and crates. I start with a gun. Twenty computer players run around and shoot at me and at each other. A circle gets smaller all the time, and outside of it I lose health. The last one alive wins. Then I see one big word and a button to play again.\n\nKeys: WASD to run, mouse to aim, click to shoot, R to reload. On the screen: health, ammo, players left and a small map.\n\nRules for one minute: write the file once, from top to bottom. Take the simplest way for everything. A small game that works beats a big one that's half done. No menu, no story, no extras.\n\nBefore you stop, check three things: it starts without an error, I can win, and I can lose. Then tell me in one sentence what you had no time to test."
+  },
+  {
+   "t": 90,
+   "g": "Round 1: One minute",
+   "n": "A boss fight in one minute",
+   "x": "You have one minute. Build a boss fight in one HTML file for the browser, seen from the side, drawn in code. One hero with a heavy axe, one giant minotaur, one dark sun behind them.\n\nSpend the time like this: first the fight, then one strong picture, nothing else.\n\nThe fight: I walk left and right, J is a fast hit, K is a slow and strong hit, Space is a roll that saves me. The minotaur has two attacks. Before each one he shows it for half a second: he lifts his arm, or he lowers his head. If I roll in time, he stands still for a second and I can hit him. His health bar is at the top, mine is below. The fight should take about one minute, not five seconds, so give him enough health.\n\nThe picture: three colours, black shapes in front of a red sky. When I hit him, the screen shakes a little and sparks fly. No blood.\n\nCheck before you stop: both attacks can be avoided, the fight can be won and lost, and a key starts it again. Don't add a menu."
+  },
+  {
+   "t": 136,
+   "g": "Round 2: Ten minutes",
+   "n": "The same battle royale, with ten minutes",
+   "x": "Take the small battle royale you just made. If there's none, start from zero. You now have ten minutes. Keep the rules, but put me inside it: first person, 3D, Three.js, still in the browser.\n\nMinutes 0 to 5: one small beach town with about 20 houses, a square, a lighthouse that I can see from everywhere, and a storm that closes in. Walking, jumping, aiming and shooting. 15 opponents who walk, look for cover and shoot at each other too.\n\nMinutes 5 to 8: two guns that feel different, a rifle and a shotgun. Each one needs a kick, a flash, a sound and a real reload. Add a start by parachute and one thing nobody expects, like a wall of clay that I can pull out of the ground to hide behind.\n\nMinutes 8 to 10: no new ideas. Play one full match, from the jump to the end, and repair what breaks.\n\nKeep the picture clear. Warm light and quiet walls, so that I always see who is shooting at me. No neon signs next to enemies.\n\nStop at ten minutes. If something isn't finished, take it out."
+  },
+  {
+   "t": 198,
+   "g": "Round 2: Ten minutes",
+   "n": "The same hero, with ten minutes",
+   "x": "Take the boss fight from before, or start new. You have ten minutes. Make it a real 3D action game in the browser with Three.js, with the camera close behind the hero.\n\nThe hero: an old bell ringer with a hammer that looks like a bell. Golden lines run over his skin where he was broken and repaired. Normal muscles, not balloons. Every hit has a start and an end, and the big ones ring.\n\nThe fight: first three stone guards, one after the other. Then the boss, a giant who stands up behind the edge of the arena. He talks between the attacks, in short lines. At half of his health he gets angry, his eyes turn red and he becomes faster. At the end he tries to run, and I have to jump after him.\n\nLength: the first win should take at least three minutes. 30 seconds is too easy.\n\nUse the last two minutes for a test. Let the computer play the whole fight to the end and take a picture at every change: start, second part, end. If one picture is black, find the reason, fix it and play it again."
+  },
+  {
+   "t": 261,
+   "g": "Round 3: One hour",
+   "n": "The battle royale again, with one hour",
+   "x": "You have one hour. Build a battle royale for the browser in 3D that I want to play twice. Three.js, one page, no downloads.\n\nStart with one idea of your own, because everybody knows the normal version. Take legends from one country and build everything from them: the players, the places, the way I land, even the ring. Example: the ring isn't a wall of light. It's a giant snake around the island that moves closer, and I can see its head over the hills.\n\nThen build: one island with nine places that look different. Eight heroes, each with one power. Five weapons, one of them for long range. 20 opponents who loot, hide, fight each other and make mistakes.\n\nWork with helpers. First write one page that says how the parts fit together. Then give each helper one part: shooting, island, opponents, heroes, sound. You join the parts.\n\nTime plan: after 20 minutes I can play a full match, even if it's ugly. After 45 minutes nothing new comes in. The last 15 minutes are for three full matches, and for fixing the ten worst things.\n\nWhen I lose, show me the last five seconds from the winner's side."
+  },
+  {
+   "t": 343,
+   "g": "Round 3: One hour",
+   "n": "The warrior again, with one hour",
+   "x": "Keep the hero and the boss fight you have, or start new. You get one hour. Turn it into a short adventure of about 15 minutes, in 3D, in the browser.\n\nThe world is one strong picture: a snow land built from dead gods. A skull is a cave. Ribs are a bridge. And one mountain stands up, because it's the last boss.\n\nThe way: a quiet start that teaches me to hit, block and roll. An altar where I choose one of three powers. Then three bosses. Each one needs another idea to beat him: one who digs, one who flies, one who is as big as the sky. The last one is too big for my weapon, so I have to use the place: a giant bell hangs over him, and I can make it fall.\n\nAlso: music that changes with the fight, a save point after every boss, and three levels. Even the easy one takes ten minutes.\n\nKeep 15 minutes for checks. Watch the hero in every fight and after every win. Does he stand on his head, sink into the ground or walk through something? Fix all of these before you make anything prettier."
+  },
+  {
+   "t": 400,
+   "g": "Round 3: One hour",
+   "n": "A shooter on a train that can't stop",
+   "x": "You have 60 minutes and an empty folder. Build a full first-person shooter for the browser with Three.js. No downloads: every model, texture and sound comes from your code.\n\nThe story: a red night train runs through the desert at more than 200 km/h. The brakes are gone, and two hundred people are asleep. Robots have taken it over. I start at the last car and fight my way to the engine.\n\nEvery car is a new room with its own trick. Mail car: kick robots out of the open door. Dining car: lamps and tables to hide behind. Plant car: glass walls and leaves. First class under the moon: the boss, a golden conductor who wants to see my ticket.\n\nThe feeling of speed is the star. The land flies past the windows, the floor shakes, lamps swing in the curves, and on the roof the wind is so loud that I hear nothing else.\n\nPlan: ten minutes for one car and one gun that feels good. Thirty minutes for the rest. Twenty minutes for playing it from start to end, again and again. If you can't open the game yourself, tell me at once. Don't build blind."
+  },
+  {
+   "t": 436,
+   "g": "Round 3: One hour",
+   "n": "Let two AIs judge each other's game",
+   "x": "You will judge a game that another AI built from the same task as yours. Be honest, also when it's better than yours.\n\nFirst play it, don't read about it. Play it from start to end at least twice: once the normal way, once so badly that you lose. Take a picture every 20 seconds.\n\nThen give points from 0 to 10 for five things: how it feels to move and shoot, how it looks, how many different things happen, how well it works, and how much you want to play it again. Write one reason for every number, and name the exact moment. \"At 1:40 the boss stands still\" is good. \"Nice graphics\" is not.\n\nAfter that, play your own game with the same eyes and give it points too.\n\nNow answer three questions. Which of the two is better? Answer with one name. What is the best idea in the other game? And which three things in your own game will you change now that you've seen it?\n\nChange these three things. Don't copy the other game. Then play yours again and check that it really got better."
+  },
+  {
+   "t": 486,
+   "g": "Round 4: Up to ten hours",
+   "n": "A small open city",
+   "x": "Build a small open city game in the browser with Three.js. A sunny beach town with a dark side at night. Work as long as you find something to improve.\n\nThe city: 1.5 km by 1.5 km, with a beach promenade, a shopping street, a harbour, small houses and a few towers. Shop windows have real rooms behind them. The day takes 20 minutes, with long evening shadows, and at night it rains sometimes and the street mirrors the signs.\n\nI can walk, run, swim, get into every car and drive away. The cars have weight, they drift and get dents. Parts only come off after a hard crash, and they fall to the outside. People have a daily life: they wait at red lights, talk and run from trouble. Police come slowly first, then with more cars.\n\nGive me five short jobs, each with another idea: a race, a delivery, a chase, a boat, one that goes wrong.\n\nThe small mistakes kill the magic. Test for them in every round: nobody walks through a trash can, no head sticks out of a car roof, nobody falls like a board. Keep a list with pictures until it's empty."
+  },
+  {
+   "t": 519,
+   "g": "Round 4: Up to ten hours",
+   "n": "A rally in the rain",
+   "x": "Build a rally game in the browser with Three.js. One car, one forest road of 6 km, heavy rain. I drive from the start lights to the stop board, and I want to feel cold.\n\nThe road is the main character. It's narrow, and it's wet in different ways: a dark shine, water in the wheel tracks, deep puddles that pull at the steering, mud at the edges. The car slides early and softly. I steer it with the gas, not only with the wheel.\n\nThree cameras: inside, on the front of the car, and behind it. Inside is the best one. Drops hit the glass, run up with the speed, and the wipers never clean everything. My gloves follow the wheel exactly.\n\nA voice next to me reads the road: the next bend, how tight it is, and if I shouldn't cut it. It must come early enough to help, about four seconds before.\n\nThe forest stands in fog, with dark trees and a few wet people behind a ribbon. Keep the colours cold and quiet.\n\nDrive the whole road ten times yourself. Compare pictures with real onboard films, and ask every time: is it wet, or only shiny?"
+  },
+  {
+   "t": 557,
+   "g": "Round 4: Up to ten hours",
+   "n": "A real race in Unreal Engine",
+   "x": "Build a racing game in Unreal Engine 5. Use C++ and editor scripts, and make the cars in Blender with Python. Nothing is downloaded. You have up to ten hours.\n\nOne track of about 4 km with 14 bends, one long straight, one hill and one bend where you can't see the exit. Stands full of people at the start, trees with real volume, rubber on the ideal line.\n\nThree cars that drive differently: a light one, a strong one, and one in between. Build each car from the inside out: frame, wheels, springs, then the skin. I can sit inside, the mirrors show what's behind me, and the display works. In a crash, the bumper, the wing and the doors can come off.\n\nEight cars in every race. The others defend their place and sometimes brake too late.\n\nEvery two hours, stop and grade your own work in ten points, from driving to sound. Be strict. A full score isn't allowed while I can still name a mistake. Write down what costs you the most points, and work on that one next.\n\nAt the end, drive three full races and send me one picture from every bend."
+  },
+  {
+   "t": 598,
+   "g": "Round 4: Up to ten hours",
+   "n": "A dead space station and its last gardener",
+   "x": "Build a quiet first-person game for the browser with Three.js, about 20 minutes long. You have up to ten hours.\n\nThe story: an old space station is falling out of its orbit. I come with a small tug ship. I have to dock, find the orange flight recorder, and get out before it burns. In the last room there's still light. A small robot waters 1,000 plants there, and it doesn't know that it's over.\n\nFour parts. The docking: I steer slowly, below 30 cm per second, with a little push in every direction. The dark corridor: no weight, things float past my lamp, red warning lights. The garden: warm, green, a large window with the Earth in it. The robot has run out of water. It leads me to a closed valve, and I can help it. The way back: I leave, and the robot stays.\n\nDon't tell me what to feel. No sad music and no long texts. Show it with what the robot does.\n\nI must always know where to go. Use light for that, not arrows.\n\nAt the end, play it without text on the screen. Would a stranger understand why it's hard to leave?"
+  },
+  {
+   "t": 663,
+   "g": "The last game",
+   "n": "A mystery in a steampunk city",
+   "x": "Build a first-person story game for the browser with Three.js, about one hour long. You have ten hours.\n\nThe place: a city in 1887 with brass machines, gas lamps, airships and golden fog. A sickness goes around. Sick people look normal and are polite, and you only see it in their faces when they come close. The last train leaves at midnight.\n\nBefore you build, write the secret: who am I really, and why does nobody tell me? Write it in five sentences. Then hide seven small signs of it in the game, so that it's fair when I find out. I should think: of course. Don't explain it in a long speech. Let me open a door and see it.\n\nWhat I do: walk through busy streets, talk, keep my distance, listen, choose whom I trust. One old pistol with a single shot. At least three scenes where talking is scarier than fighting. One big moment with an airship.\n\nPeople have faces, voices and something to do. An empty street is a mistake.\n\nOrder: first the whole story with grey boxes, from start to end. Then the faces, the city, the sound. Play it fully once every hour."
+  },
+  {
+   "t": 686,
+   "g": "The last game",
+   "n": "When the AI stops too early",
+   "x": "You stopped, but there's a lot of time left. I gave you ten hours because I want ten hours of work. \"It runs\" is the start, not the end.\n\nDo this now, in rounds of about 45 minutes, until the time is used:\n\n1. Play the whole thing from start to end, like a stranger who never saw it. Take a picture every 30 seconds.\n2. Write down the ten weakest moments. Look at the pictures, the movement, the sound, the story and the boring parts.\n3. Repair the three worst ones properly. If one can't be repaired, build it new.\n4. Play the same moments again. Put the old and the new pictures next to each other. If the new one isn't clearly better, go back.\n5. Write one line into a log: the time, what you changed, what's next.\n\nRules: don't add new features in the last two hours. Keep a working copy after every round. If you hit a limit or an error, write down where you are and go on from there later.\n\nOnly stop when the time is over, or when you can't find three weak moments anymore. Then show me the log."
+  }
+ ]
+}

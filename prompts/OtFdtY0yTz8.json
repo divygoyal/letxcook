@@ -1,0 +1,73 @@
+{
+ "id": "OtFdtY0yTz8",
+ "title": "Claude Opus 5.6 Built a AAA Game in 27 Hours: Is it worth it ?",
+ "seconds": 557,
+ "prompts": [
+  {
+   "t": 38,
+   "g": "Build the fight",
+   "n": "The main prompt",
+   "x": "Build a cage fight game that runs in a browser tab. Use Three.js to draw it and Jolt Physics for the bodies. No game engine. For ten seconds at a time, it should look like a big studio made it.\n\nThe two fighters are invented. The Crane is tall and lean. He keeps his distance, with long straight punches and kicks. The Anvil is short and wide. He comes close, hits with bent arms and wants to go to the ground. They are equally strong, but they win in different ways.\n\nA match has three rounds of two minutes, with ten seconds of rest between them. I play one fighter on the keyboard, and the computer plays the other. I can move, punch, kick, duck, block and grab. After a key, the body must start to move at once.\n\nNo health bar. I should see it in the body: how he walks, how he breathes, how low his hands are. Hard, but never cruel. No blood. No real people and no real league.\n\nDon't build all of this now. Make a plan with small steps and show me. After every step I want something I can play."
+  },
+  {
+   "t": 60,
+   "g": "Build the fight",
+   "n": "First step: two grey dolls and one punch",
+   "x": "Start with the ugliest version. Two grey bodies without faces, one flat floor, one lamp. No cage, no crowd, no menu.\n\nThey can do seven things: stand, step in all directions, a short punch, a long punch, a low kick, a block and a fall. That's all.\n\nNow make this small set feel right, and don't go on before it does. The punch starts small, gets fast in the last part and comes back to the chin. When it lands, both bodies feel it, the sound is short and dry, and the other one goes back half a step. When it misses, the fighter loses his balance for a moment, so that a miss costs something.\n\nBuild a test page next to the game. It shows one punch again and again, at full speed and in slow motion, with sliders for speed, weight and push.\n\nPlay 50 exchanges yourself. Then answer honestly: would I press the button again just because it feels good? If not, change one number at a time until the answer is yes. A boring punch stays boring, also with a beautiful face on it."
+  },
+  {
+   "t": 93,
+   "g": "Build the fight",
+   "n": "The heads",
+   "x": "Now give both fighters a head. They are invented men, so don't copy anybody. First describe each face to me in five lines: age, shape, nose, hair, and one thing that people remember.\n\nIf I have pictures of the face, I'll give you four: front, back, left and right. If not, draw a simple plan from the front and from the side, and follow it.\n\nBuild it in this order, and stop after each step for a picture. 1: a grey mask with the right size of skull, jaw and neck. 2: about 100 points on the mask, for ears, eyes, nose, mouth and chin. Move them until the front and the side both fit. 3: the eyes and the lids. 4: the skin, with pores and small marks. 5: the hair, a dark base first, then single strands.\n\nLeft and right are never exactly the same. Make one eyebrow a little higher.\n\nTurn the head once around in front of a grey wall, in hard light from the side. Look at it from below too. Most fake heads look fine from the front and fall apart from the side."
+  },
+  {
+   "t": 123,
+   "g": "Build the fight",
+   "n": "What to say when something looks wrong",
+   "x": "Something is wrong with the Crane's face. When he jumps, his chin is gone. It looks like somebody pressed his face flat from the front.\n\nI don't know why it happens, so don't just fix this one picture. Find the reason first.\n\nDo it like this. Stop the game at the moment where it looks worst. Take four pictures of it: from the front, from both sides and from below. Put the same four pictures of him standing still next to them. Then tell me in simple words what is different. Is the head itself too flat? Does the neck bend the wrong way in the air? Or is it both?\n\nRepair the reason, not the picture. Measure how far the chin is in front of the neck, before and after, and write down both numbers.\n\nThen check the other fighter for the same mistake. Check all jumps and all falls too, at a quarter of the speed. Show me the old and the new version side by side, from the same side and at the same moment. If I can't see the difference, it isn't repaired."
+  },
+  {
+   "t": 136,
+   "g": "Build the fight",
+   "n": "The punch",
+   "x": "Now make every hit real. The game may not choose the result when I press the key. It waits until the glove arrives, and then it looks at what the glove touched.\n\nCalculate the fight 120 times per second, even if the picture is slower. Follow the whole way of a fist, a knee or a shin from one moment to the next, so nothing fast can pass through a body. If an arm is in the way, the arm gets the hit. If the other one moves his head away, it's a miss.\n\nThe power comes from the feet. The back foot pushes, the hip turns, then the shoulder, and the arm comes last. The strength depends on speed, weight and place.\n\nThe body answers where it was hit: the head turns, the belly folds, a leg gives way. If he falls, the physics take over, so no two falls are the same. He tries to save himself with a step or two first.\n\nThen film 20 hits in slow motion, each from two sides. Measure how deep a knee or a glove goes into the other body. More than three centimetres is too much."
+  },
+  {
+   "t": 177,
+   "g": "Build the fight",
+   "n": "Damage and tiredness, without numbers",
+   "x": "Add damage and tiredness. Don't show me any numbers for it. I should read everything from the bodies.\n\nThree places, three results. Head: he becomes dizzy, his eyes lose me for a moment and his steps get wide. Body: he can't breathe well, he bends a little and his elbows come down. Legs: he walks slower and puts less weight on the bad leg. If he kicks with it, it hurts him too.\n\nTiredness has two parts. The short one comes back in a few seconds when he rests. The long one gets worse in every round. Then he drops his hands, his punches are late, and he misses more often. If I only press one button, I get tired first.\n\nSkin shows it too: sweat, red spots, one swollen eye. No blood.\n\nBetween the rounds a doctor looks at the worse fighter. Sometimes he stops the match.\n\nTest it with strangers in mind. Make ten stills from ten different moments, without any text. For each one I should be able to say who is losing and where he was hit. If I can't, make the signs stronger."
+  },
+  {
+   "t": 207,
+   "g": "Build the fight",
+   "n": "The arena",
+   "x": "Now build the place around the fight. In the middle is a cage with eight sides, about nine metres wide, with black net, soft posts and a light floor. The net moves when somebody falls against it.\n\nThe light: a big white lamp over the cage, and two colours from the sides, one for each fighter's corner. Everything behind the first rows is dark, so the fighters always stand out.\n\nThe crowd is what people will check. In the first three rows all people have their own face, clothes and temper. One films, one eats, one can't look. Further back they become simpler, and far away they are only shapes and small phone lights.\n\nWhen a big hit lands, they must not jump up at the same time. Most need a third of a second, some a full second, a few stay in their seats. The cheer starts on one side and runs through the hall.\n\nKeep it fast. The fighters get the best quality, the crowd gets what's left. 60 pictures per second on a normal laptop. Then stand in the cage, turn around once, and repair the ugliest corner."
+  },
+  {
+   "t": 304,
+   "g": "Make it fight back",
+   "n": "An opponent who learns",
+   "x": "Now build the opponent. He must be good because he thinks, not because he cheats. He has the same strength and speed as me. He doesn't know which keys I press. He only knows what a person could see on the screen, and he needs about a quarter of a second to react.\n\nHe thinks in three steps: what do I want in this round, where do I want to stand, what do I do now. He tries to look different every time.\n\nAnd he remembers. Count my habits: which kick I repeat, where I go when I'm in trouble, how long I hide behind my gloves. If I do the same low kick four or five times, he starts to lift his leg. If I only block, he works on my body. After a while he forgets again, so I can trick him twice.\n\nThree levels: he reacts later on the easy one and earlier on the hard one. Nothing else changes.\n\nThen let two of them fight 200 times without a picture. Give me a table: who wins, how, when. Also try 100 fights with random keys and 100 with only blocking. Both should nearly always lose."
+  },
+  {
+   "t": 354,
+   "g": "Make it fight back",
+   "n": "What you hear when you're hurt",
+   "x": "When I get hit hard, I should feel it without reading a word. Build a state called \"hurt\" that lasts three to six seconds.\n\nThe sound does most of it. The crowd goes away at once, as if I were under water. Then I hear two things: my own heart, fast and close, and my breath. My coach shouts from far away, and I can't understand him.\n\nThe picture helps a little. The edges get darker, the colours get weaker, the camera moves slowly from side to side. But the next punch must stay easy to see. It has to be scary, not unfair.\n\nI get out of it in two ways: I stay away long enough, or I land one clean hit. Then everything comes back at once: the light, the colours and the full noise of the hall.\n\nMy opponent can be hurt too. I don't hear his heart, but I see it: he covers his head, he looks for the net behind him, his legs are soft.\n\nTest it with closed eyes. Can I hear when it starts and when it's over? If not, work on the sound again before you touch the picture."
+  },
+  {
+   "t": 380,
+   "g": "Make it fight back",
+   "n": "The check after every step",
+   "x": "Stop building. Before we go on, look for what's bad.\n\n1. Open it and let the computer play both sides for one full round. Record it.\n2. Watch the recording two times, first at full speed, then four times slower. Also look from a second camera on the other side, because many mistakes hide behind a body.\n3. Make a list of ten things that look or feel weak. For each one write the second, what you see, and how much it hurts the game. Put the worst at number one. \"Looks okay\" isn't allowed on the list.\n4. Work only on numbers one, two and three. Look for the reason, not for a quick trick.\n5. Record the same seconds again. Put old and new next to each other. Is it clearly better? Keep it. Is it the same or worse? Take the old version back and try another way.\n6. Show me the list, the three repairs and the pictures.\n\nDon't tell me what went well. I send you this message after every step. We only go on when the worst thing on the list is so small that I have to search for it."
+  },
+  {
+   "t": 423,
+   "g": "Make it fight back",
+   "n": "Make it your own game",
+   "x": "I want my own fight game, and it starts with one line. My two fighters are: [two robots, two samurai, two grandmas, a chef and a waiter, your idea]. Nobody in it is a real person.\n\nBefore you write code, tell me what changes because of this choice. How do they move? Heavy, fast, careful? What do they hit with? What breaks or falls off instead of a bruise? Where do they fight, and who is watching? What does it sound like? Give me three ideas for each question, and I'll choose.\n\nThen build it with Three.js and Jolt Physics in the browser, in this order:\n\n1. Two grey bodies and one good hit. We stay here until it's fun.\n2. Shape and faces.\n3. What a hit does to them, and how they get tired.\n4. The place and the people who watch.\n5. An opponent who learns from me.\n6. Sound.\n\nOne step per message. After each step play it yourself, list ten weak points, repair the three biggest, and show me before and after.\n\nKeep the screen empty: only names, round and clock. I should see everything else by looking at the fighters."
+  }
+ ]
+}

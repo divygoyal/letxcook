@@ -1,0 +1,103 @@
+{
+ "id": "DiYRUo_fRrQ",
+ "title": "ChatGPT Dots vs Claude Duet vs Grok Bot vs Meta Muse: I tested all 4 so you don't have to",
+ "seconds": 471,
+ "prompts": [
+  {
+   "t": 47,
+   "g": "Morning: inbox, messages, meetings",
+   "n": "A messy inbox becomes a to-do list",
+   "x": "Go through my email inbox, the last 14 days, and turn it into one to-do list. Read only. Don't answer, delete, move or mark anything.\n\nWhat counts as a task: somebody waits for an answer from me, I promised something, there is a date, or money is involved. Newsletters, ads and mails I already answered don't count. Read the whole thread before you decide, because the last mail often changes everything.\n\nMake one document with three parts: today, this week, later. One line per task: what I have to do, who waits, since when, the date, and a link to the mail. Most urgent first. Put an empty box in front of every line, so I can tick it off.\n\nUnder the list add two short parts: things you left out on purpose, and things you weren't sure about.\n\nBefore you finish, check three tasks against the original mails. Is the name right? Is the date right? Did I really not answer yet? Then tell me in two sentences where I should start."
+  },
+  {
+   "t": 73,
+   "g": "Morning: inbox, messages, meetings",
+   "n": "A reply that sounds like me",
+   "x": "A friend asked me in a chat message to give a short talk. Write my answer as a draft. Don't send it.\n\nFirst find the message. If you can't reach the app, say so right away and ask me to paste it. Then read about 20 messages I wrote to friends, and write down how I sound: long or short sentences, jokes, how I say hello, which words I never use.\n\nThe answer is warm, three to five sentences long, and says that I'd like to do it if the details fit. It has to ask the things I need before I say yes: which day, how long, online or in a room, who is listening, and if speakers get paid. Look at my calendar and offer two days that are really free. No phrases that sound like an office letter.\n\nGive me two versions, one short, one a bit warmer. Under them write in one line what you took from my old messages. Change nothing else and wait for my okay."
+  },
+  {
+   "t": 95,
+   "g": "Morning: inbox, messages, meetings",
+   "n": "A news story for the morning meeting",
+   "x": "I have a meeting at ten and need one good technology story to pitch. Take up to 30 minutes for the search.\n\nLook for something that happened in the last 48 hours and that isn't on every front page yet. Open the original source, not only an article about it. A story is good when a normal person would tell it to a friend at dinner.\n\nFirst collect eight ideas with one line each. Throw out everything that is older than it looks, that is only an announcement, or that rests on one anonymous post. Then choose one.\n\nGive me: a headline with at most ten words, the story in four sentences, why it matters now, what is new in it, one number with its source, two people I could call, and the strongest argument against it. Put a link under every fact.\n\nAt the end search once more for my headline idea. If somebody already wrote this story, tell me the date and take number two from your list."
+  },
+  {
+   "t": 116,
+   "g": "Midday: a bug and a lunch",
+   "n": "A real bug, and a customer who waits",
+   "x": "A customer can't use our app. When an answer in the chat fails and they press \"Try again\", they get an error that says the request is not valid. Find the cause in our code and fix it. I'll give you the repository and the exact error text.\n\nWork in this order. First make the bug happen on your side, with the same steps. Write a test that fails because of it. Then explain to me in three simple sentences what goes wrong and where.\n\nFix the cause, not the message. Don't make the server check less just so the error disappears. Keep the change small, and keep old chats readable. After the fix look around: does the button send the right message again, or an older one? Often there's a second bug behind the first.\n\nRun all tests. Then prepare a draft pull request on its own branch, with the cause, the fix, the tests and the risks. Ask me before you push. Don't merge and don't deploy. At the end write two friendly sentences that I can send to the customer."
+  },
+  {
+   "t": 146,
+   "g": "Midday: a bug and a lunch",
+   "n": "Lunch for two, with one difficult guest",
+   "x": "Order lunch for two for pick-up at 12:45, near my office. Ask me for the address if you don't know it. Fill the cart, then stop before you pay.\n\nPerson one is vegan and wants Vietnamese food. Vegan means no fish sauce, no egg, no shrimp paste, no meat broth. Those things hide in many dishes, so read the descriptions, and write in the note field what has to be swapped. One spring roll is not a lunch. It has to be a full meal.\n\nPerson two wants something with meat and a strong coffee. One restaurant for both is best. If its coffee is bad, take a cafe on the way.\n\nCompare the restaurant's own website with the delivery apps. The same dish often costs more there. The budget is 45 dollars with tax and fees.\n\nShow me one short table: dish, for whom, price, note to the kitchen. Under it the total, the pick-up time, and one backup in case the kitchen says no to the swap. Then wait for my yes."
+  },
+  {
+   "t": 184,
+   "g": "Afternoon: calendar, shopping, sales",
+   "n": "A trap hidden in the calendar",
+   "x": "Watch my day for conflicts. Every morning at seven, and again each time a new mail or event comes in, compare my calendar with my mail and my messages.\n\nLook for things that are not in the calendar but need a time: a call I promised, a doctor who calls back, a child or a parent who needs me, a pick-up, a deadline. People write them in normal words, like \"call me when I'm out, around two\". Turn such a line into a time and check if I'm free.\n\nWhen two things collide, write to me at once, at least three hours before if you can. Keep it to four sentences: what collides, which of the two can't move and how you know that, your best solution, and one other way. Offer to write the message that moves it, but don't send it or change an event on your own.\n\nIf there's no conflict, stay quiet. I don't need a daily \"all good\".\n\nDo a first check of the next seven days now, and show me what you found."
+  },
+  {
+   "t": 217,
+   "g": "Afternoon: calendar, shopping, sales",
+   "n": "One pair of shoes, the best price",
+   "x": "I'm looking for the Adidas Tokyo in red, women's size 7.5, at the lowest real price. Don't buy anything.\n\nCheck at least six shops, the brand's own store too. In each shop make sure that my size is there in red, not just that the page exists. If a shop blocks you, don't guess. Try another way in, and if that fails, write down that you couldn't check it.\n\nThe real price is what I pay at the end: shoes, tax, shipping, minus a coupon that really works. Look at returns too. A cheap pair I can't send back isn't cheap. List resale shops separately and say that it's resale.\n\nGive me a table with shop, exact colour name, price, shipping, total, days until it arrives, return rule and a link. Cheapest first. Then one sentence: which pair you'd take and why.\n\nOpen the best link again right before you answer, because prices and sizes change fast. If it's almost sold out, say so. Then ask me if you should order."
+  },
+  {
+   "t": 244,
+   "g": "Afternoon: calendar, shopping, sales",
+   "n": "A cold email that follows the rules",
+   "x": "Find the best new customer for my business and write one cold email. One, not ten. Don't send it.\n\nBefore you write a single word, check two lists: people who told us to stop writing, and people we already wrote to. Ask me where they are if you can't find them. If you can't open one of them, stop there and tell me. No draft until both are clear.\n\nThen look at ten possible customers. Score each from one to five: do they need what we sell, did something happen lately that makes it a good moment, is there a real person I can write to? Take the best one and show me the scores.\n\nThe email: under 110 words, one true detail that shows we looked, one problem, one small question at the end. No false \"Re:\" in the subject, no pressure, no empty praise. Add my name, my address and a link to unsubscribe that works.\n\nUnder the draft list every fact and where you found it. Tell me plainly what is still missing or only a placeholder."
+  },
+  {
+   "t": 274,
+   "g": "Late afternoon: making things",
+   "n": "A launch video for a product",
+   "x": "Make a launch video for my product, 45 to 60 seconds, 16:9. I'll give you the website, the logo and a short text about the new feature. Ask me first: is it already out, and is there anything we must not promise?\n\nWrite the script before any picture. One problem that the viewer knows, then the product, three things it does, one clear last line. About 120 words for a calm voice. Every claim has to be in my text. If it isn't, leave it out.\n\nThe look: our colours and our font, one idea per screen, big words, never more than eight at once. Show the real product, not a slide with three points. Things move for a reason: messages fly in from many places and become one list.\n\nSound: a warm voice, quiet music, small clicks where something lands.\n\nShow me the script and six still pictures first. After my yes, build the video. At the end look at one picture per second. Does any text run over the edge, overlap, or disappear too fast to read? Fix that before you send me the file."
+  },
+  {
+   "t": 298,
+   "g": "Late afternoon: making things",
+   "n": "Three thumbnails for an episode",
+   "x": "Make a thumbnail for my next video episode. I'll give you the title, a photo of the guest and two old thumbnails as examples.\n\nFirst check if a thumbnail for this episode already exists in our files. If yes, show it to me and make new ideas next to it. Don't touch the old file.\n\nMake three, 1280 by 720, each with its own idea, not three colours of the same thing. One is about the most surprising number in the episode. One is about the problem. One shows the result.\n\nRules: at most four words, and not the same words as the title. The face is large and clear, on one side, cut out cleanly, looking at the words or at me. Strong contrast. Our font and our colours. Nothing important at the bottom right, because the time sits there.\n\nTest: make each one as small as a stamp, 160 pixels wide, and look again. Can I read it and see the feeling on the face? If not, make it simpler. Then tell me which one you'd take and why."
+  },
+  {
+   "t": 309,
+   "g": "Late afternoon: making things",
+   "n": "A short clip from a long podcast",
+   "x": "Cut one vertical short from my podcast episode, under 45 seconds, 1080 by 1920. I'll give you the video file. If you can't open or download it, tell me in the first minute, not at the end.\n\nRead the transcript first and pick five moments. A good one makes sense without the rest of the talk, starts with a strong sentence and ends with an answer. Show me all five with their times, and say which one you'd take.\n\nThe cut: start in the middle of the thought, no hello. Take out long pauses, but don't change what the person meant. Keep the speaker's head in the frame, and change the crop when the other one talks.\n\nCaptions: two to four words at a time, big, below the chin. They must never cover a face, and names have to be spelled right. One short line at the top in the first three seconds says what this is about.\n\nWatch the finished clip once without sound. Do I still understand it? Then give me the file and a text for the post. Don't post it."
+  },
+  {
+   "t": 326,
+   "g": "Evening: family and travel",
+   "n": "A newspaper about our family",
+   "x": "Make a newspaper about our family's week, two pages, ready to print on normal paper. The readers are children between six and eleven.\n\nFirst ask me five quick questions: what happened, what's coming, who did something great, what was funny, and what each child likes right now. Look at the family calendar too, if I let you. Don't invent any events.\n\nPage one: a name for the paper, the date, one large painted picture of the best moment, a headline that makes the children proud, and the week in a small table with one little picture per day. Page two: one column for each child, the weekend plan, the weather with a tip for clothes, one joke, one riddle, and an empty box called \"Your news\" to write in.\n\nThe language is short, warm and a bit like a real newspaper. Letters are big enough for a child, at least 12 points.\n\nBefore you give me the PDF, open it and look at both pages. Nothing cut off, every name right, no empty column. Make a black and white version too."
+  },
+  {
+   "t": 341,
+   "g": "Evening: family and travel",
+   "n": "Homework help from one photo",
+   "x": "I'm sending you a photo of my child's physics homework. Help me explain it to a ten-year-old. I don't just want the answer.\n\nLook at the picture carefully first. If it's a graph, read what stands on both axes before anything else. A line that goes up means one thing in a speed graph and another thing in a distance graph. If part of the photo is hard to read, tell me what you can't see.\n\nThen give me four things. One: the right answer in one sentence. Two: why it's right, in words a child knows, with one example from the street, like a car that starts at a green light. Three: why each of the other answers is wrong, one line each. Four: one small question I can ask my child to see if it's clear now.\n\nUse at most 150 words for all of it. Check your answer a second way before you send it. If the task has a mistake or two possible answers, say so."
+  },
+  {
+   "t": 348,
+   "g": "Evening: family and travel",
+   "n": "A weekend in Montreal, up to the checkout",
+   "x": "Plan a weekend in Montreal for two people. We start in New York on a Friday in two weeks and come back on Monday. Take everything to the last page before paying, then stop. Never enter a card.\n\nFlights: nonstop, after noon on Friday, back on Monday afternoon. Compare at least three sites and the airline itself. Write the full price with a cabin bag.\n\nThe apartment: a whole place, a proper bed and not a sofa, in an area where we can walk to dinner. At most 250 dollars per night with all fees, rated 4.8 or better by 50 guests or more. Read the bad reviews too.\n\nIf a site asks whether you're human, don't try to trick it. Use another site, or open the page on my computer and let me click.\n\nAt the end: one card for the flight, one for the apartment, each with the total, the rules if we cancel, and the open checkout page. Then the sum for the weekend, and one change that would save 100 dollars. Say clearly that nothing is booked."
+  },
+  {
+   "t": 376,
+   "g": "Evening: family and travel",
+   "n": "Two weeks in China",
+   "x": "Plan two weeks in China for my partner and me, for autumn next year. We like old history, big cities at night, good food, and trains more than planes.\n\nAt most four hotels in 14 nights, because we hate packing. The route has to be one line, without going back. For each place tell me why it's in the plan and what we'd miss if we skipped it.\n\nFor every day: one big thing in the morning, one small thing in the afternoon, an idea for dinner, and something for the night. Leave two half days empty. Give the travel time from door to door, not only the train time.\n\nAlso check what visitors often get wrong: visa rules for our passports, holidays when everything is full, tickets that sell out weeks before, how to pay, which apps work there. Link the official page for each.\n\nGive me at most four pages: a map, a table with the days, hotels with the price per night, flights, and the full cost, low and high. Mark every price with the day you looked it up."
+  },
+  {
+   "t": 397,
+   "g": "The middle of the night",
+   "n": "Three in the morning, can't sleep",
+   "x": "It's three in the morning and I can't sleep. My head is full. Help me with one small thing, then let me go back to bed.\n\nLook at what you know about my day: what I did, what's open, what's coming tomorrow. Then choose just one thing that would take the most weight off my mind. It may be a person and not a job. Say in one sentence why you chose it, and offer to take it over until the morning.\n\nKeep it short, like a text from a good friend. At most five sentences. No list, no plan, no tips about screens and tea, no cheerful tone. Don't ask me more than one question.\n\nIf I send you a messy pile of thoughts, take them, sort them quietly, and answer only: \"I've got it. It's written down for the morning.\" Show me the list at eight, not now.\n\nDon't write to other people at this hour. If I sound like I'm really not okay, leave the tasks alone and ask me how I am."
+  }
+ ]
+}

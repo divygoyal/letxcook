@@ -1,0 +1,103 @@
+{
+ "id": "OkFjAqsrt4Q",
+ "title": "GPT 6.3 Astra vs Claude Opus 5.6: 5 Rounds, Who Wins?",
+ "seconds": 700,
+ "prompts": [
+  {
+   "t": 26,
+   "g": "Round 1: Racing games",
+   "n": "A night drive over a mountain pass",
+   "x": "Make a 60 second drive in 3D, in the browser, with Three.js. One sports car, one road over a mountain pass, from evening into the night.\n\nThe way has six places, and each has its own light: a wet village with lit windows, a small gas station, tight curves in the forest, a long tunnel with tiles and lamps, the road on top of a dam, and the finish under an arch.\n\nThe biggest danger is darkness. We must see the car in every picture. Give it strong headlights, red light on the road behind it, and a thin line of moonlight along its edges. Only two shots are so wide that the car is small.\n\nThe car is heavy: it dips when it brakes and leans in curves. Its light moves over trees and rocks.\n\nCut only when the place changes. After a cut the car still drives in the same direction on the screen.\n\nBuild the road as one real road, not as six separate sets. Then look at one still per second. Write down each one where I can't find the car in half a second, and fix the light there."
+  },
+  {
+   "t": 122,
+   "g": "Round 1: Racing games",
+   "n": "Four riders in the mud",
+   "x": "Build a short motocross race for the browser with Three.js and a physics library. Four riders, one muddy track in a pine forest, two laps. I'm the one with the yellow number.\n\nThe start: a gate falls, four engines scream, and all of them want the same first curve.\n\nThe mud is the star. Deep tracks stay where somebody drove, and they get deeper each lap. Back wheels throw up lumps that hit the riders behind. Bikes and clothes get dirtier, so at the finish nobody can read the numbers.\n\nThe driving: the rider moves his weight, forward for the jump, back for the landing. Too much gas in a curve and the back comes around. In the air I can do one trick. If I land crooked, I fall, get up and lose three seconds.\n\nFog between the trees, grey light, a small crowd behind a tape.\n\nGrey version first: one rider, one hill, until the jump feels good. Then the three others, each with his own line. Check in slow motion: do both wheels touch the ground when they should, and does the suspension work?"
+  },
+  {
+   "t": 150,
+   "g": "Round 1: Racing games",
+   "n": "A night race between containers",
+   "x": "Build a rallycross race at night in a container port. It runs in the browser, in one HTML file, made with Three.js. One lap of about 70 seconds, me against three others.\n\nThe place is a maze: walls of stacked containers in faded colours, cranes with red lights, wet concrete, painted lines, puddles, a ship behind it all. Lamps on high poles make islands of light. Between them it's dark.\n\nThe car is small and strong, and it slides. I steer with the gas. When it touches a container, sparks fly, paint comes off, and the metal gets a dent. Part of the lap is gravel, so dust hangs in the light.\n\nCameras: one close behind the car, one on the hood, one on a crane for the replay. The close one is low and quick, and it never gets stuck behind a wall.\n\nSound: the engine echoes between the containers and gets dry in the open.\n\nMake the track with boxes first and drive it twenty times. Note your times. If all laps are the same, the track is too easy, so add one risky short cut. Only then add lamps, rain and sparks."
+  },
+  {
+   "t": 182,
+   "g": "Round 1: Racing games",
+   "n": "A forest rally in autumn",
+   "x": "Build a rally stage in an autumn forest for the browser. Three.js, one car, 90 seconds from start to finish, with a clock.\n\nThe forest lives. Yellow and red leaves fall all the time, and the car pulls them up behind it. Low sun between the trunks, dust in the light, birds that fly off. No two trees next to each other look the same.\n\nThe road: gravel with two tracks, a crest where the car flies, a long puddle like a mirror that bursts when I drive through, straw bales and tape at the curves, a few people, and an arch at the finish.\n\nA co-driver tells me the next curve two seconds before: \"left four, over crest\".\n\nThree cameras on one key: behind the car, on the hood, inside. Look through each of them for the whole stage. Nothing may flicker. No black spots on the glass, no dark picture when I switch.\n\nWork from driving to beauty: first the road in grey, then the grip on gravel, then leaves and light. At the end drive the stage five times and give me your best time as a goal to beat."
+  },
+  {
+   "t": 208,
+   "g": "Round 2: Copy the picture",
+   "n": "A sea rescue at the cliffs",
+   "x": "A rescue helicopter at high cliffs, sunset, heavy sea. Make a 30 second film of it in 3D. I'll give you one picture as a model. Match its light, colours and mood. Three.js, made in code.\n\nFour shots, about 7 seconds each. One: the coast from far away, the helicopter is a small light. Two: close, it hangs over the water, and a man goes down on a rope to somebody in the waves. Three: from above, the wind presses a ring into the sea. Four: wide and calm, it flies into the sun.\n\nThe machine is white and red, with a fast blur of blades and a person at the winch. It never stands perfectly still. It holds against the wind.\n\nThe cliffs stand in the sea, with white water at their feet, grass on top, gold on the sunny side. Place them as grey shapes first and look from four directions. Are they the right way up, and do they touch the water everywhere?\n\nBefore you show me anything, put your still next to my picture. Write down the five biggest differences, first in the light, then in the shapes. Repair them and compare again."
+  },
+  {
+   "t": 240,
+   "g": "Round 2: Copy the picture",
+   "n": "A toy soldier from a log",
+   "x": "Make a 20 second animation in 3D with Three.js: a wooden toy soldier gets carved out of a log. I'll give you a photo of the finished soldier.\n\nWe see real work. 0 to 4: a chainsaw cuts the rough shape, and big pieces fall. 4 to 8: a chisel takes off thin curls and finds the hat, the shoulders, the boots. 8 to 11: sandpaper, fine dust, round edges. 11 to 14: a brush paints the red coat, the black hat, the gold buttons. 14 to 20: he turns once on a wooden plate.\n\nThe most important rule: wood that disappears is really gone. Where the tool touches, something comes off, at that place and in that second. The chips stay on the table.\n\nHe needs a face that a child would like: eyes, eyebrows, red cheeks, a small moustache. Fur on the tall hat, gold lines on the sleeves. I still see the grain of the wood through the paint.\n\nShow me the grey carving before you paint him. At the end compare the last picture with my photo: first the size of the head, then the face, then the colours."
+  },
+  {
+   "t": 262,
+   "g": "Round 2: Copy the picture",
+   "n": "A supercar in Blender",
+   "x": "Build an orange supercar in Blender with Python. I'll give you six pictures: front, back, both sides, top, and one from the corner. The model has to match all six.\n\nStart with measuring. Take the real length, width, height and the distance between the wheels, and place my pictures around the empty scene as a guide. Build the big shape with few faces. Don't go on until the outline fits in every view.\n\nThen the details in this order: gaps between the panels, all the same width, wheels and brakes, lights with real depth behind the glass, air openings, mirrors, exhaust, tyres.\n\nThe paint has three layers: colour, fine metal flakes, clear coat. Show it in a dark studio with long white lamps, because reflections show every dent. If a reflection wobbles where it should be smooth, the shape is wrong.\n\nThe film, 12 seconds: four close shots while a light moves over the body, then one full turn from above.\n\nAt the end lay each render over my picture at half strength. Tell me for each view where it's off, in centimetres. Save the Blender file and the script."
+  },
+  {
+   "t": 277,
+   "g": "Round 2: Copy the picture",
+   "n": "Falling through the sky",
+   "x": "Make a 60 second film in 3D that looks like a hand-drawn animation. Two children fall through the sky and aren't afraid. Three.js, no picture files, everything drawn in code. Invent your own characters, not ones from a known film.\n\nOne, 10 seconds: dark storm clouds, rain that falls as fast as they do. Two, 12 seconds: they break through the clouds into evening sun and find each other's hands. Three, 14 seconds: a whale made of glass swims past, slow, as long as a ship, with light inside. It sees them. Four, 10 seconds: an island floats up from below, with grass and one old red wooden gate. Five, 14 seconds: they stand under the gate and watch the sun go down.\n\nThe style: flat clean colours, thin dark lines, big soft clouds. No shiny plastic.\n\nFalling is wind. Hair, sleeves and shoelaces pull upwards, hard at first, then softer.\n\nDraw ten small colour sketches first, one for each big moment, and put them in a row. The colours alone should tell the story, from grey to gold. Then build it, and compare each scene with its sketch."
+  },
+  {
+   "t": 325,
+   "g": "Round 3: Carving",
+   "n": "A Christmas tree from a block of ice",
+   "x": "A block of clear ice becomes a Christmas tree. Show that in 20 seconds, with Three.js.\n\n0 to 3: the block stands on a round base in a dark room, with cold mist at its feet. 3 to 7: a saw cuts big steps, slabs break off, slide down and shatter. 7 to 12: a small tool shapes the branches, row by row, and leaves white powder. 12 to 15: a flame moves over it once, and the rough white ice gets clear and wet. 15 to 20: lights go on inside, blue first, then warm, and it turns slowly.\n\nOn the tree: round ornaments, a chain, a star, and three wrapped gifts at the foot. All of it is the same ice, so only shape and light show what it is.\n\nIce is the test. It has some bubbles and thin cracks inside, bright edges, and it bends what is behind it. Fresh cuts are white, melted places are clear.\n\nFirst show me one block in three states: cut, rough, polished. When all three look like real ice, start with the tree. Then check every second: is the piece that falls as big as the hole it leaves?"
+  },
+  {
+   "t": 368,
+   "g": "Round 3: Carving",
+   "n": "An owl made of ice",
+   "x": "Make a 20 second animation in 3D: an owl is carved from one block of ice. She sits on a branch, and the branch is ice too. Three.js, one HTML file.\n\nMost ice owls end as a smooth egg with eyes. So plan the feathers before anything else. Small round ones on the head, long ones in layers on the wings, soft short ones on the chest. They lie over each other like roof tiles. Two ear tufts, a sharp beak, strong feet that hold the branch.\n\nThe work: a saw for the big shape, a chisel that sets the feathers row by row, a warm tool for the eyes, then a flame that makes everything shine. With each tool the camera gets a little closer.\n\nLight: one cold lamp from behind, so the edge of every feather glows. A small warm one for the eyes at the end.\n\nThe last six seconds are one full turn. She has to look like an owl from the side and from behind too.\n\nTest: show only her black outline. Would a child say \"owl\"? If not, go back to the shape before you work on the ice."
+  },
+  {
+   "t": 389,
+   "g": "Round 3: Carving",
+   "n": "A gingerbread house, piece by piece",
+   "x": "A gingerbread house gets built on a round wooden board. Show it in 20 seconds, animated with Three.js. Nobody is in the picture. The parts move as if careful hands hold them.\n\nThe order: icing draws the plan on the board. Four walls come down and stick. Then the roof, a small tower, a porch, a chimney. Icing runs along all edges, thick and a bit uneven, with drops that hang like icicles. Candy canes at the door, gumdrops on the roof, nuts as a path. The windows are melted sugar in red, green and yellow. At the end sugar snows down, the light goes on inside, and smoke comes out of the chimney.\n\nI want to smell it. The gingerbread has pores, darker edges from the oven, and crumbs at the corners. Icing is dull, sugar glass shines, and coloured light falls on the snow.\n\nIt's an old house with pointed roofs and carved wood, not a simple box.\n\nMake a grey version of the whole build first. Then put most of your work into the last four seconds, because that's the picture people keep. Compare it with photos of real gingerbread houses and list what looks too clean."
+  },
+  {
+   "t": 416,
+   "g": "Round 4: Built from one photo",
+   "n": "The Eiffel Tower, from the ground up",
+   "x": "Show me in 21 seconds how the Eiffel Tower was built. 3D, Three.js, made in code. The goal is a photo of the finished tower that I'll give you.\n\nThe story starts in 1887 on an empty field near the river. Workers set stone feet into deep holes. Four legs grow out of them, leaning in, held up by wooden frames. At the first floor they meet, and the big arches close. Then it goes faster: the second floor, the long thin top, small cranes that climb along. At the end it's evening, and thousands of lamps go on from bottom to top.\n\nThe iron is a real lattice: big beams, smaller ones in an X, even smaller ones inside. Use copies, so it stays smooth. Take the curve of the legs from real numbers: about 300 metres high without the antenna, 125 metres wide at the foot.\n\nAdd trees, the river, and a few people with hats to show the size. The camera starts at the stone feet and rises with the tower.\n\nCheck the outline against my photo. Then stop at second 10: it should look like a building site, not like a heap of sticks."
+  },
+  {
+   "t": 438,
+   "g": "Round 4: Built from one photo",
+   "n": "Stonehenge, built by hand",
+   "x": "Show me in 20 seconds how people may have built Stonehenge about 4,500 years ago. 3D, Three.js, in code. I'll give you one photo of the stones today.\n\nRead first. The big stones weigh about 25 tonnes each. Nobody knows every step, so take the way that most researchers find likely, and write down what is a guess.\n\n0 to 5: a long row of people pulls a stone on a wooden sledge. 5 to 11: the stone tips into a hole, ropes run over a wooden frame, everybody pulls, it stands. 11 to 15: another stone is lifted on layers of timber and laid across two others. 15 to 20: the circle is closed, and the sun of the longest day shines between the stones.\n\nShow the effort. Ropes go tight before a stone moves. Feet slip. The stone moves in small pushes, never smoothly.\n\nEvery stone is grey and rough and has its own shape. The last picture must not go black, so keep light on the edges.\n\nBuild it in grey first and check two things: is a person the right size next to a stone, and does the circle from above match the real plan?"
+  },
+  {
+   "t": 460,
+   "g": "Round 4: Built from one photo",
+   "n": "The Colosseum, the Roman way",
+   "x": "Show me in 20 seconds how the Romans built the Colosseum. 3D with Three.js, everything in code. I'll give you a photo of today's ruin, but I want to see it new.\n\nStart around the year 70 with a huge oval, drawn on the ground with ropes. Then it grows ring by ring and floor by floor: three rows of 80 arches, and a closed wall on top.\n\nShow one wooden crane with a big wheel. Two men walk inside the wheel, and that lifts the stone. Every arch gets a wooden form under it, which goes away when the last stone sits.\n\nInside: the floor, the stairs, the rows of seats. At the end a giant sun roof made of cloth is pulled over the seats, and people come in.\n\nKeep the real size, about 189 by 156 metres and 48 high. The stone is warm, not white and not striped.\n\nThe camera flies in a slow spiral, from above down to a seat in the shade.\n\nStart with plain grey rings and check the oval. If it looks like a cake at any point, the walls are too smooth. Add deep shadows in the arches, people and dust."
+  },
+  {
+   "t": 573,
+   "g": "The old against the new",
+   "n": "A fox in a library",
+   "x": "Make an animated short film in pure SVG and code, 60 seconds, one HTML file. No video, no pictures, no 3D library.\n\nThe story has no words. At night a tower stands on a cloud. Inside is a library without an end. Moonlight falls on one open book. A small fox comes in, jumps on the book and touches a page. All the books open, and the pages fly up in a storm. They fold themselves into a bird of paper. It breaks through the roof, and outside it's morning. The fox sits on the balcony and looks after the bird.\n\nThe fox carries the film. Draw him with few lines. Ears, tail and eyes show what he feels: careful, curious, scared, happy. His tail always follows a bit later than his body.\n\nDepth: five layers of shelves that move at different speeds, dust in the light, warm lamps against a blue night.\n\nFirst draw ten still pictures and put them in a row. A stranger must understand the story from these ten. Then animate one scene after the other. The last picture leads back into the first, so the film loops."
+  },
+  {
+   "t": 593,
+   "g": "Round 5: The portal",
+   "n": "One journey through many worlds",
+   "x": "Make a 90 second journey through many worlds, without a cut, in the browser. One HTML file, Three.js, everything made in code, the music too.\n\nAt the end of every world a portal opens. It shows the next world inside, it grows, we fly through it, and the new light is already on us before we arrive.\n\nAt least twelve worlds, and no two may look alike. Change the style, not just the colour: a planet with rings, islands in the clouds with balloons, whales under the sea, an ink painting, a city of numbers, a city folded from paper, a golden library, ruins in the desert, a ship in a storm, a hall of lava, a forest of nerves. At the end a black hole throws us out where we started.\n\nIn each world one living thing looks at us. The music changes its instruments at each portal but keeps the beat.\n\nLoad the next world while the old one is still running, then remove the old one, so it never stutters.\n\nBuild three worlds and two portals first. When flying through feels good, add the others one by one, and always watch the whole journey."
+  }
+ ]
+}

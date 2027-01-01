@@ -26,19 +26,22 @@
 
 <header class="top">
   <a class="mark" href="#play">Game Studio + Film Studio</a>
-  <nav aria-label="Page"><a href="#fight">Fight game</a><a href="#motion">Films</a><a href="#get">What you get</a><a href="#free">Start free</a><a class="btn slim" data-buy href="#get">Buy for <span data-price>$9.99</span></a></nav>
+  <nav aria-label="Page"><a href="#prompts" id="navFree">Free prompts</a><a href="#fight">Fight game</a><a href="#motion">Films</a><a href="#get">What you get</a><a href="#free">Start free</a><a class="btn slim" data-buy href="#get">Buy for <span data-price>$9.99</span></a></nav>
 </header>
 
 <main>
   <section class="hero" id="play">
     <canvas class="room" id="room" width="64" height="36" aria-hidden="true"></canvas>
-    <div class="pitch">
-      <div><h1>Turn your AI into a motion design, 3D and game studio</h1><p class="works" id="works"></p></div>
-      <div><p class="lead">Two skills, two illustrated books, a full fight game guide and a starter film. Describe a game, a 3D scene or a short film, see what gets built, then ask for changes.</p>
-      <p class="buyline"><a class="btn" data-buy href="#get">Get everything for <s data-full>$100</s> <span data-price>$9.99</span></a></p></div>
-    </div>
-
+    <div class="pitch"><h1>Turn your AI into a motion design, 3D and game studio</h1><p class="works" id="works"></p></div>
     <div class="stage">
+      <div class="face" id="prompts">
+        <h2>Free</h2>
+        <h3>Prompts from our videos</h3>
+        <p>Paste a YouTube link and get every prompt in it. No payment, no sign-up.</p>
+        <form id="ask" novalidate><input id="link" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="YouTube link" aria-label="Link of one of our YouTube videos" aria-describedby="askSay"><button class="btn blue" type="submit">Get the prompts</button></form>
+        <p class="asksay" id="askSay" role="status"></p>
+        <p class="under"><button type="button" id="askAll">See all videos</button></p>
+      </div>
     <div class="consolebox">
       <div class="console" id="console">
         <svg class="shell" viewBox="0 0 800 790" aria-hidden="true">
@@ -89,8 +92,15 @@
       <p class="hint" id="hint"></p>
     </div>
 
-    <ol class="strip" id="clips" aria-label="Game clips"></ol>
+      <div class="face paid">
+        <h2><span data-price>$9.99</span> <s data-full>$100</s></h2>
+        <h3>The full studio</h3>
+        <p>Skills that build games and films with you, illustrated guides and a starter film.</p>
+        <a class="btn" data-buy href="#get">Get the bundle</a>
+        <p class="under"><a href="#get">See what’s inside</a></p>
+      </div>
     </div>
+    <ol class="strip" id="clips" aria-label="Game clips"></ol>
   </section>
 
   <section class="fight" id="fight">
@@ -215,6 +225,19 @@
   </section>
 </main>
 
+<dialog class="sheet" id="sheet" aria-labelledby="sheetName">
+  <div class="sheetbar"><b id="sheetName">Free prompts from our videos</b><button type="button" class="shut" id="fShut" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <ul class="vids" id="vids" aria-label="Videos with prompts"></ul>
+  <div class="found" id="found" hidden>
+    <p class="back"><button type="button" id="fBack">All videos</button></p>
+    <div class="foundhead"><img id="fThumb" width="480" height="270" alt=""><div><h2 id="fTitle" tabindex="-1"></h2><p id="fCount"></p>
+      <p class="foundget"><button type="button" class="btn slim" id="fMd">Download .md</button><button type="button" class="btn slim line" id="fTxt">Download .txt</button><button type="button" class="btn slim line" id="fAll">Copy all</button><span class="done" id="fDone" role="status"></span></p></div></div>
+    <div class="tl" id="fLine" aria-hidden="true"></div>
+    <div id="fList"></div>
+  </div>
+</dialog>
+
+
 <footer class="foot">
   <p>Game clips by <span id="credits"></span>.</p>
   <p>Independent product, not made or endorsed by the companies shown. Their names and logos belong to them.</p>
@@ -226,6 +249,8 @@
 <script src="js/dune-data.js"></script>
 <script src="js/console.js"></script>
 <script src="js/motion.js"></script>
+<script src="js/videos.js"></script>
+<script src="js/prompts.js"></script>
 <script src="js/free.js"></script>
 </body>
 </html>

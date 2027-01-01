@@ -1,0 +1,79 @@
+{
+ "id": "HCIt5f_24Ig",
+ "title": "Opus 5.6 vs Astra 6.3 in 3D: Who wins?",
+ "seconds": 532,
+ "prompts": [
+  {
+   "t": 21,
+   "g": "Short films and models",
+   "n": "A toy train at three in the morning",
+   "x": "Make a 15 second film in Blender, with Python scripts. Build everything yourself, no downloads.\n\nThe star is a toy train as long as my hand: a red and gold steam engine, a coal car and two coaches with light in the windows. It crosses a messy desk at three in the morning. Around it are a laptop, a coffee mug, notes and one lamp. Behind the window it snows.\n\nThe ride is one shot. Over the keyboard, up a thin track around the mug, through the steam, then into the laptop. The screen moves like water when the train goes in. Behind it is a city at night, made of price charts and lines of code. Then the train jumps out of a phone on the desk and lands on the keys. The last picture is the same as the first, so the film loops.\n\nThe camera flies two centimetres above the desk. Show the engine from the front and the side, not only from the back. Soft blur, real reflections, a little grain.\n\nMake a grey version of the whole ride first. Then look at one picture from every second and ask: do I always see the train?"
+  },
+  {
+   "t": 72,
+   "g": "Short films and models",
+   "n": "A pirate ship at sunset",
+   "x": "Make a 25 second film in Blender with Python, no downloads. An old wooden ship sails through heavy waves at sunset.\n\nThe ship: about 40 metres long, three masts, red and cream sails with a skull, worn planks, ropes, a carved stern with warm windows and her name on the back. Sails and flags move in the wind.\n\nThe shots: 0 to 5 s, low over the water while she passes. 5 to 10 s, around the stern. 10 to 15 s, from the front: a wave as high as the deck comes up, the bow cuts through it and white water flies over the ship. 15 to 20 s, she fires her cannons one after the other, and tall splashes go up far away. 20 to 25 s, from behind, into the sun.\n\nThe sea decides if it looks real. Waves need weight, foam, spray in the wind, and a white track that stays behind the ship. A smooth green hill looks like jelly. Keep the smoke away from the splashes, so I can see both.\n\nStart with the water and a grey ship. Then render the big wave as a test. Go on when it looks heavy."
+  },
+  {
+   "t": 106,
+   "g": "Short films and models",
+   "n": "A deer with a forest inside",
+   "x": "Make a 20 second fantasy film in Blender, built with Python, no downloads. A giant deer sleeps in still, dark water. Its body is made of moss, grass and roots, and a tree grows where its antlers should be.\n\nThe trick: nobody should know this at the start. We begin inside a forest with a river, a waterfall, flowers and fireflies. The camera goes back slowly. Big curved trees pass by, and they turn out to be ribs. We leave the body and see the whole deer in the water. At 13 seconds it opens one eye and looks at us. The ribs light up one by one from front to back, and the tree on its head begins to bloom. Hold the last picture for three seconds, with the deer mirrored in the water.\n\nLook: soft light in the mist, real grass, calm colours.\n\nBe careful with three things. Leaves are thin and curved, not like folded paper. The river bank has no corners. The nose has the length of a real deer's nose.\n\nShow me one grey still of the whole deer first. If the animal isn't clear from far away, change the shape."
+  },
+  {
+   "t": 143,
+   "g": "Short films and models",
+   "n": "An arcade machine for a real game",
+   "x": "Build one old arcade machine in Blender with Python, as a model I can put straight into a game.\n\nSize: 1.8 m tall, 70 cm wide, 80 cm deep. The origin is at the bottom in the middle, and all scales are applied.\n\nShape: a bit thicker and rounder than real life, with soft edges. It needs a lit sign on top, a screen that sits deep in the case, a sloping panel with one stick and six buttons, a metal door with slots for coins, and rubber feet. Nothing floats and nothing cuts through something else. Keep the whole model below 3,500 triangles.\n\nPaint: make all textures in code, one set for colour, roughness, metal and glow. Invent a space game for it, with a name, a logo and a start screen. Paint one big picture on each side, not only stripes. Add worn edges, scratches and a small plate with a model number on the back.\n\nAt the end, take pictures from the front, the side, the back and at an angle. Fix what you find. Then export it as GLB, open the file again in an empty scene, and check that every texture is still there."
+  },
+  {
+   "t": 167,
+   "g": "Short films and models",
+   "n": "A steam train on a bridge in the snow",
+   "x": "Make a 12 second film in Blender, all built with Python: a black steam engine pulls red coaches over the Glenfinnan Viaduct in Scotland, in winter.\n\nGet the bridge right. It's a long concrete curve with 21 arches, about 380 metres long and 30 metres high. Look up photos first and write down what you'll copy.\n\nSix shots of two seconds. 1: the whole bridge in the snow, the train is small. 2: the engine from the front, lamps on. 3: close to the wheels, where every rod turns at the right speed. 4: from above, with a black river below. 5: along the coaches as they bend with the track. 6: the engine crosses the low sun and a deer looks up in the valley.\n\nThe smoke is the hardest part. It must be torn, dark at the chimney and thin at the end, and it must stay behind when the train moves on. If it looks like cotton wool, do it again.\n\nRender small tests of all six shots before the long one. Save a new file after every shot, so a crash doesn't cost you the film. Then cut them together and repair the weakest one."
+  },
+  {
+   "t": 202,
+   "g": "Short films and models",
+   "n": "One shot to win the game",
+   "x": "Make an 8 second basketball film in Blender with Python. Build everything in code, without downloads. It's the last four seconds of a game, and one player takes the final shot.\n\nThe hall: full, at night, 200 to 300 people near the court with different clothes, faces far enough away to stay simple. They move all the time, and some already stand. Put invented names on the boards, and make them readable. The wooden floor shines.\n\nThe play: one second face to face, one hard step forward, one step back, then the jump. The defender comes too late. The camera follows the ball in a high curve.\n\nThe clock is the story. It hangs over the basket, big enough to read, and it really runs: 4.0 in the first picture, 0.5 when the ball leaves his hand, then 0.0 while it's still in the air, and the board lights up red. Only then the ball falls through the net. Show this last part close, with the net moving.\n\nCheck the feet: no sliding on the floor. Check the hands: the ball leaves from the fingers. Then play the film at a quarter of the speed and fix what looks wrong."
+  },
+  {
+   "t": 235,
+   "g": "Short films and models",
+   "n": "One snowboarder, one drone, no cuts",
+   "x": "Make a 16 second snowboard film in Blender with Python. It should look like a real drone filmed it, in one take.\n\nThe rider wears an orange jacket, black trousers and a black helmet. The bottom of his board is orange with one big black lightning bolt. Draw a real bolt with sharp points, not a soft zigzag.\n\nThe run: he stands on a ridge at sunrise, a valley full of clouds in front of him. He drops in. Two deep turns, his hand almost in the snow. A small jump, one hand on the board. Then a narrow path between rocks. Then a cliff, and one slow backflip. At the top of it he is upside down, the bolt faces us and the sun comes out behind him. He lands in deep snow, disappears for a moment and stops right in front of the lens. Snow covers the glass, and the film starts again.\n\nBetween the tricks he is never stiff. Knees work, arms balance, the head turns first. The board leaves a track that stays.\n\nBlock the whole run with a grey figure first. When that's fun to watch, make the snow and the light."
+  },
+  {
+   "t": 275,
+   "g": "Short films and models",
+   "n": "A jellyfish in a glass tank",
+   "x": "Build one picture in 3D with Blender and Python: a glowing jellyfish in a tall glass tank, in a dark laboratory. Copy my picture. If I give you none, use this description.\n\nThe picture is upright, two parts wide and three parts high. The tank stands in the middle, with a heavy steel lid and a light in the floor below the water. The water is yellow-green, very bright at the bottom and almost black behind the animal.\n\nThe jellyfish comes first. It fills most of the width of the glass. The bell is thin, with a wavy edge and a dark centre that branches like roots. Long arms hang below it. They are wide and full of folds, like lace, and they turn slowly. They must not be flat ribbons.\n\nThe water line needs soft, uneven light, not hard lines that look like wire. The steel is worn and scratched.\n\nTwo checks. Turn all colours off and render it in grey: can you still see the folds? Then make the picture as small as a stamp: is it still a jellyfish?\n\nDeliver one big still and an 8 second loop where the bell opens and closes one time."
+  },
+  {
+   "t": 305,
+   "g": "Bigger jobs",
+   "n": "A theme park for cats",
+   "x": "Make a 30 second film in 3D about a theme park in a world where only cats live. Build and animate it in Blender with Python. Make the music and all sounds in code too.\n\nInvent three famous cat movies and build one ride for each. First show the movie poster for one second, then the ride.\n\nIdeas you may use or beat: a roller coaster with a cat's head that races around a giant ball of wool. A swing that hangs from the moon. A clock tower where a big paw moves the hand to an hour that doesn't exist.\n\nThe cats must look soft. Give them real fur, different colours and sizes, and ears that move. Smooth, shiny heads look like plastic. Every wide shot has at least ten cats, and they all do something.\n\nThe film: a gate at sunset, three rides of about seven seconds, then the whole park at night with fireworks. Even the fireworks are shaped like cats.\n\nFirst write the three movies and a shot list and show me. Then build one perfect cat, and only then the park. At the end, check that a child would understand every ride without words."
+  },
+  {
+   "t": 332,
+   "g": "Bigger jobs",
+   "n": "A rally film, copied shot for shot",
+   "x": "I'll give you a short film of a rally drive in the rain, about 45 seconds. Build it again in Blender with Python: same shots, same times, same light. No downloads, no real brands. You have 45 minutes.\n\nIf I don't give you a film, use this one. Part one, 20 seconds: a fixed camera behind the driver, a dark car, a wet forest road, rain on the glass and one wiper that really cleans it. Part two, 15 seconds: the same car turns into grey clay with thin lines. The camera goes around the driver, then we see only the wheels, the springs and the frame. Part three, 10 seconds: back in the rain, the wet road shines blue and mirrors the sky.\n\nWork in this order. Cut one still from every two seconds of the original. Render your version of the same moments, small and fast. Compare both and write down the biggest difference. Fix it, then the next.\n\nLook hard at the hands: thick gloves with folds that really hold the wheel. Look at the road too: the light sits in the water, not on top like paint.\n\nStop at 45 minutes, even if it isn't perfect."
+  },
+  {
+   "t": 365,
+   "g": "Hours of work",
+   "n": "A forest, seen by a squirrel",
+   "x": "Make a 30 second film in Blender with Python: a forest, seen by a squirrel. No cuts, no downloads.\n\nThe way: out of a dark hole in a tree into the light. Along a branch with moss. Down to the ground, where everything is huge: wet leaves, ferns, mushrooms. Two small paws pick up an acorn and turn it in front of us. A hawk crosses the sky and we freeze. Then up the trunk very fast, a look at the lake in the low sun, and back into the hole to four more acorns.\n\nThe camera is five centimetres above the ground. Short runs, sudden stops, quick looks.\n\nWork in two parts. In the first hour, build a simple version of the whole film. Then take up to ten hours to make it look filmed. Don't stop early because it looks good enough.\n\nIn those hours, repeat this: render ten stills, compare them with real photos from a forest, and fix the worst one. Start with the acorn, because it comes closest: a dry, rough cup, a nut with fine lines, one small scratch. Then the leaves: veins, brown edges, holes. Then the light through the trees."
+  },
+  {
+   "t": 393,
+   "g": "Hours of work",
+   "n": "What happens inside an AI's mind",
+   "x": "Make a 45 second film in Blender that shows what happens inside an AI's mind when somebody types \"build me something beautiful\". Build everything in Python, no downloads.\n\nUse a team of 20 agents. First write one plan for all: style, colours, scale, camera path and who builds what. One agent only checks.\n\nThe film: the sentence is typed in gold letters. The cursor waits. Then the words break into a thousand pieces, and the pieces become ideas, one after the other. A bridge that builds itself. A flower of glass. An engine with moving pistons. A round church window. A whale made of small tiles. A whole city, whose tallest tower turns into a rocket and flies away. Then it's dark for one second.\n\nAt the end all of them come back as parts of one giant machine, and every part has a job in it. Keep it readable: one big shape in the middle, light where I should look. The last thing we see is one typed word: \"Done.\"\n\nEvery idea needs a place around it, not only black. One thing turns into the next, without cuts.\n\nAfter each full version, redo the weakest five seconds."
+  }
+ ]
+}

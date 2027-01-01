@@ -1,0 +1,103 @@
+{
+ "id": "2DBvqnhyboo",
+ "title": "xQc Fired Claude for GPT-6.3 Astra… Was He Right? (I Tested Both)",
+ "seconds": 518,
+ "prompts": [
+  {
+   "t": 30,
+   "g": "Roblox",
+   "n": "A whole city, built by talking",
+   "x": "You're my game team, and I don't write code. I talk, you build. We make a city in Roblox Studio, and you're connected to it, so you can place things and test them yourself.\n\nThe city lies on green islands in blue water, with bridges between them. I want a centre with high towers, a harbour with cranes and coloured containers, an airport with one runway, a quiet area with small houses, and a big factory. Roads connect everything.\n\nStart with the map. Make flat coloured areas and roads, and show me a picture from above. When I say yes, fill one area after the other.\n\nCars: three types that I can sit in and drive, with doors, lights and a real feeling for the curve.\n\nRules for you: after every step send me a picture and one short sentence. If you split the work between helpers, never use more than five at once, and my computer must stay quick. Save a version before every big change.\n\nAt the end walk through the city as a player and list everything I could get stuck in."
+  },
+  {
+   "t": 70,
+   "g": "Roblox",
+   "n": "A dragon that flies in Roblox",
+   "x": "Make a dragon in Blender with Python, and then bring him into Roblox Studio, where he really flies. He's made of night sky.\n\nThe dragon: strong and elegant, dark blue and violet, golden horns, golden edges on the scales. The skin of his wings is a piece of space with stars and thin lines between them, like a star map. When he opens them wide, a whole galaxy lights up inside. At the end of his tail floats a small golden star.\n\nThe movement: stand and breathe, take off, fly with big slow strokes, glide, turn, land. The wings push, and the body answers: down with the wing, up with the body.\n\nFor Roblox: keep it under 20,000 triangles for the whole dragon, split into parts that Roblox accepts, with bones and clean names. Test the import early, with a simple version, before you work on the beauty.\n\nIn the game: I can sit on his back and steer. He leaves a thin trail of stars.\n\nShow me six poses as stills first, from the front and the side. Look at the place where the wings meet the body. That's where most dragons look broken."
+  },
+  {
+   "t": 93,
+   "g": "Roblox",
+   "n": "Tag the animals",
+   "x": "Build a complete Roblox game. Players run around with a tagger, hit funny animals with it, and each tagged animal goes to their own farm and earns money.\n\nThe world: six camps in a row, each one with its own look and its own animals. A green meadow, a honey desert, an ice bay, a dark forest, a candy hill, a crystal cave. Every camp has at least 20 animals that walk, jump and run away when I come close.\n\nThe loop: tag an animal, earn coins, buy a tagger with more range, open the next camp. The first upgrade comes after one minute, the second camp after about five.\n\nScreens: a shop, a list of all animals with empty places for the missing ones, and a training field with a target. All buttons must fit on a phone, a tablet and a computer. Check all three.\n\nSave the progress of every player. The server decides what counts, so nobody can cheat.\n\nFirst build one camp with one animal and one tagger until it's fun. Then play the whole game for 20 minutes and write down when you got bored. Fix this before you add more things."
+  },
+  {
+   "t": 116,
+   "g": "Roblox",
+   "n": "The candy obstacle race",
+   "x": "Build a funny obstacle race for the browser. Three.js and a physics engine. Sixteen small round characters run at the same time, fall over each other and try to reach the finish first.\n\nThe characters: short, soft and round like jelly beans, each one in a different costume. They fall easily and get up again with a little jump.\n\nThe course: five parts, about 90 seconds long. A wide ramp with rolling barrels. Platforms that tilt. Long bars that turn and sweep everybody off. A slide with rings that make you faster. Then one last jump to the finish. If I fall, I start again at the last flag, never at the very beginning.\n\nThe world: a candy coloured fun fair high above the clouds, with a Ferris wheel, flags, balloons and a cheering crowd. The way must always be clear.\n\nThe other 15 are players by the computer. They make mistakes, wait at the wrong moment and push each other.\n\nOn the screen: my place, the time and a small bar that shows how far I am.\n\nFirst build the course in grey and run it ten times. If you always win or always lose, change it."
+  },
+  {
+   "t": 190,
+   "g": "Whole films and games",
+   "n": "A red snowplow in the mountains",
+   "x": "Make a 30 second film in 3D, only with code. No downloaded models or pictures. A red rail snowplow with a huge turning wheel in front clears a track high in the mountains.\n\nThe plow: an old heavy machine, dark red, with a round mouth and big steel blades. Behind the wheel is a cabin with small windows and lamps on the roof.\n\nThe snow is the star. The wheel bites into a wall of snow, pulls it in and throws it out to the side in a high arc. Far from the machine it becomes powder and catches the sun. It leaves a clean cut on both sides of the track.\n\nThe place: a tunnel, steep rocks, dark fir trees, a waterfall, and a stone bridge with arches over a green valley.\n\nShots: he comes out of the tunnel, a close-up of the wheel, the big arc of snow from the side, and the last one far away, where we see the whole bridge and the small red train on it.\n\nCheck the last shot first, as a still. If the bridge is hidden, move the camera. Then work on the snow."
+  },
+  {
+   "t": 216,
+   "g": "Whole films and games",
+   "n": "The train between the planets",
+   "x": "Make a 25 second film in 3D with code only. A steam train travels through space, on a railway above a sea of clouds.\n\nThe train: an old locomotive in dark green, black and copper, with golden lines, big wheels, a bell and warm lamps. Behind it are six blue wagons with lit windows. White steam comes out and stays behind in a long line.\n\nThe sky: violet and deep blue, a giant planet with rings, two small moons, a far sun and many stars.\n\nThe station: a tower of glass and brass that hangs in the sky, with a big clock and a shiny floor that mirrors the train.\n\nShots: the train far away, very small in front of the planet. Then it rolls into the station and comes close. Then the wheels and rods from the side. Then it leaves over a long thin bridge, towards the sun.\n\nThe rods must move correctly with the wheels, and the wheels must turn at the speed of the train.\n\nBuild one wheel with its rods and make it turn. Then the whole train in grey, then the space around it."
+  },
+  {
+   "t": 220,
+   "g": "Whole films and games",
+   "n": "The crystal mine train",
+   "x": "Make a 20 second 3D scene that loops, only with code. A small yellow mine train brings glowing crystals out of a mountain.\n\nThe train: a short, strong yellow engine with a square cabin, two big lamps, black and yellow stripes at the front, scratches and dirt. It pulls three grey wagons, filled to the top with green blue crystals. They have sharp edges, let light through and shine on the wagon walls.\n\nThe place: a wooden tunnel gate in a dark cliff with warm lamps, a high bridge of wooden beams over a deep valley, a waterfall close behind it, fir trees on the rocks, and a red evening sky.\n\nThe ride: it comes out of the tunnel, goes over the bridge with a slow rattle and leaves the picture. The wooden bridge shakes a little under the weight, and dust falls.\n\nCamera: one slow move along the side of the train, at the height of the cabin.\n\nThe crystals must be the brightest thing in the picture after the lamps.\n\nStart with one still from the best moment: engine in front, crystals behind it, waterfall in the middle. When it's strong in grey, make the movement."
+  },
+  {
+   "t": 224,
+   "g": "Whole films and games",
+   "n": "Zombie survival where everything works",
+   "x": "Build a zombie survival game in an open world that runs in the browser. Three.js, seen from behind my hero. I care more about systems that work than about pretty pictures. No blood.\n\nWhat I can do: walk, run, aim and shoot at the same time, hit with a tool, search houses, carry things in a bag, build tools and a shelter, eat, drink and sleep. I can ride a motorbike that needs fuel and can break.\n\nThe world: several small towns with long roads between them, forests and fields. New parts appear when I ride on, so it never ends. Day turns to night, and at night I need the light of the bike.\n\nThe zombies: single ones stand around and hear noise. Sometimes a horde comes, first 50, later several hundred. They must not get stuck on houses.\n\nUse simple shapes at first. Write a list of all systems and test each one alone. Then test them in pairs: can I shoot while I ride? Can I eat while zombies break my wall?\n\nPlay for 30 minutes. Write down every bug and every dead minute. Make it beautiful only after this list is empty."
+  },
+  {
+   "t": 269,
+   "g": "Whole films and games",
+   "n": "Snowboarding down one mountain",
+   "x": "Build a snowboard game in Unreal Engine 5. One rider, one mountain, one long run. I want to feel the board under my feet.\n\nThe run: about three minutes from the top to the village. Wide powder at the start, then a forest, a park with rails and jumps, a half pipe, and a steep narrow part at the end. There are always two ways down, a safe one and a fast one.\n\nThe feeling: the board holds on its edge and slips when I ask too much. Speed comes from the slope. When I lean, the rider leans with his whole body, hips first. Snow sprays away from the edge and leaves a track that stays.\n\nJumps: the longer I press, the higher I go. I can turn and grab in the air. After a bad landing I fall.\n\nThe look: cold morning sun, blue shadows, orange jacket, snow that glitters near the camera.\n\nFirst build a plain white slope with the rider and nothing else. Work on turning until it's fun for five minutes without any goal. If the basic turn is boring, stop and tell me. Don't hide it behind trees and effects."
+  },
+  {
+   "t": 290,
+   "g": "Racing and crashes",
+   "n": "A racing game from 1997",
+   "x": "Build a racing game for the browser that looks as if it came out for the first PlayStation. Three.js, one HTML file. I drive a light blue Italian sports car from around 1960, with a white number circle and a stripe over the roof.\n\nThe picture must be honest to that time. Draw it at 320 by 240, in the old 4:3 shape. Few triangles, small textures without smoothing, points that jump a tiny bit, textures that bend near the camera. Few colours with a fine dot pattern. Trees and hills appear late out of the mist. Add the soft glow of an old TV.\n\nThe race: one track through green hills with stands, signs and a bridge. Three laps against five cars. The back slides out in fast corners.\n\nOn the screen, in chunky orange letters: the lap, my place, the total time, the lap time, the speed, a round rev counter and a small map.\n\nAfter the race show a replay with cameras next to the track.\n\nPut your picture next to real screenshots from that time. If yours is too clean or too wide, make it worse. Modern light and soft shadows are forbidden here."
+  },
+  {
+   "t": 321,
+   "g": "Racing and crashes",
+   "n": "Street racing in the rain",
+   "x": "Build a street racing game for the browser in three steps. First the cars in Blender, then the city, then the game in Three.js. Show me the result after each step.\n\nThe cars: three street cars of your own design, with doors, lamps, mirrors, a wing and paint that reflects.\n\nThe city: about two square kilometres in the evening after rain. Wide roads, old brick buildings, tall new towers, a river, traffic lights, zebra crossings. Lamps and brake lights are mirrored on the wet street. I can leave the race and drive anywhere.\n\nThe game: normal traffic with buses and trucks, races against four drivers who push and block me, and police who chase me when I drive too wild. Nitro makes the view wider, shakes the camera and blurs the edges.\n\nDriving: the car leans, slides and comes back.\n\nOn the screen: speed, gear, a map, and the police level.\n\nTest it in this order: ten minutes of driving alone, then a race, then a chase. After each one write down three things that felt dead. A race is good when something happens at least every ten seconds."
+  },
+  {
+   "t": 351,
+   "g": "Racing and crashes",
+   "n": "Cars that really crumple",
+   "x": "Build a car crash test game for the browser with Three.js and Rapier. The cars must bend where they're hit, and only there. Make every model, texture and sound by yourself. There are no people in the cars.\n\nThe car: split it into a strong inner frame and soft outer parts. Every joint can bend first and then break.\n\nWhat should happen: at 30 km/h there's a small dent. At 80 the nose folds, and the hood stands up. At 200 the engine is pushed back, doors open, and wheels get crooked or fall off. A damaged car still drives, but it pulls to one side.\n\nThe tests: a concrete wall, a pole, a second car, a fall from 20 metres, and a press that comes down from above, very slowly.\n\nAfter each crash show a replay that I can stop and turn around. Also show the speed, how many centimetres the car got shorter, and how many parts came off.\n\nStart with one plain box that gets dents. Then use the same system for a whole car. Crash it at five speeds and put the five pictures in a row. Each one must be worse than the one before."
+  },
+  {
+   "t": 382,
+   "g": "Animation",
+   "n": "The knight learns to roll",
+   "x": "I'll give you a video of myself. I do a dodge roll on the floor of my room. Put this movement on the knight in my game, so he can roll away from a strike.\n\nFirst read the video. Find my head, shoulders, hips, knees, hands and feet in every frame. Draw the skeleton over the video and show it to me.\n\nThen clean it up. My movement is slow and careful. The knight's roll takes 0.7 seconds: a short step, down over one shoulder, and up again on both feet.\n\nThe knight wears armour, a shield and a sword. Make sure that nothing goes through his body or the ground. He holds the shield close when he rolls.\n\nIn the game: one button, in the direction I press. In the middle of the roll nobody can hit him. From the last third on I can start an attack or the next roll.\n\nTest it in eight directions, on flat ground and on a slope. Then play it at a quarter of the speed next to my video and tell me where the weight looks wrong."
+  },
+  {
+   "t": 412,
+   "g": "Animation",
+   "n": "Ping-pong with your own body",
+   "x": "Build a ping-pong game in 3D, seen from the eyes of the player. I see my hands, a red bat, the table, and my opponent on the other side. Use Unreal Engine or Three.js.\n\nI'll also give you videos of myself playing five strokes without a table: a normal hit, a backhand, a slice, a smash and a serve. Use them for the movement of the opponent, so he moves like me.\n\nThe ball decides everything. Spin changes its way in the air and how it jumps from the table. A slice stays low. A strong top spin dives down.\n\nThe control: I move the bat with the mouse. The direction and the speed of my move make the stroke. A small bar shows how good my timing was: early, perfect, late.\n\nThe opponent has five levels. He makes mistakes and has one weak side that I can find.\n\nThe place: a rooftop at night with blue and pink neon and a dark city behind. Keep the area behind the ball calm.\n\nFirst make only the ball, the table and two grey bats. If ten hits in a row feel good, add the rest. Check the bounce against real numbers."
+  },
+  {
+   "t": 419,
+   "g": "Animation",
+   "n": "A storm in a bottle",
+   "x": "Make a 20 second film in Blender, built with Python from nothing. A glass bottle lies on an old desk, and inside it is a real storm at sea.\n\nInside the bottle: a small sailing ship with three masts fights against high waves. Rain falls, clouds turn under the glass, and lightning lights up everything for a moment. The waves have foam on top and run up the inside of the glass.\n\nOutside: a quiet, warm room. An old map, a compass, an oil lamp, books in the dark. When lightning flashes in the bottle, blue light jumps over the desk. The flame of the lamp doesn't move.\n\nThe glass: thick, a bit green, with small bubbles. It bends what is behind it, and it has sharp reflections, but I can always see the ship.\n\nCamera: start with the whole desk, go closer, pass through the glass, fly next to the ship for five seconds, and come back out.\n\nThe test: I must see the storm already in the first shot from the desk. If it looks like grey fog, make the waves bigger.\n\nRender four stills first. Then a small moving version, and the big one last."
+  },
+  {
+   "t": 442,
+   "g": "Animation",
+   "n": "The pelican on a bicycle",
+   "x": "Draw a pelican who rides a bicycle, as one animated SVG file. Only SVG and a little CSS or script inside it. No picture files, no libraries.\n\nThe pelican: white feathers in several layers, black wing tips, a long orange beak with a soft pouch that swings a little, a clever eye that blinks. He wears a red scarf that flies in the wind.\n\nThe bicycle: correct and simple. Two equal wheels with spokes, a frame with the right triangles, a chain, pedals, a saddle and a lamp.\n\nThe hard part is the legs. Each foot stays on its pedal for the whole turn. The knee bends in the right direction. Calculate the knee from the hip and the pedal, don't guess it. The wheels fit the speed of the ground.\n\nAround him: a beach road, turquoise sea, a lighthouse on a green rock, a sailing boat, clouds and birds. Near things pass fast, far things pass slowly. The loop has no jump.\n\nDraw only the bike and the two legs first. Stop at eight points of the turn and check both feet. Then add the bird, and the landscape at the end."
+  }
+ ]
+}

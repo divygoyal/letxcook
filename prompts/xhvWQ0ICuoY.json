@@ -1,0 +1,73 @@
+{
+ "id": "xhvWQ0ICuoY",
+ "title": "MiniMax M4 vs Claude Opus vs Gemini 4 Neon vs GPT 6.2: I tested all 4 so you don't have to",
+ "seconds": 401,
+ "prompts": [
+  {
+   "t": 22,
+   "g": null,
+   "n": "A rocket launch, from the pad to the clouds",
+   "x": "Build a rocket launch in 3D with Three.js, in one HTML file. It runs for about 25 seconds and then starts again.\n\nThe place: a launch pad in green mountains. Next to the rocket stands a red steel tower with stairs, pipes and arms that hold the rocket. Add a round white fuel tank and a small truck that shows how big everything is. The rocket is white with black and orange marks and about 50 metres tall.\n\nThe launch has five steps. Cold white steam falls down the side. The arms swing away. The engines light up. Smoke shoots out to both sides and covers the pad. The rocket leaves the ground, slowly at first, then faster and faster.\n\nThe smoke is the test. It must be thick, roll over itself, catch the orange light from below and stay in the air after the rocket is gone. No flat round puffs.\n\nCamera: start low at the pad, shake a little when the engines start, then follow the rocket up through the clouds.\n\nMake a grey version first, with the right timing. Then the smoke, then the details. Look at one still per second and fix the weakest one."
+  },
+  {
+   "t": 49,
+   "g": null,
+   "n": "A gingerbread man from one picture",
+   "x": "I'll give you one picture of a gingerbread man. Rebuild him in 3D in Blender with Python, and show how he is baked. The film is 20 seconds long.\n\nShow five steps, one after the other, with the same camera: a lump of dough, the cut shape, the baking, the icing, the finished figure. During baking the dough rises a little, gets darker at the edges and shows tiny cracks.\n\nThe shape matters most. He's one flat, soft piece of dough with round edges, about as thick as a finger. Don't build him out of balls that are stuck together. Arms, legs and head grow out of the body without a seam.\n\nThe icing is a thick white line that sits on top of the cookie. Add the eyebrows, the smile and the buttons exactly as in the picture.\n\nThen he wakes up. He stretches, looks at his hands and runs across a bright studio. He bends like a soft cookie and never breaks.\n\nPut my picture next to your render from the same angle. List five differences, fix them, and compare again before you animate."
+  },
+  {
+   "t": 72,
+   "g": null,
+   "n": "A pool you drop flowers into",
+   "x": "Make a calm little web toy with Three.js, in one HTML file. I look down at a swimming pool, and every click drops a flower into the water.\n\nThe pool: bright turquoise water, small tiles on the walls, a stone edge, and the soft shadow of palm leaves on the ground. Moving lines of sunlight dance on the floor of the pool. I can see the tiles bend when the water moves.\n\nThe flowers: red, orange and pink hibiscus, and white lilies. Each one falls, turns in the air, lands with a small splash and makes rings. Then it floats. Flowers push each other, turn slowly and drift with the water. If I pull the mouse through the pool, they swirl into a ring.\n\nSmall controls at the bottom: choose a flower, drop ten at once, clear the pool. Hide them after three seconds without a click.\n\nIt must run well with 150 flowers on a normal laptop and also work with a finger on a phone.\n\nStart with plain discs on moving water until the floating feels right. Only then make the petals. Check that no flower goes through the wall or sinks."
+  },
+  {
+   "t": 94,
+   "g": null,
+   "n": "Beach volleyball in pixel art",
+   "x": "Build a small beach volleyball game for the browser that looks like pixel art but lives in 3D. Three.js, one HTML file.\n\nThe place: one island with a sand court, seen from above at an angle. Put palm trees, umbrellas, full stands, a scoreboard and a small bar around the court. At the start the camera flies around the whole island once and then comes down to the court.\n\nThe look: draw the picture at a low size and make it bigger without blur, so every pixel has a hard edge. Use about 40 colours. Keep the pixels still when the camera moves, they must not swim or flicker.\n\nThe game: two against two. I move one player, jump, pass and hit. My partner goes to the free spot. A ring on the sand shows where the ball will land. Three touches per side, first team to 11 points.\n\nFirst make the ball and the jump feel good on an empty court. Then play three full games by yourself. Count how often a rally lasts more than four hits. If it's rare, make the ball slower."
+  },
+  {
+   "t": 117,
+   "g": null,
+   "n": "A samurai who swings his sword",
+   "x": "I'll give you one picture of a small samurai toy. Build him in 3D in Blender with Python and make him cut with his sword. The film is 15 seconds long.\n\nBuild it where I can see it: first grey blocks for legs, body and head, then the armour plates, then the helmet, then the colours. Each step stays on screen for about a second.\n\nDon't lose the details that make him special: the big golden horns on the helmet, the dark mask with two bright eyes, the red plates on the shoulders and hips, the cords, the two swords at his belt. Count the parts in the picture, write the list down, and tick off each one.\n\nThe movement: he walks four steps, turns to us, puts one foot forward and cuts from top right to bottom left. The hip starts, then the shoulder, then the hands, and the blade comes last. The cut takes less than half a second. After it he stands still for one second.\n\nBefore you colour anything, show me the grey figure next to the picture. If he looks like a box with a hat, start the shape again."
+  },
+  {
+   "t": 143,
+   "g": null,
+   "n": "A pelican rides through the history of art",
+   "x": "Make an animated film with SVG and code only, in one HTML file. A white pelican rides a bicycle from left to right through six thousand years of pictures. About two minutes, no image files.\n\nHe never stops, and the world changes around him. The stops: a cave wall, an Egyptian wall painting, a Japanese wood print with a white mountain, a night sky full of swirls over a wheat field, an orange sky with a screaming figure on a bridge, an old black and white horror film, a green line on a round measuring screen, an 8-bit video game, a chat window from the early 2000s, a pink and purple sunset with a statue, a vertical phone video. At the end the picture falls apart into the code that draws it.\n\nThe rule: the pelican is redrawn in the style of each stop.\n\nThe changes are the hard part. One style must flow into the next one while he crosses the border.\n\nHis feet stay on the pedals, and the wheels turn at the speed of the road.\n\nStart with three stops and two changes. When those look great, build the rest."
+  },
+  {
+   "t": 200,
+   "g": null,
+   "n": "A duck, a turtle and a pile of gold",
+   "x": "Make a short funny scene in 3D where everything is made of small cubes. Three.js, one HTML file, about 20 seconds, then it loops.\n\nThe story: an old duck in a red coat and a black top hat stands in his vault full of gold coins. A small green turtle walks past with a big coin on its back. The duck leans down. Then he puts a wooden board against a huge red book, so the turtle can climb up. He watches every step. At the top the turtle stops, and the duck is happy.\n\nCreate your own duck. He needs small round glasses, white feathers, an orange beak and a coat with a belt.\n\nThe place: a round steel door, dark green walls, a wooden floor, stacks of coins along the walls. One warm lamp from above, and gold that shines.\n\nThe movement: use fine cubes, so he can bend. The turtle is slow and never slides, and the coin wobbles on its back.\n\nFirst tell the story with plain boxes. If I understand it without words, add the small cubes, the light and the gold."
+  },
+  {
+   "t": 225,
+   "g": null,
+   "n": "How a big computer chip is made",
+   "x": "Make a three minute 3D film about how the Nvidia B300 chip is made, from sand to the finished part. Everything in code with Three.js, in one HTML file, with a play button and a time bar.\n\nResearch first. Write down each step in the right order, with the real sizes, and note where you read it. Mark every guess as a guess.\n\nThe steps: a block of pure silicon, the thin round wafer, light that draws the pattern, layers of metal lines that grow on top of each other, a needle card that tests each chip, the saw that cuts the wafer. Then the packaging: two big chips, memory stacks around them, the plate below, a metal lid with the name on it.\n\nThe look: a dark clean room, one cold white light, metal with fine scratches, one short label next to each new part. The camera glides and never stands still.\n\nExplain the packaging with one clear picture where all the layers float apart and then close again.\n\nMake a grey version with all steps first. Ask yourself after each step: would a 12 year old understand what just happened?"
+  },
+  {
+   "t": 282,
+   "g": null,
+   "n": "A kaleidoscope you can play with",
+   "x": "Build an interactive kaleidoscope in one HTML file, with WebGL. I look into the tube, and the pattern moves all the time.\n\nDo it the real way: put small objects into a tube, let them fall and roll when the tube turns, and mirror a slice of that picture. Don't just draw a flat pattern that spins.\n\nGive me eight fillings with a name and a small picture for each one: glass beads, candy, flowers, snowflakes, autumn leaves, gold pieces, sea glass, and dark purple crystals. Each filling also changes the tube: brass, wood, pink plastic, silver.\n\nControls on the right: number of mirrors from 3 to 16, turning speed, zoom, colour, brightness. Two more buttons: use my camera, or load my own picture, and put it into the tube.\n\nI can turn the tube with the mouse or a finger. When I let go, it keeps turning and slowly gets calm.\n\nThe lines between the mirrors must be exact. Look at the centre and at the edges at full size and remove every gap. Start with one filling and perfect mirrors. Then add the others."
+  },
+  {
+   "t": 339,
+   "g": null,
+   "n": "A snow globe with a village inside",
+   "x": "Build a snow globe in 3D with Three.js, one HTML file. Inside the glass there's a winter village at night, made of very small cubes.\n\nThe village: twelve houses around a square, a tall tree with lights and a star on top, a frozen pond, a church, tiny fences, snow on every roof. Warm light comes out of the windows.\n\nThe glass: a real ball with a thin bright edge, a soft reflection of a window, and a small bend of the picture near the rim. It stands on a round base of polished brass with a small line of carved letters.\n\nThe snow: a few thousand flakes that float in water, not in air. I can grab the globe and shake it. The snow whirls up, turns with the water and needs about 20 seconds to come down. It stays on the roofs.\n\nAround it: a dark room, a little light on the table, nothing else.\n\nUse a grey ball with snow first, until shaking it feels good. Then build the village. Check it from far away: I should see at once that it's a village with a tree and not just a heap of lights."
+  },
+  {
+   "t": 360,
+   "g": null,
+   "n": "A glowing machine core",
+   "x": "Build one machine that nobody has seen before, in 3D with Three.js, one HTML file. It's a tall core with three levels, one above the other, and it wakes up in front of me.\n\nThe shape: a copper column in the middle. Around it three round levels, each with a white ceramic plate, a copper ring and about 24 dark metal blades. Between the levels hang thin golden chains with small discs.\n\nThe movement: at the start everything is dark and still. After two seconds a light runs up the column. The lowest level starts to turn, then the middle one the other way, then the top one. The blades open like a fan, and the glow inside gets brighter. After 15 seconds everything is at full speed. Then it calms down and closes again. The end fits the beginning, so it loops.\n\nThe light: almost only the light of the machine itself. Sharp golden reflections walk over the blades when they turn.\n\nEvery part needs a job: bolts, joints, bearings, a cable. Nothing floats without a holder.\n\nShow me the grey model from three sides first. Then the movement, and the light at the very end."
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "id": "vZw3C1OoQpk",
+ "title": "Opus 5.6 vs GPT-6.3 Astra: Who wins ?",
+ "seconds": 1122,
+ "prompts": [
+  {
+   "t": 29,
+   "g": "Round 1: Speed and chaos",
+   "n": "Porsche air-dropped over the Alps",
+   "x": "Build a cinematic 3D scene using Three.js, one HTML file, about 23 seconds. High over the snowy Alps at sunset, the rear ramp of a cargo plane opens and a yellow Porsche 911 GT3 RS strapped to a pallet rolls out into the sky. It free-falls past clouds with lakes far below, then three red-and-white parachutes bloom. The car touches down on a winding mountain road, the chutes release and it drives off, throwing spray off the wet asphalt. Cameras: inside the hold, a chase cam in free fall, a wide shot of the canopies, a low angle at touchdown. Realistic light, volumetric clouds, motion blur."
+  },
+  {
+   "t": 66,
+   "g": "Round 1: Speed and chaos",
+   "n": "Autumn forest rally",
+   "x": "Build a cinematic autumn forest rally stage in Three.js, one HTML file, about 25 seconds. A rally car leaves the start line and races down narrow gravel roads through a golden autumn forest: falling leaves, dust kicked up behind the wheels, red-and-white tape and hay bales on the corners. It drifts the hairpins, splashes through a long puddle that mirrors the trees, jumps a crest and crosses a finish arch, then stops past the line with its headlights on. Mix chase, side and low cameras, warm low sun, and a small speed HUD."
+  },
+  {
+   "t": 95,
+   "g": "Round 1: Speed and chaos",
+   "n": "Fighter jet through a canyon river",
+   "x": "Build a cinematic 3D scene in Three.js, one HTML file, about 30 seconds: a fighter jet flying low through a desert canyon river. Open on the empty canyon, then the jet screams in toward the camera just above the water, throwing up spray. Follow it as it banks through the canyon with afterburners glowing: side tracking shots past striped red-rock cliffs, chase shots from above over white-water rapids, and finally a camera riding on the jet beside the cockpit. Real sunlight and shadows, textured rock and boulders, motion blur."
+  },
+  {
+   "t": 126,
+   "g": "Round 1: Speed and chaos",
+   "n": "Rainy night city street race",
+   "x": "Build a cinematic night street race in Three.js, one HTML file, about 37 seconds. A purple-livery supercar with a big rear wing races through a rainy downtown at night: wet asphalt mirroring neon signs and shop windows, elevated-rail pillars, crosswalks, fog and rain streaks. Chase it from behind, swing to side views and close-ups of the front, wheels and wing, weave it past traffic cones and hazard stripes, and finish under a checkered gantry with the car head-on. Neon and street lights only, reflections everywhere, fast camera cuts."
+  },
+  {
+   "t": 157,
+   "g": "Round 1: Speed and chaos",
+   "n": "Airport runway drag race with a brake chute",
+   "x": "Build a night drag-race scene in Three.js, one HTML file, about 25 seconds. A blue hypercar waits at a start-light tree on a wet airport runway. The lights drop from yellow to green and it launches with exhaust flames, sprinting past parked airliners, hangars and the lit terminal. At the end of the run it pops a red-and-white brake parachute, slows down, then finishes with smoking donuts that leave tyre marks on the tarmac. Night lighting from runway lights and the terminal, wet reflections, tyre smoke, chase, side and low cameras."
+  },
+  {
+   "t": 189,
+   "g": "Round 1: Speed and chaos",
+   "n": "Four-rider motocross",
+   "x": "Build a four-rider motocross race in Three.js, one HTML file, about 26 seconds. Four riders in red, blue, orange and green line up at a start gate on a muddy track in a pine forest. The gate drops and they race through turns and ruts, roost mud at the camera, fly off the jumps and pull tricks in the air, then cross a checkered finish line. Track tape, trees, puddles, fog in the distance and a small race HUD. Chase cams, wide shots and close passes."
+  },
+  {
+   "t": 220,
+   "g": "Round 1: Speed and chaos",
+   "n": "BMW M4 drifting a wet mountain road at night",
+   "x": "Build the same 3D driving scene in Three.js, one HTML file, about 23 seconds: a BMW M4 drifting down a wet mountain road at night. Rain falls, hairpin bends switch back down the slope, a waterfall pours beside the road and the moon lights the clouds. Show headlight close-ups, an overhead shot of the car sliding through a hairpin with tyre smoke and spray, and low shots of the headlights reflecting in the wet asphalt. Real-time in Chrome, realistic car paint, rain and reflections."
+  },
+  {
+   "t": 250,
+   "g": "Round 1: Speed and chaos",
+   "n": "Night rallycross in a container port",
+   "x": "Build a night rallycross race in a container port in Three.js, one HTML file, about 31 seconds. A rally car tears through lanes of stacked shipping containers under pink and orange port lights: drifting hairpins, sparks and dust, a jump over a kerb, gantry cranes overhead and rain in places. Chase it close from behind, cut to side drifts and wide shots of the hairpins, pass an OPEN sign, and finish under a checkered FINISH gantry with the headlights pointing at the camera and smoke drifting."
+  },
+  {
+   "t": 279,
+   "g": "Round 1: Speed and chaos",
+   "n": "Toy safari Porsche becomes a jungle drive",
+   "x": "Build a Three.js scene, one HTML file, about 30 seconds. Start on a toy safari Porsche 911 sitting on a wooden table. The camera pushes in and the toy becomes a real car driving through a jungle island: past waterfalls, over a red truss bridge, through a rock tunnel and along a coast road above the sea, with light shafts through the trees and spray off the wet road. End on a high aerial of the whole island. Same car, same route, cinematic cameras."
+  },
+  {
+   "t": 311,
+   "g": "Round 1: Speed and chaos",
+   "n": "Night supercar run over a mountain pass",
+   "x": "Build a night supercar run over a mountain pass in Three.js, one HTML file, about a minute. Same route, same car: start in a wet village street at dusk, pass a lit gas station and a lakeside road, climb dark forest switchbacks, blast through a lit tiled tunnel, cross a dam above the lake at sunset, and stop under a FINISH arch with the headlights on. Chase, side, aerial and head-on cameras, real night lighting, mist and wet reflections."
+  },
+  {
+   "t": 342,
+   "g": "Round 1: Speed and chaos",
+   "n": "Rowboat vs a 31 m rogue wave",
+   "x": "Use Three.js and custom GLSL shaders to make a tense first-person shipwreck animation. I sit alone in a 3 m wooden boat in a storm on the North Atlantic, camera at eye height. Lightning reveals a 31 m wave coming at me; it fills the sky, the boat climbs its face, the crest breaks overhead and the boat goes under; the camera sinks, lightning glows through the water, bubbles and wreckage rise. Realistic waves, foam and spray, volumetric clouds, rain, lightning; 20 seconds, one continuous shot, no text."
+  },
+  {
+   "t": 367,
+   "g": "Round 1: Speed and chaos",
+   "n": "Desert tank battle",
+   "x": "Build a desert tank battle in Three.js, one HTML file, about 27 seconds. A main battle tank rolls across a desert range: dunes, mountains, floodlights on poles, concrete barriers and puddles reflecting a dramatic sky. Mix chase, side-profile, head-on and reflection shots while exhaust and dust trail behind it. Then the battle: the gun fires with a big muzzle blast, a target explodes into a fireball and black smoke, tracers and distant hits light up the horizon, with one slow-motion moment. Cinematic weather and lighting."
+  },
+  {
+   "t": 406,
+   "g": "Round 2: Worlds",
+   "n": "Lamborghini inside an aquarium diorama",
+   "x": "Build an interactive underwater diorama inside an aquarium using Three.js, one HTML file, about 25 seconds. Open on a fish tank sitting on a desk, a little tropical island on top. Dive in: a white Lamborghini Huracan drives through a glass tunnel along the bottom of the tank, past coral reefs and schools of fish, with a whale shark gliding overhead and a waterfall splashing down from the island. Caustic light ripples over everything. End by pulling back out of the tank to the desk."
+  },
+  {
+   "t": 442,
+   "g": "Round 2: Worlds",
+   "n": "A lemon sliced open: a water park inside",
+   "x": "Slice a lemon open and reveal a miniature water park inside, with tiny people riding the slides. Build it in Three.js, one HTML file, about 25 seconds. A knife cuts the lemon in half; inside the juicy flesh is a tiny park of spiral tube slides, pools, railings, umbrellas, palm trees and a park sign, with little swimmers sliding and splashing. The camera dives into the swirl of slides, glides past the riders, then pulls back out to the whole lemon. Bright summer light, glossy juice."
+  },
+  {
+   "t": 473,
+   "g": "Round 2: Worlds",
+   "n": "THE PORTAL: one ride through a chain of worlds",
+   "x": "Make THE PORTAL in pure code, Three.js, one HTML page: a nonstop first-person journey through a chain of worlds. Each world ends in a glowing portal that fills the frame and drops the camera into the next one: a ringed planet and asteroid belt, sky islands with hot-air balloons, an underwater world of whales and jellyfish, an ink-painting landscape, a city of data towers, a golden library, desert ruins, a storm sea with a sailing ship, a lava hall and a neuron forest. Write its own soundtrack."
+  },
+  {
+   "t": 505,
+   "g": "Round 2: Worlds",
+   "n": "A tiny drone flies inside a gaming PC",
+   "x": "Build a Three.js scene, one HTML file, about 30 seconds: I send a tiny drone inside my gaming PC. It flies between the spinning case fans, along the graphics card, over the motherboard and four RAM sticks, past the CPU cooler and along the liquid-cooling loop, skimming the coolant reservoir under the pipes so the liquid ripples. RGB light glows on everything. End by pulling back out of the case to the desk and monitor. Macro-lens look, depth of field, smooth drone flight."
+  },
+  {
+   "t": 537,
+   "g": "Round 2: Worlds",
+   "n": "Skyline R34 drifts through cherry-blossom Japan",
+   "x": "Build the same Japanese driving scene with Three.js, one HTML file, about 30 seconds. A Nissan Skyline R34 drifts across a cherry-blossom island in Japan: open on an aerial of the island, then follow the car over a red torii bridge, down a lantern-lit shopping street with petals falling, past a pagoda and along a coast road toward snow-capped Mount Fuji. Wet road reflections, drift smoke, soft spring light, chase and aerial cameras."
+  },
+  {
+   "t": 568,
+   "g": "Round 2: Worlds",
+   "n": "Giant sea turtle carrying a lighthouse",
+   "x": "Build a 3D night scene in Three.js, one HTML file, about 12 seconds: a giant sea turtle carrying a lighthouse on its shell swims through a dark sea gorge. Open on its huge eye opening, glowing turquoise. Show its head beside a small red boat with a searchlight, a flipper pushing through the water, then the lighthouse on its back switches on and sweeps its beam across the night. End on a wide shot. Wet skin, glowing shell seams, fog and moonlight."
+  },
+  {
+   "t": 587,
+   "g": "Round 2: Worlds",
+   "n": "Ancient white dragon on a cliff",
+   "x": "Make a 12-second one-shot 3D film in code: an ancient white dragon rests on a mountain cliff above a sea of clouds, among pines and stone peaks. The camera starts low on its scaled body and long flowing mane, slowly rises to its head, and its golden eye opens and turns to look straight at you. Whiskers drift in the wind and breath steams from its nostrils. Soft daylight, mist, fine scales and hair, photoreal, with ambient wind sound."
+  },
+  {
+   "t": 606,
+   "g": "Round 2: Worlds",
+   "n": "Anime sky fall with a glass whale",
+   "x": "Recreate an anime-film sky sequence in code, one HTML page, about 60 seconds: two kids fall through storm clouds and rain, burst out into a sunset sky, tumble past a floating cloud island, and a huge glass whale swims past them through the clouds. They drift down to a small floating island with a torii gate and stand under it at sunset. Painterly anime lighting, soft clouds, and a gentle camera that follows them the whole way."
+  },
+  {
+   "t": 634,
+   "g": "Round 2: Worlds",
+   "n": "Human evolution on a world disc",
+   "x": "Build it in pure Three.js, one HTML file, about a minute: make a world disc floating in space that shows human evolution through every age, until humans get replaced by AI. Orbit the disc, then dive in and ride through the ages: a primeval forest, hunters in grassland among mammoths, a campfire by a cave at night, a stone-age village, a medieval town, a steam-age factory street with a train, a neon city with traffic, a city of robots, then ruins reclaimed by jungle. Pull back out to the disc."
+  },
+  {
+   "t": 693,
+   "g": "Round 3: Games and apps",
+   "n": "Red-hot ball vs 9 Christmas objects",
+   "x": "Build a physics sim in pure Three.js, one HTML file, no assets, about 50 seconds: a red-hot metal ball lowers onto nine Christmas objects, one after another: an ice block, a gift box, a chocolate Santa, a candy cane between two boxes, a glass ornament, a gingerbread man, a pine branch, a lump of coal and more. Each reacts by its own material: ice bores through and cracks, the box bursts into flame, chocolate melts into a puddle, sugar sags and drips, glass shatters, the branch burns. End with the caption \"Naughty list: finally useful.\""
+  },
+  {
+   "t": 730,
+   "g": "Round 3: Games and apps",
+   "n": "Speedboat game through sea stacks and arches",
+   "x": "Build a speedboat race game in Three.js, one HTML file: a cabin cruiser with twin outboards and passengers races between towering sea stacks and natural rock arches along a coast of pine cliffs and boathouses. Thick foam wake and spray, glassy water with reflections, warm sun. A cinematic auto-camera: chase cam, low side passes, high wide orbits and a run through a rock arch. Add a live speed and RPM readout, plus controls to replay, pause, orbit freely, toggle sound and music, and record a video."
+  },
+  {
+   "t": 761,
+   "g": "Round 3: Games and apps",
+   "n": "Frost sword: lit, clay and wire views",
+   "x": "Build a 3D frost sword in Three.js and present it in a viewer: a horned skull hilt and crossguard, a long blade of ice-blue steel with glowing runes, frost particles and icicles. Show it like a product reveal: a slow turntable of the whole sword, close-ups sliding over the hilt and down the blade to its tip, then switch to a clay view and a wireframe view to show the mesh, and finish on the lit sword again. Dark backdrop, cold rim light."
+  },
+  {
+   "t": 788,
+   "g": "Round 3: Games and apps",
+   "n": "Lamborghini Revuelto from 6 views (Blender)",
+   "x": "Model a Lamborghini Revuelto in Blender, pure Python, matched to a 6-view reference sheet (front, back, both sides, top and three-quarter). Get the proportions, the Y-shaped lights, the wheels and the body lines right, paint it orange and render it in a dark studio: slow close-ups along the sides, wheels and headlights, then a top-down turntable of the whole car. Clean reflections on the paint, soft studio lights."
+  },
+  {
+   "t": 808,
+   "g": "Round 3: Games and apps",
+   "n": "Building the same Christmas cake",
+   "x": "Make the same Christmas cake in Three.js, one HTML file, about 20 seconds, built step by step on a turntable in front of a festive red backdrop: a cake stand drops in, three tiers stack up, white icing covers each tier, ribbons wrap around them, festive decorations land on every tier, a little tree topper settles on top and the candles light. Finish with a slow turn of the finished cake while snow falls."
+  },
+  {
+   "t": 835,
+   "g": "Round 3: Games and apps",
+   "n": "Carving a toy soldier from a log",
+   "x": "Same reference, same task: carve a toy soldier from a log to match the reference photo, as a 3D animation of about 20 seconds. A short log rises onto the bench; a chainsaw roughs out the figure with chips flying, a chisel shapes the details, an orange sander smooths it in a cloud of dust, then the paint goes on: a tall black bearskin hat, red tunic, gold trim and white belts. Finish on a slow turntable of the painted soldier."
+  },
+  {
+   "t": 859,
+   "g": "Round 3: Games and apps",
+   "n": "Casting a bronze knight",
+   "x": "Cast a bronze knight statue from the reference as a 3D animation of about 20 seconds, on a slow turntable against a dark brick wall with a warm glow. Step by step: a stone plinth, a red wax knight built up piece by piece (helmet, sword, shield, cape), a ceramic shell with a pour cup, firing until the shell glows, molten bronze poured from a crucible, the shell hammered off in flying fragments, the cup cut off in sparks, then polishing to a gleaming bronze finish."
+  },
+  {
+   "t": 880,
+   "g": "Round 3: Games and apps",
+   "n": "A painting engine paints a lake landscape",
+   "x": "Write a procedural oil-painting engine in a single HTML file that paints a landscape oil painting stroke by stroke, starting from a blank canvas: a sunset sky with clouds, snow-capped mountains, misty hills, a still lake with reflections, and pine trees with autumn colour on the shore. Show the brushwork as it happens, layer by layer, like a painter at work, with visible strokes and blending, then present the finished painting at the end."
+  },
+  {
+   "t": 928,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Tsunami escape on a motorbike",
+   "x": "Build a tsunami escape scene in Three.js, one HTML file, about 28 seconds. A motorbike rider races through a flooding city as a giant wave builds behind: wet streets reflecting the lights, traffic, water surging between buildings. The rider ramps up and jumps between rooftops over the flood, the towering wave hits, the rider is thrown off and tumbles underwater, floating in caustic light among debris. Realistic water physics, ragdoll character animation, chase and wide cameras."
+  },
+  {
+   "t": 954,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Pirate ship at sunset",
+   "x": "Make an interactive 3D pirate ship scene in pure code, zero external assets: a galleon under full sail at sunset on the open sea, with a carved, lantern-lit stern, bow spray, sea stacks and other ships on the horizon. Sweep the camera along the hull in close fly-bys, then out to wide shots of the ship against the low sun. Procedural waves, foam and warm golden light."
+  },
+  {
+   "t": 967,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "T-rex barista makes a pour-over",
+   "x": "Pure SVG and JavaScript, one HTML file: an animated cartoon of a T-rex barista with tiny arms making a pour-over coffee in a cosy café. It grips the gooseneck kettle and leans to pour a thin, steady stream over the dripper without spilling, while a digital scale counts up the grams and steam rises from the cup. Playful camera: close-ups of the kettle and dripper, and a wide shot of the café."
+  },
+  {
+   "t": 977,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Backcountry snowboarder and an avalanche",
+   "x": "Build a backcountry snowboarding scene in Three.js, one HTML file, about 25 seconds. Open on a close-up of a rider in a red jacket, helmet and goggles. Then they carve down deep powder on a sunny mountain, throwing big sprays of snow, drop off a cliff and launch a huge air against the sky while an avalanche cloud billows behind. Realistic snow, sun and shadows; chase, side and low cameras."
+  },
+  {
+   "t": 987,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Portfolio site for a creative frontend developer",
+   "x": "Make a website for a creative frontend developer: a portfolio that shows off what you can do. Don't use any skills, only your own capabilities. One page with an original visual idea: a hero section, animated or 3D elements, selected work, a playful section that demos something you know, a timeline of experience and a call to action. Make it memorable and alive as you scroll."
+  },
+  {
+   "t": 1000,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Gritter truck in freezing rain",
+   "x": "Build a Three.js scene, one HTML file, about 18 seconds: a gritter truck spreading salt on a highway at night in freezing rain. An orange truck with hazard chevrons and flashing beacons drives along a dark, wet highway, its spinner throwing a fan of salt behind it and leaving a gritted lane. Rain streaks through the headlights and the asphalt glistens. Chase, side and low cameras, and a small HUD with the weather and route."
+  },
+  {
+   "t": 1013,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Leopard 2A7 tank on an autumn road",
+   "x": "Build a Leopard 2A7 main battle tank driving down an autumn forest road in Three.js, one HTML file, about 18 seconds. The road, lined with red-and-white marker posts, runs through golden trees: first in warm sunlight with light shafts through the leaves, then the weather turns to rain. Make the tank convincing: turret shape, tracks and road wheels turning, hull number, mud. Chase, side and low tracking cameras."
+  },
+  {
+   "t": 1023,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Gold yacht in a glowing bay",
+   "x": "Build a night scene in Three.js, one HTML file, about 22 seconds: a gold luxury yacht cruises through a bioluminescent bay. Its wake glows electric blue, foam sparkles on the dark water, a palm island with torches glows on the shore and the Milky Way fills the sky. Open on a wide shot of the yacht and its glowing wake, then chase low over the blue foam and sweep past the lit hull."
+  },
+  {
+   "t": 1034,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Six-rider snowmobile race",
+   "x": "Build a snowmobile race in Three.js, one HTML file, about 30 seconds: six riders race across a wide snowfield below a mountain range, throwing snow spray and weaving past boulders and pine trees, then pull up side by side in a line-up at the end. Low sun, long shadows, groomed-snow texture; chase cams, low passes and a wide final shot of all six sleds."
+  },
+  {
+   "t": 1045,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Night airliner take-off",
+   "x": "Build a night airliner take-off in Three.js, one HTML file, about 26 seconds. A twin-jet airliner in full airline livery lines up on a lit runway beside the terminal. Cut to a detailed cockpit with glowing instruments, then the take-off roll with jet-blast haze, rotation, wheels up and a climb out over the sea under the moon, ending on a view along the wing over the moonlit water. Runway lights, city glow, realistic night lighting."
+  },
+  {
+   "t": 1055,
+   "g": "Round 4: Opus 5.5 against Opus 5.6",
+   "n": "Red-hot ball vs 8 objects",
+   "x": "Same prompt. Pure three.js code, no assets, one HTML file: a red-hot ball versus 8 objects. A glowing metal ball lowers onto each object in turn: an ice cube, a chocolate bar, a candle, a cola bottle, a stack of paper, a jelly, a watermelon and a steel block. Each reacts in its own way, melting, dripping, fizzing, bursting into flames or splitting open, while the steel holds. End on the line \"Steel wins.\""
+  }
+ ]
+}

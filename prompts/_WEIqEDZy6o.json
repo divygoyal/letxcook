@@ -1,0 +1,127 @@
+{
+ "id": "_WEIqEDZy6o",
+ "title": "Gemini Helium vs Claude Opus 5.5 vs GPT 6.3 Astra: Who Wins?",
+ "seconds": 574,
+ "prompts": [
+  {
+   "t": 56,
+   "n": "Pelican riding a bicycle (animated SVG)",
+   "x": "Create an animated SVG of a pelican riding a bicycle. Pure SVG with SMIL and CSS animation, no external assets, no JavaScript. Make the pelican detailed: layered feathers, a long orange beak with a throat pouch, and legs that really pedal, with the cranks, chain and wheels turning in sync. Put it in a living scene, like a sunset beach promenade with a lighthouse, boats and moving clouds. Make it as detailed and alive as you can. One shot, no edits."
+  },
+  {
+   "t": 74,
+   "n": "Pelican riding a bicycle (Three.js 3D)",
+   "x": "Now build the same scene in Three.js as an animated 3D scene in a single HTML file. Model the pelican and the bicycle from primitives in code, with the legs pedalling with the cranks and the wheels spinning. Add a seaside environment, real lighting and shadows, and a cinematic orbiting camera. No external models or textures."
+  },
+  {
+   "t": 86,
+   "n": "Flamingo lifting a barbell",
+   "x": "In pure code (HTML/Canvas or SVG + JS), animate a pink flamingo in a gym under spotlights trying to lift a very heavy barbell stacked with coloured plates. It squats, its thin legs tremble, its long neck coils with effort, sweat drops fly and the bar bends. After a few seconds it loses control: the bar tilts and the plates slide. Then the lift fails in a funny way: the flamingo is thrown up in a burst of pink feathers, the bar crashes to the floor in a puff of dust, feathers drift down, and it lands dazed. Cartoon physics with squash and stretch, about 8–10 seconds."
+  },
+  {
+   "t": 104,
+   "n": "Galloping horse",
+   "x": "Create a 2D animation in a single HTML file (Canvas + JS, no images): a horse galloping through an African savanna at sunset. Use a realistic four-beat gallop cycle with a flowing mane and tail. Tall golden grass in the foreground, acacia trees, distant mountains, a low glowing sun, and dust bursting from the hooves. Several parallax layers scroll at different speeds. Painterly colours, smooth 60 fps, seamless loop."
+  },
+  {
+   "t": 127,
+   "n": "Motion graphics showreel",
+   "x": "Write an animated motion-graphics showreel from scratch in pure code (HTML, CSS, JavaScript and WebGL shaders), with no images or video. It should feel like a top motion designer's reel:\n- kinetic typography and scrolling marquees;\n- squash and stretch, anticipation and follow-through;\n- a live easing-curve demo;\n- bold colour cards, with wipes and transitions between scenes;\n- at least one real-time shader moment: a refracting glass prism, an iridescent 3D ribbon or a raymarched glass object.\n\nTight timing to an implied beat, 60 fps, seamless loop."
+  },
+  {
+   "t": 149,
+   "n": "Cozy pixel room, cracking neon window",
+   "x": "Create a pixel-art animation of a cozy room at night in a single HTML file. The room holds a paper lantern, a hanging mountain scroll, a Mt Fuji print, a bonsai tree, an open book, a digital clock showing the time, a steaming cup of instant noodles and a sleeping black cat. A big window looks out onto a rainy neon cyberpunk city with flickering signs. Then the window glass cracks: a crack web spreads, shards break loose and fall, and glitter scatters on the desk. Add on-screen volume and music controls, with lo-fi music and rain sound. Keep the pixel grid crisp."
+  },
+  {
+   "t": 164,
+   "n": "SUV on a highway",
+   "x": "Animate a luxury SUV with a driver cruising down a highway, side view, in a single HTML file (Canvas/SVG + JS). Give it a detailed car body with reflections, spinning alloy wheels and a visible driver. Add scrolling road markings, street lights or power lines, and a city skyline or mountains in parallax layers under a beautiful sky (a sunset, or a neon night with a full moon). Smooth, seamless loop."
+  },
+  {
+   "t": 179,
+   "n": "Cowboy on a galloping horse",
+   "x": "Create a 2D animation in code: a cowboy in a hat and a red scarf rides a galloping horse across the African savanna at sunset. Use a realistic gallop with the rider bouncing in rhythm, the scarf and mane flowing, and dust from the hooves. Flat-top acacia trees, golden grass, a dusk sky, parallax layers. Seamless loop."
+  },
+  {
+   "t": 207,
+   "n": "Tiger sprint",
+   "x": "Create a 2D vector animation in code of a tiger sprinting through a savanna at sunset. Use a realistic run cycle with full stretch and gather, the stripes and muscles moving with the body, and dust and pebbles kicked up behind it. Tall grass in the foreground, acacia trees and a glowing sky behind, parallax depth. Painterly colours, seamless loop."
+  },
+  {
+   "t": 223,
+   "n": "Pelican on a bicycle by the sea",
+   "x": "Create an HTML animation of a pelican riding a bicycle along a seaside promenade. Make it as detailed as you can:\n- the pelican in goggles and a scarf, legs pedalling in sync, wheels spinning;\n- a fish basket and a suitcase on the bike;\n- palm trees, a lighthouse, a ferris wheel, seagulls flapping and a setting sun with turning rays.\n\nHide fun little easter eggs in the scene. Smooth loop."
+  },
+  {
+   "t": 235,
+   "n": "Flight game over a mirror sea",
+   "x": "Build a 3D flight game in Three.js in a single HTML file:\n- A jet takes off from a round launch pad over a glassy mirror sea.\n- It flies through glowing rings, under red torii gates, past stone lanterns and tall rock pillars, and up through the clouds.\n- The time of day changes from bright day to a purple sunset, then to night with floating lanterns, neon rings and a lit village on an island.\n- Finally it lands back on the pad along a neon runway.\n\nInclude a HUD, contrails, reflections on the water and an autopilot demo mode so it plays by itself."
+  },
+  {
+   "t": 257,
+   "n": "Pelican postman app on a pier",
+   "x": "Build an interactive 3D app in Three.js: a pelican postman in a sailor hat rides a bicycle along a wooden seaside pier, with lamp posts, the sea, sailboats and a lighthouse.\n- **Buttons:** ring the bell, feed it a fish, flap its wings to sprint, do a bunny-hop trick and change hats.\n- **Camera modes:** follow, side view and a close-up on the bike.\n- **Time of day:** day, sunset, or night with moonlight and lamp glow.\n- **HUD:** speed, distance and fish eaten.\n\nEverything is modelled in code."
+  },
+  {
+   "t": 272,
+   "n": "PS4 controller in pure SVG",
+   "x": "Draw a PlayStation 4 DualShock 4 controller in pure SVG, as realistic and detailed as possible:\n- the sculpted body and textured grips;\n- the touchpad with its light bar;\n- separate D-pad keys and the face buttons with their symbols;\n- both analog sticks, the PS button with its logo, and the Share and Options buttons;\n- the headphone port.\n\nUse gradients and filters for depth. One shot. No `<image>` elements, no data: URIs, no external references, no `<script>`."
+  },
+  {
+   "t": 282,
+   "n": "Pixar's Up flying house",
+   "x": "Recreate the flying house from Pixar's Up as a 3D scene in Three.js, in a single HTML file. The colourful wooden house has its porch, chimney and windows, and it is lifted by a huge bunch of hundreds of colourful balloons on strings, floating among soft clouds in a bright sky. It sways gently. Use an orbiting cinematic camera, warm lighting and soft shadows. Everything is modelled in code."
+  },
+  {
+   "t": 303,
+   "n": "Voxel fantasy kingdom",
+   "x": "Build a voxel fantasy kingdom in Three.js with a cinematic camera fly-through, in a single HTML file. The kingdom has:\n- a castle on a mountain with walls and towers;\n- waterfalls, a glowing crystal tower and floating cloud blocks;\n- a pink blossom forest, and a village with houses and chimney smoke;\n- farmland, a windmill, a lighthouse and a harbour with galleons.\n\nAdd light shafts and atmosphere. The day slowly turns to dusk, with lit windows. Everything is generated in code."
+  },
+  {
+   "t": 323,
+   "n": "Lion run",
+   "x": "Create a 2D animation in code of a lion running through the savanna at dusk. Give it a realistic, weighty stride, a flowing mane and a swinging tail. Tall grass bends, acacia trees stand behind, dust kicks up from its paws, the dusk sky is warm, and there is parallax depth. Seamless loop."
+  },
+  {
+   "t": 345,
+   "n": "The fox and the paper birds: an anime short in code",
+   "x": "Make a 60 second anime short that runs in the browser, one HTML file, everything drawn by code. It must look hand-drawn: ink lines that change their thickness, flat colours with one shadow tone, painted backgrounds, and movement on every second frame (12 drawings a second) while the camera moves smoothly.\n\nThe story: a small red fox walks into a forgotten library at night with a paper lantern. It touches an empty book. A line of ink appears, becomes a bird, shakes itself free and flies. Then every book opens, and thousands of pages fold into paper birds. They rise in a spiral and break out through the old dome into the first morning light. One page stays behind, and the fox falls asleep on it.\n\nEight shots. Write the list first: what we see, how long, where the camera is. Keep two quiet moments where almost nothing moves. They make the big moment big.\n\nThe fox acts with ears, eyes and tail. It blinks with a short hold. It is curious first, then a little afraid, then happy.\n\nSound in code: wind, one creak, wings, and a slow piano that opens up with the dome.\n\nShow a picture with one still per shot before you animate. Then check every second of the film as a still: would it pass as a picture from a real anime film?"
+  },
+  {
+   "t": 376,
+   "n": "The island above the sea of clouds",
+   "x": "Build an interactive 3D world in Three.js, one HTML file: a small green island that floats above an endless sea of clouds, in the style of a Japanese anime film.\n\nThe island: a red shrine gate at the top, a stone path with worn steps, a round pond that reflects the sky, tall grass that bends in waves, rocks with moss hanging over the edge and thin water falling into nothing.\n\nThe sea of clouds fills the world to the horizon. Big towers of cloud, soft at the top and darker below, move slowly and change their shape. Light goes through their edges. Make them in a shader with real volume, not as flat pictures.\n\nFour buttons change the weather: clear morning, golden evening, rain, night. Each change takes four seconds and moves everything together: light, fog, grass, sound. In the rain the pond gets rings. At night glowing jellyfish drift up from the clouds.\n\nStyle: clean shapes, strong sky colours, soft outlines, no realistic textures.\n\nThe camera starts far away and flies in once, then I can look around.\n\nCheck at the end: is the shrine gate the first thing I see, and do the clouds look deep from every side? Fix those two before anything else."
+  },
+  {
+   "t": 403,
+   "n": "The white dragon that notices you",
+   "x": "Make a 15 second 3D scene in code, one continuous shot, 1920x1080. A huge white dragon lies on top of a snowy mountain. It notices the camera, turns its head, and comes in close.\n\nThe dragon: long body wrapped around the peak, hundreds of scales that overlap like roof tiles and move over each other when the neck bends, a mane that flows in the wind, scars, horns with cracks, an amber eye with a thin black pupil.\n\nThe movement: first only breathing, seven seconds per breath. Then the eye opens and finds us. The head follows a moment later, then the neck, then the body. Snow slides off. It comes so close that the eye fills half of the picture, and the eye keeps following us when I move the mouse.\n\nIts breath: warm mist that rolls out of the nose and covers the lens for a second.\n\nLight: cold blue morning, a low sun behind the mountain, a thin gold line on the scales. Far mountains in three layers, each one bluer.\n\nSound: wind, stones, a very low breath.\n\nIt looks stiff if everything moves at the same time, so give every part its own delay. Show me the grey version of the movement first."
+  },
+  {
+   "t": 417,
+   "n": "Monkey drives a car out of a portal",
+   "x": "Using code plus Blender, make a short cinematic: a monkey driving a small red car bursts out of a glowing, swirling portal on a night road.\n- The car races toward the camera through the ring, sparks fly from the wheels and a smoke trail follows.\n- The monkey's red cape flaps in the wind, and a close-up shows it gripping the wheel.\n- Then the car blasts past the camera and drives away toward the portal.\n\nDramatic lighting, reflections on the wet road."
+  },
+  {
+   "t": 434,
+   "n": "One pelican in four worlds at once",
+   "x": "Make a 30 second animation in code, one HTML file. The screen is cut into four vertical strips. One pelican rides a bicycle through all of them at the same time, and each strip is a different world with its own material:\n\n1. Ink: black brush lines on paper. The line draws itself just before the wheel gets there.\n2. Brass: gears, rivets, polished metal. The pelican is a machine.\n3. Water: everything is made of moving water and light.\n4. Strings: thin coloured threads under tension that swing when touched.\n\nThe rule that makes it work: it is one pelican. The pose, the speed and the position are calculated once, and every strip only draws its own part in its own style. A wing that crosses a border changes its material exactly at the border.\n\nThe story: in second 8 there is a gap in the road, and the ink world draws a bridge that holds in all four worlds. In second 18 the pelican pulls one of the dividing lines down, and it becomes a road. In the last seconds the four worlds blend into one picture.\n\nEach world has its own sound: brush, metal, drops, plucked string. Together they make one rhythm with the pedals.\n\nCheck every second: do feet stay on the pedals, does the chain sit on the wheels, do the lines match at the borders?"
+  },
+  {
+   "t": 457,
+   "n": "A pelican through five thousand years",
+   "x": "Make a 40 second 3D film in code, one HTML file, one single take without a cut. A pelican with goggles rides an old motorbike from left to right, through five thousand years of history.\n\nSeven stops, about five seconds each: the pyramids while they are being built, a Greek harbour, Rome with its aqueduct, a castle with a market, a steam train that races us for a moment, a city full of neon, a road on another planet. The ground changes under the wheels: sand, stone, mud, gravel, asphalt, glass.\n\nThe changes are the best part. Don't fade. One world must build itself out of the last one: blocks slide away and become columns, smoke from a fireplace becomes the smoke of the train, its lamps become the neon signs.\n\nNo empty fog between the stops. Something big must always stand close to the road, something in the middle and something far away, moving at three speeds.\n\nThe pelican acts: it ducks under an arch, waves at the train driver, holds on to its scarf.\n\nSound in code: one motorbike engine all the time, and one short melody that is played on the instruments of each time.\n\nFirst show me seven stills, one per stop, in a single picture. Then the grey version with the right timing. Then the details."
+  },
+  {
+   "t": 478,
+   "n": "Puffer Jelly: a pufferfish toy",
+   "x": "Make a single pure-code HTML file, no textures, 60 fps: an interactive toy called \"Puffer Jelly\".\n- A cute pufferfish with big glossy eyes that blink, floating in a warm, milky studio set with soft shadows.\n- Poke it and it puffs up to about 2.5× its size into a spiky, translucent ball with a frown.\n- Toss it and it bounces with squash and stretch.\n- Deflate it and it puffs out bubbles.\n- Feed it a shell and it gets happy eyes and a blush.\n\nAdd colour presets (different spot patterns and body colours) and a specimen control panel with sliders for size, spikes and transparency. Make it feel like a premium collectible toy."
+  },
+  {
+   "t": 500,
+   "n": "Alone in a boat, and a 31 metre wave",
+   "x": "Use Three.js and your own GLSL shaders to make a tense first-person scene, 20 seconds, one continuous shot. I sit alone in a three metre wooden boat, in a storm on the North Atlantic, at night.\n\n0 to 6 s: the boat goes up and down on black water. I see my own hands on the oars, a lantern on the bow, rain that hits the wood. 6 s: lightning. For half a second I see it: a wave as high as a ten-floor house, 31 metres, far away. Dark again. 8 to 14 s: I hear it before I see it. The boat starts to climb, slower and slower, almost vertical. The crest breaks above me and light shines green through the water. 14 to 20 s: it hits. I'm under water. Bubbles, broken wood, ropes, one beam of light, quiet.\n\nThe water: many waves on top of each other, foam that stays on the surface and moves with it, spray that the wind rips off the top. The camera and the boat follow the same water height, so nothing floats.\n\nRain has three layers and is brightest near the lantern.\n\nSound in code: wind, wood, a low roar that grows, then the dull sound of being under water.\n\nMake the 8 to 14 part perfect first. If the wave looks small, slow it down and put a tiny thing in front of it."
+  }
+ ]
+}

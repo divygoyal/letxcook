@@ -1,0 +1,235 @@
+{
+ "id": "VOhw3GgM-Dw",
+ "title": "Grok 5 vs Opus 5.6: Best AI for 3D Games",
+ "seconds": 622,
+ "prompts": [
+  {
+   "t": 40,
+   "g": "Round 1: Speed",
+   "n": "Kart racing through Singapore",
+   "x": "Build a kart racing game in the browser with Three.js and a small physics library. Twelve karts, one race across Singapore. I start in eighth place.\n\nThe track changes all the time, and that's the idea. Part one is a river, where the karts float and splash. A ramp shoots us onto the roof of a tall hotel and off the other side. We open small wings and glide over the city. We land in a narrow street full of red lanterns. Then it gets dark, we drive between huge glowing trees made of steel, and the last part is a wide road along the water at night.\n\nDrifting fills a boost. Driving close behind somebody makes me faster. Boxes give me one of six things to throw or to use. The other eleven want to win, and they make mistakes.\n\nThe screen: my place, a small map, the speed. I must always see the road, so make it brighter than everything around it.\n\nFirst build the whole track in grey and drive it in under three minutes. Then the city. At the end, drive five races and check if somebody passes me in every part."
+  },
+  {
+   "t": 68,
+   "g": "Round 1: Speed",
+   "n": "Snowboarding down an untouched mountain",
+   "x": "Build a snowboard game in the browser with Three.js. One rider in a red jacket, one big mountain, early morning, nobody else.\n\nThe snow is the star. Every turn leaves a line that stays. In a hard turn, powder flies off the edge of the board and hangs in the low sun. Soft snow is slow and quiet. Ice is fast, blue and loud.\n\nThe rider: knees work all the time, and he looks into the next turn. Before a jump he goes down, and when he lands he sinks in.\n\nThe way down takes four minutes and has four parts that feel different: an open field above the clouds, a forest with narrow gaps, a frozen waterfall, and a ridge with a deep drop on both sides. Give me a reason to go again: a time and a ghost of my best run.\n\nThe camera is low behind him, and it moves back when he gets faster. Warm light on the peaks, blue shadows, mist in the valley.\n\nMake the turn feel good on an empty white hill first. Then build the mountain. Ride it ten times and write down every place where I get bored."
+  },
+  {
+   "t": 111,
+   "g": "The bike game, step by step",
+   "n": "Bike game, setup",
+   "x": "Use three.js for the 3D, Jolt for the physics and Playwright to test. Set up the project, a test page and a screenshot command. Don't build the game yet. Show me the plan first."
+  },
+  {
+   "t": 132,
+   "g": "The bike game, step by step",
+   "n": "Bike game 1: The wall",
+   "x": "Build the track: one old stone wall that runs 1.8 km down a mountain ridge. Lay it brick by brick from code, not as one flat strip. The path is 5 m wide, with low broken walls on both sides, long stairs, tight bends, gaps to jump and two parts that have fallen down. Keep the whole route in one table with length, turn and slope, so I can change any section later. Far away, swap to a simple copy so it stays fast. Show it in plain grey first."
+  },
+  {
+   "t": 145,
+   "g": "The bike game, step by step",
+   "n": "Bike game 2: The stone",
+   "x": "Now make the stone real. Every brick gets its own colour, small cracks, worn edges and a slightly different height. Add moss in the shade, dust in the gaps and a smoother line in the middle where people have walked for hundreds of years. It must hold up when the camera is 30 cm away. No repeating pattern that I can spot."
+  },
+  {
+   "t": 154,
+   "g": "The bike game, step by step",
+   "n": "Bike game 3: The towers",
+   "x": "Add watchtowers that I ride through. Each one has an arch, a dark inside with warm lamps, small windows and a wooden roof. One is a ruin with half of it gone. The last one is the finish, with red pillars, painted beams and lanterns that move in the wind. The eye needs half a second to get used to the light when I ride in and out."
+  },
+  {
+   "t": 161,
+   "g": "The bike game, step by step",
+   "n": "Bike game 4: Mountains and a lake",
+   "x": "Put the wall in a real place. Layered mountains out to 20 km, a long lake in the valley and fog lying low between the ridges. Use real erosion shapes, not smooth hills. The lake reflects the sky and has small wind ripples. The further away something is, the softer and bluer it gets."
+  },
+  {
+   "t": 171,
+   "g": "The bike game, step by step",
+   "n": "Bike game 5: The trees",
+   "x": "Cover the slopes with an autumn forest: more than 200,000 trees in red, orange, yellow and some green. At least six shapes, every tree with its own size, angle and colour. Full detail close to the track, simple versions behind, flat pictures far away, and I must never see them switch. Leaves fall slowly and collect on the path. Keep 60 frames per second."
+  },
+  {
+   "t": 181,
+   "g": "The bike game, step by step",
+   "n": "Bike game 6: Grass and small things",
+   "x": "Add dry grass between the stones and along the edges. It bends in the wind in waves and moves away from my wheels. Add bushes, loose stones, fallen branches and leaves that fly up when I pass. Less is better in the middle of the path. I need to see where I'm going."
+  },
+  {
+   "t": 188,
+   "g": "The bike game, step by step",
+   "n": "Bike game 7: The bike",
+   "x": "Build a trail bike with real suspension. Front fork and back wheel move on their own, the tyres press into the ground, the chain and pedals turn. Weight moves forward when I brake and back when I climb. On stone it grips, on leaves it slides a little. Controls: accelerate, brake, lean, jump, and tricks in the air. It should feel heavy but quick. Give me sliders for grip, weight and suspension so I can tune it."
+  },
+  {
+   "t": 196,
+   "g": "The bike game, step by step",
+   "n": "Bike game 8: The rider",
+   "x": "Put a person on it, not a doll. He stands up before a jump, bends his knees when he lands, leans into corners and looks where he is going. The jacket moves in the wind. In a long jump he can take his hands off the bars. His hands and feet never slide off the bike, unless he falls."
+  },
+  {
+   "t": 204,
+   "g": "The bike game, step by step",
+   "n": "Bike game 9: The falls",
+   "x": "Now let him crash. If he hits a wall or lands badly, the physics take over his body and the bike goes its own way. No fixed animation, every fall is different. He slides, rolls and stops in a natural way. No blood. After two seconds he is back on the bike at the last safe point."
+  },
+  {
+   "t": 211,
+   "g": "The bike game, step by step",
+   "n": "Bike game 10: Morning light",
+   "x": "Set the time to just after sunrise. Low sun in front of me, long shadows, light through the mist and a bright path on the lake. Add soft bloom, a little film grain and a camera that adapts to dark and bright. The camera follows behind, drops lower when I go faster and shakes a little on stairs. Not too orange. It should look like a photo."
+  },
+  {
+   "t": 220,
+   "g": "The bike game, step by step",
+   "n": "Bike game 11: Sound",
+   "x": "Make all the sound from code. Tyres on stone, on leaves and on wood sound different. Wind gets louder with speed. The chain clicks when I stop pedalling, every stair has its own knock, and it echoes in the tunnel. One quiet music track that gets bigger when I jump. Nothing should be louder than the tyres."
+  },
+  {
+   "t": 229,
+   "g": "The bike game, step by step",
+   "n": "Bike game 12: Fast on a weak laptop, and the last check",
+   "x": "Play the whole route yourself, take a picture every 50 metres and look at each one. List the 10 things that look most fake and fix them, worst first. Then make it run on a laptop without a graphics card: detect slow computers, lower the trees, shadows and resolution step by step, and keep the steering smooth. Repeat until you can't find anything to fix."
+  },
+  {
+   "t": 260,
+   "g": "Round 2: Giants",
+   "n": "Godzilla 1: The monster and the city",
+   "x": "Build a game where I play Godzilla and attack New York. Real Manhattan map with true street lines and building heights. He is 100 metres tall, with dark rough skin and spikes on his back. He starts in the Hudson River and walks out of the water. Third-person camera, far enough to feel how big he is. Evening light. Runs in the browser.\n\nTake open map data for the city and draw it with Three.js. Begin with the southern part of the island only, from the water to about 20 streets north, and make that part good.\n\nSize is everything. One step covers about 40 metres and takes three seconds. Keep the camera low, near the roofs, so that I look up at him. Put some fog between him and the far houses. First show me a grey monster that walks through grey blocks. When he feels huge in grey, add the skin and the light."
+  },
+  {
+   "t": 266,
+   "g": "Round 2: Giants",
+   "n": "Godzilla 2: Make it heavy",
+   "x": "He looks too light. Every step has to push water away, shake the camera and crack the street. Slow him down and let the tail and body move a moment later than the legs. Small boats and cars near his feet, so I can see the size. Add waves, mist and water running off his back.\n\nDo it in this order: the foot comes down, the ground gives way, dust and water go out in a ring, and then the shake reaches the camera. Cars nearby jump a little, and their alarms start. When he turns, the hip goes first, the chest follows, and the tail comes last and hits what's behind him.\n\nCheck it with a clock: if he crosses a street in less than one second, he's still too fast. Film ten steps from the height of a person on the street, look at them in slow motion, and fix the foot that slides."
+  },
+  {
+   "t": 272,
+   "g": "Round 2: Giants",
+   "n": "Godzilla 3: Destroy it",
+   "x": "Now the buildings. They must not just disappear. Glass breaks first, then floors fall, then the tower leans and comes down with dust that rolls through the streets. His spikes light up blue from the tail to the head, and then the beam fires. Count the damage in dollars, and give me ten famous places to destroy.\n\nBuild every tower from parts: a frame, floors, and glass outside. A hit breaks only the place where it lands. The tower falls when too little is left to carry it, and always to the weak side. A big one needs about ten seconds to come down. What's left stays in the street, and he can walk over it.\n\nThe beam needs two seconds to charge, and I hear it. It leaves a glowing line in the walls. Nobody is hurt in the picture. To keep it fast, only the three nearest buildings use real physics at the same time."
+  },
+  {
+   "t": 281,
+   "g": "Round 2: Giants",
+   "n": "Godzilla 4: What still looks fake?",
+   "x": "Play it for five minutes and take pictures. Fix what looks fake: towers that fall like cardboard, smoke that looks flat, streets without people. Add sound you can feel: low steps, sirens, the beam charging up. Then make it run at 60 frames per second.\n\nWork with a list. Take one picture every ten seconds, and write under each one what gives it away. Sort the list, with the worst at the top, and repair the first five. Then go to the same places again and compare the old and the new pictures.\n\nLook at three things with extra care: the moment when a tower starts to move, the smoke in front of the sky, and the streets from above. People run away from him, cars turn around, and helicopters keep their distance. An empty street makes him look like a toy."
+  },
+  {
+   "t": 292,
+   "g": "Round 2: Giants",
+   "n": "A hundred men against one gorilla",
+   "x": "Build a fight in the browser: 100 men against one gorilla, in a clearing in the jungle. Use Three.js and a physics library. I can play the gorilla, or I only watch.\n\nThe men: 100 different people in normal clothes, with their own size, speed and courage. Some run in first, some wait. Everybody moves with physics. They stumble over each other, hang on his arms, pile up on his back, fall down and get up again.\n\nThe gorilla: 180 kilos, with real fur that moves in the wind and gets dirty. He stands up to hit. When his hand hits the ground, the ground shakes and the men near him fall. When too many hang on him, he has to shake them off.\n\nGive the fight a shape. At first they're careful. At 70 men they attack together. At 30 he's tired, and it's open who wins. I see his strength and how many men are left.\n\nNo blood, and nobody dies. Who has had enough crawls to the trees.\n\nStart with ten grey men and one grey gorilla. Go up to 100 only when ten are fun to watch, at 60 frames per second."
+  },
+  {
+   "t": 309,
+   "g": "Round 2: Giants",
+   "n": "The flashlight that starts time",
+   "x": "Build a first-person game in the browser with Three.js. Time has stopped. It only moves where I point my flashlight.\n\nThe place: a beach in the evening, in the worst second of a big storm. A wave as high as a house hangs over me. A red truck is in the air. A boat burns, and the flames stand still. Palm leaves are bent, sand hangs in the wind.\n\nThe rule: inside the circle of light, time goes on. Water falls, fire burns, the truck turns. At the edge it gets slower, and outside it stands still. When I take the light away, everything stays where it is now.\n\nMake a real game from it. I have to reach the lighthouse. Example: I light the truck until it's low enough to climb on. I let the fire burn through a rope. But if I light the big wave for too long, it comes down, and I start again. Six puzzles and a clear end.\n\nSound follows the light too: silence in the dark, a roar in the circle.\n\nFirst test the rule with one ball and a glass of water in a grey room. Then build the beach."
+  },
+  {
+   "t": 338,
+   "g": "Round 3: Shooters",
+   "n": "Port shooter 1: The map and the match",
+   "x": "Build a first-person shooter in the browser: me against 15 AI soldiers in a container port. Cranes, stacked containers, warehouses, wet ground after rain. Three ways through the map, high places to shoot from and cover every few metres. Last one standing wins.\n\nUse Three.js and a small physics library. Draw the map from above first and show it to me. The three ways have different characters: a fast and open one along the water, a narrow one between the containers, and one high up over the cranes and roofs. They cross in two places.\n\nGive the port one thing that I won't forget, so it doesn't look like every other port: a ship that lies half on its side, or one crane that still moves. Build it from grey boxes, play one full match, and only then make the metal, the rust and the puddles."
+  },
+  {
+   "t": 344,
+   "g": "Round 3: Shooters",
+   "n": "Port shooter 2: The guns",
+   "x": "Make the guns feel right. Two weapons, a rifle and a sniper. Recoil that climbs, real reloads with both hands, shells that fly out and bounce, a scope with real glass and a small delay when I aim. Every shot needs light, smoke, sound and a mark on the wall.\n\nWork on one gun until it's finished, then do the second one. The rifle kicks up and a little to the right, and it comes back when I stop. The sniper needs a breath before each shot and a pull on the bolt after it. An empty gun sounds different from a full one.\n\nMarks depend on what I hit: a bright dent in metal, dust from concrete, a splash in a puddle. Build a small shooting range with five targets and slow motion. Film every gun from the side and check that hands, magazine and bolt really touch each other."
+  },
+  {
+   "t": 350,
+   "g": "Round 3: Shooters",
+   "n": "Port shooter 3: Smart enemies",
+   "x": "The enemies are too easy. They take cover, call each other, throw smoke, go around me and run away when they're hurt. They hear my steps and my shots. They miss like people do. Never let them see me through a wall.\n\nThey work in groups of three. One shoots so that I keep my head down, one moves, one watches the other way. When they lose me, they search the place where they saw me last, and then they spread out. They react after about a quarter of a second, and their first shots go wide.\n\nWrite above each enemy what he thinks right now: search, hide, attack, run. I can switch this on and off for testing. Then let 16 computer players fight without me ten times. If one of them stands in the open or runs against a wall, fix that first."
+  },
+  {
+   "t": 356,
+   "g": "Round 3: Shooters",
+   "n": "Port shooter 4: Finish it",
+   "x": "Play ten matches against them and write down every moment that feels wrong. Fix those. Clean up the screen, show only the map, the health and the ammo. Add a short ending when I win. No blood.\n\nFor every match write down how long it took, who won, where I died and when I was bored. A good match takes five to eight minutes. If I wait longer than 30 seconds for the next fight, the map is too big or the enemies are too careful.\n\nCheck the start and the end too: from the click to the first step in under five seconds, and a new match with one key. At the end, show me the winning shot again in slow motion from the side. Then run it on a normal laptop and keep 60 frames per second."
+  },
+  {
+   "t": 368,
+   "g": "Round 3: Shooters",
+   "n": "A desert sniper who has to wait",
+   "x": "Build a sniper game about patience, in the browser with Three.js. One desert, one rifle, one road about 900 metres away.\n\nI lie on a hill. Old trucks come along the road, far away and small. I look for the right one, breathe out and shoot.\n\nThe bullet needs about one and a half seconds to get there. It falls on the way, and the wind pushes it to the side. I have to aim above the target and in front of it. I read the wind from dust and smoke. The sound of the hit comes back more than two seconds later.\n\nThe picture through the scope: real glass, air that shakes in the heat, a small movement with my heart. Black smoke from a burning truck hides part of the road.\n\nSix missions in different places: a bridge, a village, a storm, a night with headlights only, a train, and one where the right choice is not to shoot. Targets are tyres, engines and barrels. No blood.\n\nFirst make one shot at one barrel feel perfect. Then the road, then the missions. Play each one three times. I never wait longer than a minute without something to watch."
+  },
+  {
+   "t": 384,
+   "g": "Round 3: Shooters",
+   "n": "A hotel in the rain: the crime movie shooter",
+   "x": "Build a third-person shooter in the browser that feels like an old crime movie. Three.js, one evening, one hotel.\n\nThe hero wears a long coat and a hat, and he has two pistols. The coat is real cloth. It flies behind him when he jumps.\n\nHis move: I press one key, he dives to the side, and everything gets slow for three seconds. I see the bullets, the glass and the drops in the air, and I can aim with both hands. Every good hit gives me a bit more slow time.\n\nFour places, one after the other: a wet street with a burning barrel, a big lobby with marble and wide stairs, a club in red light, and the roof in the rain under a huge neon sign. There the boss waits, in a white suit.\n\nThings break: bottles, mirrors, chairs, pillars. The room should look different after the fight. No blood.\n\nIt's dark, so every enemy gets a thin light from behind, and I can always see where I am.\n\nBuild one grey room and the dive first, then the rest. Play it three times, and fix the places where I lose somebody in the dark."
+  },
+  {
+   "t": 422,
+   "g": "Round 4: Flying",
+   "n": "Fighter jet 1: The plane and the world",
+   "x": "Build a fighter jet game in three.js. Ocean with islands, a deep canyon with waterfalls, and a city at night, all in one world. Third-person camera behind the jet. The plane turns, rolls and climbs with real weight, and it gets harder to turn when it's fast.\n\nMake the world about 40 km wide, and load it in pieces while I fly. I can go from the sea into the canyon and on to the city without a loading screen. Far away everything is soft and blue.\n\nKeys: W and S for up and down, A and D to roll, Shift for more power, Space for the brake. The camera hangs a little behind, so I see the plane lean before the world turns. Begin with a grey jet over a flat map with a grid. Fly for ten minutes and tune the weight until a turn feels good. Then build the sea, the canyon and the city."
+  },
+  {
+   "t": 426,
+   "g": "Round 4: Flying",
+   "n": "Fighter jet 2: Low and fast",
+   "x": "Flying low has to feel dangerous. The jet pulls a white wake out of the water, mist comes off the wings in hard turns, and the camera shakes near the rocks. Sun on the sea, clouds I can fly through, city lights that reflect in the river.\n\nLow means below 30 metres, and fast means above 900 km/h. Down there the picture gets wider, the wind gets louder, and small things like birds, rocks and boats fly past close to me. That's what makes speed visible. Up high it's calm and quiet.\n\nReward me for it: the lower I fly, the faster my boost fills. A short warning sound tells me when it's too low. In the canyon, build three narrow gaps that only fit when the plane flies on its side. Fly each one ten times and make it hard, but never unfair."
+  },
+  {
+   "t": 429,
+   "g": "Round 4: Flying",
+   "n": "Fighter jet 3: The fight and the fixes",
+   "x": "Add enemy jets, rockets with smoke trails and big explosions. Then fly all five places yourself, take pictures and fix the weakest one first: flat water, simple buildings, fire that looks like a ball.\n\nThe enemies fly like people. They turn away, hide in clouds, come from behind and sometimes crash. When a rocket follows me, I hear it and see where it comes from, and I can shake it off with a hard turn or with flares. A rocket leaves a thin white line that the wind slowly breaks up.\n\nAn explosion has an order: a flash, a hard push, fire that rolls up, black smoke, then parts that fall with their own smoke. In the city, the windows need different lights and the streets need cars. After every repair, fly the same way again and compare the pictures."
+  },
+  {
+   "t": 451,
+   "g": "Round 4: Flying",
+   "n": "A wingsuit, a city and portals",
+   "x": "Build a wingsuit game in the browser with Three.js. I jump off a roof, fly between the towers and go through portals into new worlds.\n\nThe flight must feel real first. I have no engine. I lose one metre of height for every two or three metres forward. Down makes me fast, up makes me slow, and if I'm too slow I fall. The suit shakes at the edges, and the wind gets louder with the speed. Flying close to a wall gives me points.\n\nA portal is a round hole in the air with a thin glowing edge. I can see the next world through it, live, before I'm there. I fly in without a cut and with the same speed.\n\nSix worlds: the city in warm evening light, the same city at night, a snow valley with a lake, a red canyon, a sea that glows at night under a planet with a ring, and a flight just above the clouds. The city is full of life: cars, people on roofs, birds.\n\nOrder: flying over grey boxes until it's fun. Then one portal. Then the worlds. Fly the whole way ten times, and improve the weakest world."
+  },
+  {
+   "t": 491,
+   "g": "Round 5: Dark fantasy",
+   "n": "Skeleton army 1: The idea",
+   "x": "Build a dark fantasy game where I command 5,000 skeletons. Snow, night, a castle on the other side of a deep gap. I'm one small person in a red cloak. They follow me like water.\n\nUse Three.js, in the browser. The camera is high behind me, so I see my small red cloak in front and a sea of bones around it. That's the picture people should remember.\n\nControls: WASD to walk. With the mouse I point at a place, and the army goes there. With one key they come back and close the circle around me. No buttons for single skeletons, they're one thing. Begin with 200 grey sticks that follow me over a white field. When it's fun just to walk around with them, go on to the real number and the real bones."
+  },
+  {
+   "t": 495,
+   "g": "Round 5: Dark fantasy",
+   "n": "Skeleton army 2: Five thousand, at once",
+   "x": "All 5,000 must move on the graphics card, each with its own walk, speed and height. They push each other, fall over and get up again. No two next to each other in the same pose. 60 frames per second.\n\nClose to the camera they have all their bones, old helmets and broken shields. Far away they become simple, and I must not see the change. Give them ten ways to walk, and mix them: one drags a leg, one runs, one carries his own head.\n\nWhen I stop suddenly, the ones behind run into the ones in front, and the whole crowd moves like a wave. Snow flies up at their feet, and bones click quietly, like rain. Test it with a counter in the corner: 1,000, then 3,000, then 5,000. Write down the frame rate each time, and fix the slowest part first."
+  },
+  {
+   "t": 499,
+   "g": "Round 5: Dark fantasy",
+   "n": "Skeleton army 3: Let them build",
+   "x": "They are my tool, not only my army. At the gap they climb on each other and become a bridge. At the wall they pile up until I can walk over it. Every enemy I beat stands up and joins me. Show the number.\n\nI point at the other side, and they start alone. The first ones hold on to the edge, the next ones climb over them, and the bridge grows piece by piece. Some slip and fall into the deep. It sways when I walk on it, and when I'm over, they take it apart from behind and follow me.\n\nEvery shape costs skeletons: a bridge needs 600, a tower at the wall needs 900. So I have to count before I build. Add one more shape of your own. Try each one 20 times from different places and make sure it never gets stuck."
+  },
+  {
+   "t": 506,
+   "g": "Round 5: Dark fantasy",
+   "n": "Skeleton army 4: The boss",
+   "x": "Inside the castle a captain waits. My skeletons join together into one giant arm that hits with me. Show his health, let him throw groups of them away, and end with a quiet room, one beam of light and a king in chains.\n\nThe captain is five metres tall, in black iron, with a long hammer. He has three attacks, and I can see each one coming for a second. A wide swing throws 200 skeletons through the hall. A hit on the floor makes a ring that I have to avoid. And when he's angry, he runs straight at me.\n\nThe giant arm follows my mouse, slow and heavy, and bones fall off it with every hit. Put light behind the giant shape, so that I can read it in the dark. The fight takes about four minutes. After it, no sound at all for three seconds, then the last room."
+  },
+  {
+   "t": 508,
+   "g": "Round 5: Dark fantasy",
+   "n": "Skeleton army 5: Make it look expensive",
+   "x": "Cold light outside, warm windows in the castle, snow that gets pressed down where they walk. Go through the game and fix the five cheapest-looking moments.\n\nFind them like this: play from start to end, take a picture every ten seconds and sort all pictures from best to worst. Take the last five. Write one sentence for each: what makes it look cheap? Often it's flat light, the same thing ten times, or a clean floor.\n\nRepair these five and compare the old with the new. Then check the colours. If everything is blue, I can't see what's important. Keep the cold blue for the snow, the warm yellow for the windows, and the strong red only for my cloak and for danger."
+  },
+  {
+   "t": 523,
+   "g": "Round 5: Dark fantasy",
+   "n": "Fly a dragon and burn the ships",
+   "x": "Build a dragon game in the browser with Three.js. Nobody rides me. I am the dragon.\n\nThe dragon: 25 metres from nose to tail, dark scales, red wings. The wings do the work. They push down hard when I climb, stay open when I glide, and fold when I dive. The skin between the bones lets the sun through. The head turns before the body.\n\nThe fire: it glows deep in the throat first. Then it comes out as a long stream, rolls over what it hits and keeps burning there. I have to breathe in again after four seconds.\n\nThree places. A bay with a castle and ten ships: sails burn first, then the mast falls, then the ship goes down. A green valley with a village that shoots back with big bows. And the mountains in a storm, where another dragon waits. He's faster than me, so I need the clouds and the lightning.\n\nHouses, trees and people must fit the size of the dragon. If the village looks like toys, add smoke, dirt and smaller details.\n\nFirst only the flying, over grey hills. Then one ship and the fire. Then the rest."
+  },
+  {
+   "t": 534,
+   "g": "Round 5: Dark fantasy",
+   "n": "Dark fantasy, seen from above",
+   "x": "Build a dark action game for the browser, seen from above at an angle. Three.js, one hero, hundreds of enemies, and a lot to find.\n\nThe world: an old town, snow fields around it, and three dungeons below. The map draws itself while I walk. It's dark, but every spell lights up the walls.\n\nThe fight: I click to walk and hit, and I have six spells on the number keys. Fire burns on, ice makes enemies slow, poison stays on the ground, lightning jumps from one to the next. Enemies come in groups of 20 to 50. No blood, they turn into ash.\n\nThe reason to go on: every few minutes I find something. Weapons and armour have names and numbers, and I see them on my hero. After each level I choose one of three new powers.\n\nThree bosses. Before every big attack, the ground shows where it will land, so a hit is always my own mistake.\n\nInvent your own names and monsters. Don't copy a known game.\n\nOrder: one grey room with 30 enemies and two spells. When that's fun, build the rest. Then play for an hour and write down each minute without a surprise."
+  }
+ ]
+}
