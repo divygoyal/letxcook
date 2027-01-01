@@ -53,7 +53,7 @@ window.SHOP = {
 
   /* The game kits. Media: media/kits/<id>.mp4, <id>.jpg and <id>-thumb.jpg. pages: pictures of guide pages with what they show. */
   kits: [
-    { id: 'racing', tab: 'Racing', name: 'Racing kit', colour: '#FF7A2F', line: 'Eight cars, one coast road, three laps. You start last.', alt: 'An orange race car overtakes on a coast road at sunset',
+    { id: 'racing', play: '/play/saltridge/', tab: 'Racing', name: 'Racing kit', colour: '#FF7A2F', line: 'Eight cars, one coast road, three laps. You start last.', alt: 'An orange race car overtakes on a coast road at sunset',
       has: [['Playable game', '3 laps, 7 rivals'], ['Racing Game Guide', 'PDF, 22 pages'], ['Prompts', '12, in order'], ['Racing skill', 'for your AI']], pages: [['racing-p1.jpg', 'Cover of the Racing Game Guide'], ['racing-p2.jpg', 'Guide page: How to draw a good corner'], ['racing-p3.jpg', 'Guide page: Rivals who are fun to beat']] },
     { id: 'monster', play: '/play/reef/', tab: 'Giant monster', name: 'Giant monster kit', colour: '#FF6B57', line: 'You are the monster. Four minutes, five landmarks, one empty city.', alt: 'A giant creature covered in coral walks through a city at dusk',
       has: [['Playable game', '5 landmarks'], ['Giant Monster Guide', 'PDF, 22 pages'], ['Prompts', '14, in order'], ['Monster skill', 'for your AI']], pages: [['monster-p1.jpg', 'Cover of the Giant Monster Guide'], ['monster-p2.jpg', 'Guide page: One heavy step, taken apart'], ['monster-p3.jpg', 'Guide page: How a tower comes down']] },

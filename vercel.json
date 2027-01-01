@@ -1,8 +1,12 @@
 {
   "redirects": [
-    { "source": "/play/reef", "destination": "/play/reef/", "permanent": false }
+    { "source": "/play/reef", "destination": "/play/reef/", "permanent": false },
+    { "source": "/play/saltridge", "destination": "/play/saltridge/", "permanent": false },
+    { "source": "/play/lantern-quay", "destination": "/play/lantern-quay/", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/play/reef/(.*)", "destination": "https://godzillagame.vercel.app/$1" }
+    { "source": "/play/reef/(.*)", "destination": "https://godzillagame.vercel.app/$1" },
+    { "source": "/play/saltridge/(.*)", "destination": "https://racinggame-steel.vercel.app/$1" },
+    { "source": "/play/lantern-quay/(.*)", "destination": "https://shootergame-one.vercel.app/$1" }
   ]
 }
