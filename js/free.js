@@ -1,9 +1,9 @@
-/* The free section: pick a game and get a prompt, the full list, and a video that only plays while you can see it. */
+/* The free section: pick a game and get a prompt, and a video that only plays while you can see it. */
 (() => {
-  const $ = (id) => document.getElementById(id), { free: groups, starters } = window.SHOP, url = (path) => 'https://github.com/' + path;
+  const $ = (id) => document.getElementById(id), { starters } = window.SHOP, groups = window.REPOS, url = (path) => 'https://github.com/' + path;
   const el = (tag, text, ...kids) => { const e = document.createElement(tag); if (text) e.textContent = text; e.append(...kids); return e; };
   const link = (path, ...kids) => { const a = el('a', '', ...kids); a.href = url(path); a.target = '_blank'; a.rel = 'noopener'; return a; };
-  const all = Object.fromEntries(groups.flatMap((g) => g.tools).map(([path, name]) => [name, path]));
+  const all = Object.fromEntries(groups.flatMap((g) => g.repos).map((r) => [r.name, r.path]));
 
   /* pick a game */
   let text = '';
@@ -18,14 +18,6 @@
   $('picks').append(...starters.map((s, n) => { const b = el('button', s.name); b.type = 'button'; b.onclick = () => pick(n); return b; }));
   pick(0);
 
-  /* the full list */
-  $('tools').append(...groups.map(({ group, tools }) => el('section', '', el('h4', group), el('ul', '', ...tools.map(([path, name, does, stars]) => {
-    const n = el('i', '★ ' + stars); n.setAttribute('aria-label', stars + ' stars'); return el('li', '', link(path, el('b', name), n, el('span', does)));
-  })))));
-  const list = 'I want to make a game with your help. First ask me what kind of game it is and what computer I have. '
-    + 'Then pick at most three tools from this list, tell me why, and check their licences. Ask me before you install anything.\n\n'
-    + groups.map(({ group, tools }) => group + ':\n' + tools.map(([path, name, does]) => `- ${name}: ${does}. ${url(path)}`).join('\n')).join('\n\n');
-
   const copies = (id, get) => $(id).addEventListener('click', async () => {
     let ok = true;
     try { await navigator.clipboard.writeText(get()); } catch {
@@ -33,9 +25,9 @@
     }
     $(id).parentNode.querySelector('.done').textContent = ok ? 'Copied. Paste it into your AI.' : 'Your browser blocked copying.';
   });
-  copies('copyPrompt', () => text); copies('copyFree', () => list);
+  copies('copyPrompt', () => text);
 
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const v of [$('freeVid'), $('fightVid')]) { let mine = false; new IntersectionObserver(([e]) => {
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) for (const v of [$('freeVid')]) { let mine = false; new IntersectionObserver(([e]) => {
     if (e.isIntersecting) { if (!mine || v.dataset.auto) v.play().catch(() => {}); mine = true; delete v.dataset.auto; }
     else if (!v.paused) { v.dataset.auto = 1; v.pause(); }
   }, { threshold: 0.3 }).observe(v); }

@@ -25,12 +25,10 @@ window.SHOP = {
     { name: 'Copilot', logo: 'copilot', folder: '~/.agents/skills', exact: 'GitHub Copilot' },
   ],
 
-  /* The table in the buy box. A row with an empty value stays hidden, so fill these in once the skills are final. */
+  /* The table in the buy box. */
   facts: [
-    ['Includes', ['Game Studio skill', 'Film Studio skill', 'Game Studio Playbook (PDF)', 'Film Studio Guide (PDF)', 'The Making of a Fight (PDF and prompts)', 'Night Cart starter film']],
+    ['Includes', ['2 playable games', '4 skills', '5 illustrated guides (PDF)', 'All prompts as text', 'Night Cart starter film']],
     ['Works with', 'Claude, ChatGPT, Gemini, Cursor and GitHub Copilot'],
-    ['Bought separately', ''],
-    ['Tested on', ''],
   ],
 
   /* Clips on the big screen: media/games/<file>.mp4, <file>.jpg and <file>-thumb.jpg */
@@ -43,7 +41,7 @@ window.SHOP = {
     { file: 'train', name: 'Train Surfer',  by: 'Leo_Elory',   post: '2136176405067223504' },
   ],
 
-  /* The buttons in the free section: what it is, the ask, and the tools (names from the list below). */
+  /* The buttons in the free section: what it is, the ask, and the tools (names from js/repos.js). */
   starters: [
     { name: 'Ball maze', ask: 'a 3D ball maze that runs in my browser. I tilt the board with the arrow keys and roll the ball past holes to the exit', tools: ['Three.js', 'Rapier', 'Playwright'] },
     { name: 'Desert race', ask: 'a small 3D desert race that runs in my browser, at sunset. One car, one looping track, a lap timer, and an engine sound that follows the speed', tools: ['Three.js', 'Rapier', 'Three Geospatial', 'Tone.js'] },
@@ -53,35 +51,33 @@ window.SHOP = {
     { name: 'Godot dungeon', ask: 'a one-room dungeon in the Godot project I have open. I find a key, avoid one enemy and open the door', tools: ['Godot AI', 'Blender MCP'] },
   ],
 
-  /* The free section: [GitHub path, name, what it does, stars in thousands]. Stars counted on 29 December 2026. */
-  free: [
-    { group: 'World', tools: [
-      ['Donchitos/Claude-Code-Game-Studios', 'Claude Code Game Studios', 'For Claude Code: 49 agents that split the work like a game team', '45k'],
-      ['mrdoob/three.js', 'Three.js', '3D graphics in a browser tab', '123k'],
-      ['pmndrs/react-three-fiber', 'React Three Fiber', 'Three.js scenes written as React components', '34.8k'],
-      ['pmndrs/drei', 'Drei', 'Ready-made cameras, controls and lights for React Three Fiber', '10.4k'],
-      ['takram-design-engineering/three-geospatial', 'Three Geospatial', 'Realistic sky, clouds and sunsets', '1.9k'],
-    ] },
-    { group: 'Physics and movement', tools: [
-      ['dimforge/rapier', 'Rapier', 'Weight, falls and collisions', '6.6k'],
-      ['pmndrs/ecctrl', 'Ecctrl', 'A character controller for React Three Fiber and Rapier', '0.8k'],
-      ['isaac-mason/recast-navigation-js', 'Recast Navigation JS', 'Lets enemies find their way around walls', '0.5k'],
-      ['gkjohnson/three-bvh-csg', 'three-bvh-csg', 'Cuts holes in 3D shapes while the game runs', '1k'],
-    ] },
-    { group: 'Models, effects and sound', tools: [
-      ['img2threejs/img2threejs', 'img2threejs', 'Rebuilds the object in a photo as Three.js code', '24.2k'],
-      ['microsoft/TRELLIS.2', 'TRELLIS.2', 'Turns one image into a 3D model. Needs an NVIDIA card with 24 GB of memory', '14.2k'],
-      ['VAST-AI-Research/UniRig', 'UniRig', 'Adds a skeleton to a 3D model. Needs an NVIDIA card with 8 GB of memory', '3k'],
-      ['donmccurdy/glTF-Transform', 'glTF Transform', 'Shrinks 3D files so the game loads faster', '2.3k'],
-      ['Alchemist0823/three.quarks', 'three.quarks', 'Explosions, sparks and trails', '1.6k'],
-      ['Tonejs/Tone.js', 'Tone.js', 'Music and sound made in code', '15.2k'],
-    ] },
-    { group: 'Editors and testing', tools: [
-      ['ahujasid/mcp-for-blender', 'Blender MCP', 'Lets your AI model inside Blender', '42.3k'],
-      ['CoplayDev/unity-mcp', 'Unity MCP', 'Lets your AI work inside the Unity editor', '17.2k'],
-      ['hi-godot/godot-ai', 'Godot AI', 'Lets your AI work inside the Godot editor', '4.4k'],
-      ['ChromeDevTools/chrome-devtools-mcp', 'Chrome DevTools MCP', 'Shows your AI why a page is slow', '64.9k'],
-      ['microsoft/playwright', 'Playwright', 'Lets your AI play the game and look for bugs', '104k'],
-    ] },
+  /* The game kits. Media: media/kits/<id>.mp4, <id>.jpg and <id>-thumb.jpg. pages: pictures of guide pages with what they show. */
+  kits: [
+    { id: 'racing', tab: 'Racing', name: 'Racing kit', colour: '#FF7A2F', line: 'Eight cars, one coast road, three laps. You start last.', alt: 'An orange race car overtakes on a coast road at sunset',
+      has: [['Playable game', '3 laps, 7 rivals'], ['Racing Game Guide', 'PDF, 22 pages'], ['Prompts', '12, in order'], ['Racing skill', 'for your AI']], pages: [['racing-p1.jpg', 'Cover of the Racing Game Guide'], ['racing-p2.jpg', 'Guide page: How to draw a good corner'], ['racing-p3.jpg', 'Guide page: Rivals who are fun to beat']] },
+    { id: 'monster', tab: 'Giant monster', name: 'Giant monster kit', colour: '#FF6B57', line: 'You are the monster. Four minutes, five landmarks, one empty city.', alt: 'A giant creature covered in coral walks through a city at dusk',
+      has: [['Playable game', '5 landmarks'], ['Giant Monster Guide', 'PDF, 22 pages'], ['Prompts', '14, in order'], ['Monster skill', 'for your AI']], pages: [['monster-p1.jpg', 'Cover of the Giant Monster Guide'], ['monster-p2.jpg', 'Guide page: One heavy step, taken apart'], ['monster-p3.jpg', 'Guide page: How a tower comes down']] },
+    { id: 'fight', tab: 'Cage fight', name: 'Cage fight guide', colour: '#4A80FF', line: 'Two fighters, a full crowd, punches with weight. Built prompt by prompt.', alt: 'Two fighters in a cage trade punches and kicks until one is knocked out, then the replay and the winner',
+      has: [['The Making of a Fight', 'PDF, 19 pages'], ['Prompts', '20, in order'], ['Works with', 'the Game Studio skill']], pages: [['fight-p1.jpg', 'Cover of The Making of a Fight'], ['fight-p2.jpg', 'Guide page: How a punch lands'], ['fight-p3.jpg', 'Guide page: A crowd close to the cage']] },
+  ],
+
+  /* The bundle section: [cover in media/kits, title, what it is, pages], the skills, and what can be opened. */
+  guides: [
+    ['playbook-cover.jpg', 'Game Studio Playbook', 'What to build first, and eight small games to start from', 28],
+    ['film-cover.jpg', 'Film Studio Guide', 'From one sentence to a finished film with sound', 32],
+    ['racing-p1.jpg', 'Racing Game Guide', 'Grip, rivals and a track that is fun', 22],
+    ['monster-p1.jpg', 'Giant Monster Guide', 'Weight, falling towers and a huge body', 22],
+    ['fight-p1.jpg', 'The Making of a Fight', 'How each problem in the cage fight was fixed', 19],
+  ],
+  skills: [
+    ['Game Studio', 'Describe a game, or start from one you like. Your AI builds it to run in a browser tab, so you can play it and say what feels wrong.'],
+    ['Film Studio', 'Describe a shot. Your AI works on the scene, the light, the camera and the movement, up to the finished clip.'],
+    ['Racing game', 'Cars with grip, rivals that race, and the numbers to start from.'],
+    ['Giant monster', 'Huge bodies with weight, and buildings that come down.'],
+  ],
+  tiles: [
+    ['racing-thumb.jpg', 'Saltridge', 'The racing game'],
+    ['monster-thumb.jpg', 'The Reef Walks', 'The giant monster game'],
+    ['cart-thumb.jpg', 'Night Cart', 'A starter film with seven AI roles'],
   ],
 };
