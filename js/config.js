@@ -27,7 +27,7 @@ window.SHOP = {
 
   /* The table in the buy box. */
   facts: [
-    ['Includes', ['2 playable games', '4 skills', '5 illustrated guides (PDF)', 'All prompts as text', 'Night Cart starter film']],
+    ['Includes', ['3 playable games', '5 skills', '6 illustrated guides (PDF)', 'All prompts as text', 'Night Cart starter film']],
     ['Works with', 'Claude, ChatGPT, Gemini, Cursor and GitHub Copilot'],
   ],
 
@@ -55,6 +55,8 @@ window.SHOP = {
   kits: [
     { id: 'racing', play: '/play/saltridge/', tab: 'Racing', name: 'Racing kit', colour: '#FF7A2F', line: 'Eight cars, one coast road, three laps. You start last.', alt: 'An orange race car overtakes on a coast road at sunset',
       has: [['Playable game', '3 laps, 7 rivals'], ['Racing Game Guide', 'PDF, 22 pages'], ['Prompts', '12, in order'], ['Racing skill', 'for your AI']], pages: [['racing-p1.jpg', 'Cover of the Racing Game Guide'], ['racing-p2.jpg', 'Guide page: How to draw a good corner'], ['racing-p3.jpg', 'Guide page: Rivals who are fun to beat']] },
+    { id: 'shooter', play: '/play/lantern-quay/', tab: 'Shooter', name: 'Shooter kit', colour: '#FFB020', line: 'A harbour at night, full of robots. Switch three lamps back on.', alt: 'A shooter in the browser: robots and containers in a harbour at night',
+      has: [['Playable game', '3 lamps, 1 boss'], ['Shooter Game Guide', 'PDF, 22 pages'], ['Prompts', '13, in order'], ['Shooter skill', 'for your AI']], pages: [['shooter-p1.jpg', 'Cover of the Shooter Game Guide'], ['shooter-p2.jpg', 'Guide page: a map with three ways'], ['shooter-p3.jpg', 'Guide page: four robots, four questions']] },
     { id: 'monster', play: '/play/reef/', tab: 'Giant monster', name: 'Giant monster kit', colour: '#FF6B57', line: 'You are the monster. Four minutes, five landmarks, one empty city.', alt: 'A giant creature covered in coral walks through a city at dusk',
       has: [['Playable game', '5 landmarks'], ['Giant Monster Guide', 'PDF, 22 pages'], ['Prompts', '14, in order'], ['Monster skill', 'for your AI']], pages: [['monster-p1.jpg', 'Cover of the Giant Monster Guide'], ['monster-p2.jpg', 'Guide page: One heavy step, taken apart'], ['monster-p3.jpg', 'Guide page: How a tower comes down']] },
     { id: 'fight', tab: 'Cage fight', name: 'Cage fight guide', colour: '#4A80FF', line: 'Two fighters, a full crowd, punches with weight. Built prompt by prompt.', alt: 'Two fighters in a cage trade punches and kicks until one is knocked out, then the replay and the winner',
@@ -66,6 +68,7 @@ window.SHOP = {
     ['playbook-cover.jpg', 'Game Studio Playbook', 'What to build first, and eight small games to start from', 28],
     ['film-cover.jpg', 'Film Studio Guide', 'From one sentence to a finished film with sound', 32],
     ['racing-p1.jpg', 'Racing Game Guide', 'Grip, rivals and a track that is fun', 22],
+    ['shooter-p1.jpg', 'Shooter Game Guide', 'Aiming, cover and robots that think', 22],
     ['monster-p1.jpg', 'Giant Monster Guide', 'Weight, falling towers and a huge body', 22],
     ['fight-p1.jpg', 'The Making of a Fight', 'How each problem in the cage fight was fixed', 19],
   ],
@@ -73,10 +76,12 @@ window.SHOP = {
     ['Game Studio', 'Describe a game, or start from one you like. Your AI builds it to run in a browser tab, so you can play it and say what feels wrong.'],
     ['Film Studio', 'Describe a shot. Your AI works on the scene, the light, the camera and the movement, up to the finished clip.'],
     ['Racing game', 'Cars with grip, rivals that race, and the numbers to start from.'],
+    ['Shooter game', 'Weapons that feel right, fair enemies, and tests with bots.'],
     ['Giant monster', 'Huge bodies with weight, and buildings that come down.'],
   ],
   tiles: [
     ['racing-thumb.jpg', 'Saltridge', 'The racing game'],
+    ['shooter-thumb.jpg', 'Lantern Quay', 'The shooter'],
     ['monster-thumb.jpg', 'The Reef Walks', 'The giant monster game'],
     ['cart-thumb.jpg', 'Night Cart', 'A starter film with seven AI roles'],
   ],
