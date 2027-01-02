@@ -6,12 +6,12 @@ window.SHOP = {
   /* The full price on Gumroad. */
   price: '$100',
 
-  /* The New Year code. Make the same code on Gumroad (Checkout, Discounts): a fixed $90.01 off,
-     so $100 becomes exactly $9.99, with the same end date.
-     ends: the first day the code no longer works, for example '2027-01-16'. It ends at midnight India time, like the code
-     on Gumroad. From then the page shows the full price
-     by itself. While it is empty, the page names no date. code: '' turns the sale off. */
-  sale: { code: 'HAPPYNEWYEAR2027', off: '90%', price: '$9.99', ends: '2027-01-16' },
+  /* The price steps. Make the same code on Gumroad (Checkout, Discounts): a fixed $81 off, so $100 becomes $19.
+     slots.booked counts the sales at this price on every platform. The page does not count by itself: change it here
+     when slots are sold. before is the step that is closed, next is the price that follows.
+     ends: the first day the code no longer works, for example '2027-02-01' (midnight India time). While it is empty,
+     the page names no date. code: '' turns the discount off and shows the full price. */
+  sale: { code: 'STUDIO19', off: '81%', price: '$19', ends: '', slots: { total: 50, booked: 30 }, before: { price: '$9.99', sold: 100 }, next: '$29' },
 
   /* false shows the names of the AI apps without their logos. */
   logos: true,
@@ -28,6 +28,7 @@ window.SHOP = {
   /* The table in the buy box. */
   facts: [
     ['Includes', ['3 playable games', '5 skills', '6 illustrated guides (PDF)', 'All prompts as text', 'Night Cart starter film']],
+    ['Updates', 'Lifetime, included in the price'],
     ['Works with', 'Claude, ChatGPT, Gemini, Cursor and GitHub Copilot'],
   ],
 

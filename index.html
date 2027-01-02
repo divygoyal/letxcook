@@ -22,11 +22,11 @@
 <body>
 <a class="skip" href="#get">Skip to the download</a>
 
-<div class="sale" id="sale"><b>New Year sale</b> <span id="saleText">90% off with code</span> <button type="button" id="saleCode" title="Copy the code">HAPPYNEWYEAR2027</button><span id="saleDone" role="status"></span></div>
+<div class="sale" id="sale"><b id="saleName">20 of 50 slots left at $19,</b> <span id="saleText">then $29. 81% off with code</span> <button type="button" id="saleCode" title="Copy the code">STUDIO19</button><span id="saleDone" role="status"></span></div>
 
 <header class="top">
   <a class="mark" href="#play">Game Studio + Film Studio</a>
-  <nav aria-label="Page"><a href="#prompts" id="navFree">Free prompts</a><a href="#kits">Game kits</a><a href="#motion">Films</a><a href="#get">The bundle</a><a href="#free">Free tools</a><a class="btn slim" data-buy href="#get">Buy for <span data-price>$9.99</span></a></nav>
+  <nav aria-label="Page"><a href="#prompts" id="navFree">Free prompts</a><a href="#kits">Game kits</a><a href="#motion">Films</a><a href="#get">The bundle</a><a href="#free">Free tools</a><a class="btn slim" data-buy href="#get">Buy for <span data-price>$19</span></a></nav>
 </header>
 
 <main>
@@ -93,9 +93,10 @@
     </div>
 
       <div class="face paid">
-        <h2><span data-price>$9.99</span> <s data-full>$100</s></h2>
+        <h2><span data-price>$19</span> <s data-full>$100</s></h2>
         <h3>The full studio</h3>
         <p>Three playable games, five skills that build with you, and six illustrated guides.</p>
+        <p class="left" id="left" hidden></p>
         <a class="btn" data-buy href="#get">Get the bundle</a>
         <p class="under"><a href="#get">See what’s inside</a></p>
       </div>
@@ -188,7 +189,8 @@
     </div>
 
     <aside class="box" aria-label="Buy">
-      <p class="price"><s data-full>$100</s> <span data-price>$9.99</span></p>
+      <p class="price"><s data-full>$100</s> <span data-price>$19</span></p>
+      <ol class="ladder" id="ladder" aria-label="Price steps" hidden></ol>
       <p class="then" id="then" hidden></p>
       <a class="btn" data-buy href="#get">I want this</a>
       <dl id="facts"></dl>

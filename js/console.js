@@ -4,11 +4,16 @@
 
   /* ---------- shop links ---------- */
   const sale = SHOP.sale || {}, ends = sale.ends ? new Date(sale.ends + 'T00:00:00+05:30') : null, on = !!sale.code && !(ends && Date.now() >= ends), price = on ? sale.price : SHOP.price;
-  $('sale').hidden = $('then').hidden = !on;
+  $('sale').hidden = $('then').hidden = $('ladder').hidden = $('left').hidden = !on;
   if (on) {
-    const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' }) : '';
-    $('saleText').textContent = `${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
-    $('then').textContent = `With code ${sale.code}${last ? ` until ${last}, midnight India time` : ''}. The code is added for you at checkout.`;
+    const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' }) : '', { total, booked } = sale.slots, free = total - booked;
+    $('saleName').textContent = `${free} of ${total} slots left at ${sale.price},`; $('saleText').textContent = `then ${sale.next}. ${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
+    $('left').textContent = `${free} of ${total} slots left at this price, then ${sale.next}. Lifetime updates included.`;
+    $('then').textContent = `Pay once and get lifetime updates. Code ${sale.code} is added for you at checkout${last ? ` until ${last}, midnight India time` : ''}.`;
+    const step = (cls, ...cells) => { const li = document.createElement('li'); li.className = cls; cells.forEach((t) => li.append(Object.assign(document.createElement('span'), { textContent: t }))); $('ladder').append(li); return li; };
+    step('gone', sale.before.price, `${sale.before.sold} slots, sold out`);
+    const bar = document.createElement('i'); bar.style.setProperty('--full', booked / total); step('now', sale.price, `${booked} of ${total} booked, ${free} left`).append(bar);
+    step('next', sale.next, 'Next price');
     $('saleCode').onclick = async () => { try { await navigator.clipboard.writeText(sale.code); $('saleDone').textContent = 'Copied'; } catch { $('saleDone').textContent = 'Select it and copy'; } setTimeout(() => ($('saleDone').textContent = ''), 2000); };
   }
   document.querySelectorAll('[data-full]').forEach((e) => { e.hidden = !on; e.textContent = SHOP.price; });
