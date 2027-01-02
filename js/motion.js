@@ -87,7 +87,9 @@
   let mine = still; const slide = () => { $('split').style.setProperty('--at', range.value + '%'); };
   range.oninput = () => { mine = true; slide(); cut(); };
   range.onpointerdown = () => (mine = true);
-  const shape = () => { const b = $('split'); cv.width = Math.round(cv.height * b.clientWidth / b.clientHeight); cut(); };
+  /* as many pixels as the screen really shows, and the big file only where those pixels are needed */
+  const shape = () => { const b = $('split'), d = Math.min(devicePixelRatio || 1, 2.5), h = Math.min(1164, Math.round(b.clientHeight * d)); cv.height = h; cv.width = Math.round(h * b.clientWidth / b.clientHeight); g.imageSmoothingQuality = 'high'; cut(); };
+  const near = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; near.disconnect(); two.src = $('split').clientWidth * (devicePixelRatio || 1) > 1500 ? two.dataset.big : two.dataset.small; two.preload = 'auto'; two.load(); if (show) run(two); }, { rootMargin: '900px' }); near.observe($('split'));
   poster.onload = cut; poster.src = two.poster; two.onloadeddata = cut; new ResizeObserver(shape).observe($('split'));
   /* the handle drifts by itself until somebody takes it */
   const film = (now) => { if (!show) return; if (!mine) { range.value = 44 + Math.sin(now / 1700) * 30; slide(); } cut(); requestAnimationFrame(film); };
