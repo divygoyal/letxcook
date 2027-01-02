@@ -28,7 +28,6 @@ window.SHOP = {
   /* The table in the buy box. */
   facts: [
     ['Includes', ['3 playable games', '5 skills', '6 illustrated guides (PDF)', 'All prompts as text', 'Night Cart starter film']],
-    ['Updates', 'Lifetime, included in the price'],
     ['Works with', 'Claude, ChatGPT, Gemini, Cursor and GitHub Copilot'],
   ],
 

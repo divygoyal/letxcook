@@ -8,8 +8,12 @@
   if (on) {
     const last = ends ? new Date(ends - 864e5).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Asia/Kolkata' }) : '', { total, booked } = sale.slots, free = total - booked;
     $('saleName').textContent = `${free} of ${total} slots left at ${sale.price},`; $('saleText').textContent = `then ${sale.next}. ${sale.off} off${last ? ` until ${last}` : ''} with code`; $('saleCode').textContent = sale.code;
-    $('left').textContent = `${free} of ${total} slots left at this price, then ${sale.next}. Lifetime updates included.`;
-    $('then').textContent = `Pay once and get lifetime updates. Code ${sale.code} is added for you at checkout${last ? ` until ${last}, midnight India time` : ''}.`;
+    /* one segment for each slot: booked ones are filled, the next free one blinks */
+    const row = (cls, a, b) => { const p = document.createElement('p'); p.className = cls; p.append(Object.assign(document.createElement('b'), { textContent: a }), Object.assign(document.createElement('span'), { textContent: b })); return p; };
+    const meter = document.createElement('div'); meter.className = 'meter'; meter.setAttribute('role', 'img'); meter.setAttribute('aria-label', `${booked} of ${total} slots booked`);
+    for (let n = 0; n < total; n++) { const i = document.createElement('i'); i.className = n < booked ? 'taken' : n === booked ? 'nextup' : ''; i.style.setProperty('--n', n); meter.append(i); }
+    $('left').append(row('slottop', `Only ${free} slots left`, ''), meter, row('slotnote', `${booked} of ${total} booked`, `Next price ${sale.next}`));
+    $('then').textContent = `Code ${sale.code} is added for you at checkout${last ? ` until ${last}, midnight India time` : ''}.`;
     const step = (cls, ...cells) => { const li = document.createElement('li'); li.className = cls; cells.forEach((t) => li.append(Object.assign(document.createElement('span'), { textContent: t }))); $('ladder').append(li); return li; };
     step('gone', sale.before.price, `${sale.before.sold} slots, sold out`);
     const bar = document.createElement('i'); bar.style.setProperty('--full', booked / total); step('now', sale.price, `${booked} of ${total} booked, ${free} left`).append(bar);
